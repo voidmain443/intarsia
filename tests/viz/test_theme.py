@@ -244,7 +244,7 @@ def test_mpl_style_applies_and_restores() -> None:
         assert mpl.rcParams["axes.prop_cycle"].by_key()["color"] == list(
             get_theme("dark").categorical
         )
-        assert params["font.family"][-1] == "DejaVu Sans"
+        assert "DejaVu Sans" in params["font.family"]
         figure = Figure()
         ax = figure.add_subplot()
         ax.plot([1, 2])

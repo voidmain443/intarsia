@@ -22,6 +22,7 @@ from intarsia.plot.charts._base import (
     Ramp,
     Unit,
     count,
+    fonts,
     is_result,
     need_log,
     need_table,
@@ -113,7 +114,7 @@ def draw_cells(
             if not hidden[i, j]:
                 fill = to_hex(cmap(float(norm(value)))[:3])
                 label = text(float(value)) if written is None else str(written[i, j])
-                ax.text(j, i, label, ha="center", va="center_baseline",
+                ax.text(j, i, label, ha="center", va="center_baseline", family=fonts(label),
                         size=frame.small, color=readable_text_color(fill), gid="cell")  # fmt: skip
     return Ramp(text(low), text(high), ramp)
 

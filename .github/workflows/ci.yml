@@ -24,6 +24,11 @@ env:
   OPENBLAS_NUM_THREADS: "1"
   UV_PYTHON_DOWNLOADS: automatic
 
+# Fonts: the Linux runner has no font that draws Korean, and neither do many machines of users
+# and contributors. The Linux jobs cover that case and both packages that the library's warning
+# recommends. INTARSIA_EXPECT_KOREAN_FONT says which case a job is: with "yes" no test may skip
+# for want of a font, and tests/viz/test_korean_font.py fails if the library finds a Korean font
+# where the job says "no", or none where it says "yes".
 jobs:
   lint:
     name: lint and types
@@ -44,13 +49,23 @@ jobs:
       - run: uv run --no-sync mypy
 
   test:
-    name: test (Python ${{ matrix.python-version }})
+    name: test (Python ${{ matrix.python-version }}, ${{ matrix.font || 'no Korean font' }})
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13", "3.14"]
+        include:
+          - python-version: "3.11"
+            font: fonts-nanum
+          - python-version: "3.12"
+            font: fonts-noto-cjk
+          - python-version: "3.13"
+            font: ""
+          - python-version: "3.14"
+            font: fonts-nanum
+    env:
+      INTARSIA_EXPECT_KOREAN_FONT: ${{ matrix.font && 'yes' || 'no' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -59,8 +74,52 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           enable-cache: true
+      - name: Install a Korean font
+        if: matrix.font
+        env:
+          FONT: ${{ matrix.font }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends "$FONT"
       - run: uv sync --locked --all-extras
       # Collects tests/ (slow tests included) and the doctests of src/intarsia.
+      - run: uv run --no-sync pytest -q -n auto
+
+  macos:
+    name: test (macOS)
+    # The library is developed on macOS; this job keeps it working there. macOS has a Korean
+    # font, and starts worker processes by spawn where Linux up to Python 3.13 forks.
+    runs-on: macos-latest
+    timeout-minutes: 30
+    env:
+      INTARSIA_EXPECT_KOREAN_FONT: "yes"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - run: uv sync --locked --all-extras
+      - run: uv run --no-sync pytest -q -n auto
+
+  windows:
+    name: test (Windows, may fail)
+    # Windows has never been tested. This job shows where it stands and does not fail the
+    # workflow. Once it passes, remove continue-on-error and "may fail".
+    runs-on: windows-latest
+    continue-on-error: true
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - run: uv sync --locked --all-extras
       - run: uv run --no-sync pytest -q -n auto
 
   minimal:
@@ -93,9 +152,11 @@ jobs:
       - run: '"$RUNNER_TEMP/minimal/bin/pytest" -q -n auto'
 
   oldest:
-    name: test (oldest dependencies)
+    name: test (oldest dependencies, fonts-noto-cjk)
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      INTARSIA_EXPECT_KOREAN_FONT: "yes"
     steps:
       - uses: actions/checkout@v7
         with:
@@ -104,6 +165,12 @@ jobs:
         with:
           python-version: "3.11"
           enable-cache: true
+      # matplotlib 3.8 reads only the first face of this font collection ("Noto Sans CJK JP"),
+      # a name that the theme does not list: charts must find it as diagrams do.
+      - name: Install a Korean font
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends fonts-noto-cjk
       - run: uv venv --python 3.11 "$RUNNER_TEMP/oldest"
       # `uv pip` leaves uv.lock alone; `uv run --resolution ...` would rewrite it.
       # lowest-direct also applies to the test tools named here, hence their lower bounds:

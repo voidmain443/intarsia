@@ -34,6 +34,7 @@ from intarsia.viz import (  # noqa: E402
     measure_text,
 )
 from intarsia.viz import _mpl as backend  # noqa: E402
+from intarsia.viz._scene import DEFAULT_FONT  # noqa: E402
 
 LABELS = [
     "Register request",
@@ -56,7 +57,6 @@ def has_font(*names: str) -> bool:
 
 
 CJK_FONTS = [name for name in backend._FALLBACK_FONTS if name != "DejaVu Sans"]
-needs_cjk = pytest.mark.skipif(not has_font(*CJK_FONTS), reason="no CJK font installed")
 
 
 @pytest.fixture
@@ -87,7 +87,9 @@ def ink_box(image: np.ndarray, color: tuple[float, float, float], tolerance: flo
 @pytest.mark.parametrize(
     "family", ["DejaVu Sans", "Helvetica Neue", "Arial", "Verdana", "NanumGothic"]
 )
-@pytest.mark.parametrize("text", [*LABELS, *(pytest.param(t, marks=needs_cjk) for t in HANGUL)])
+@pytest.mark.parametrize(
+    "text", [*LABELS, *(pytest.param(t, marks=pytest.mark.needs_korean_font) for t in HANGUL)]
+)
 def test_rendered_text_stays_inside_its_measured_box(text, family, weight) -> None:
     if not has_font(family):
         pytest.skip(f"{family} is not installed")
@@ -368,7 +370,7 @@ def test_shadow_fades_outward() -> None:
 # ----------------------------------------------------------------------------- fonts
 
 
-@needs_cjk
+@pytest.mark.needs_korean_font
 def test_hangul_uses_a_font_that_has_it_and_never_warns(clean_fonts) -> None:
     with warnings.catch_warnings():
         warnings.simplefilter("error")
@@ -416,6 +418,41 @@ def test_the_font_warning_names_the_kind_of_character(
     assert kind in message
     assert ("CJK" in message) == ("Korean" in kind or "Japanese" in kind)
     monkeypatch.undo()
+
+
+@pytest.mark.parametrize("bold", [False, True])
+@pytest.mark.parametrize("fonts", [("DejaVu Sans",), ("Arial", "Liberation Sans"), DEFAULT_FONT])
+def test_charts_find_a_font_wherever_diagrams_do(fonts, bold, clean_fonts) -> None:
+    for char in "aé→가힣あ中门ไमაع📦✅":
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            found = backend.fonts_for(char, backend.chart_fonts(fonts), bold=bold)
+        diagram = backend._face_for(char, fonts, bold, False)
+        assert backend._drawn_by(char, found, bold=bold) == (diagram is not None), char
+
+
+def test_chart_fonts_keep_the_theme_first_and_name_only_installed_families(clean_fonts) -> None:
+    installed = backend.installed_fonts()
+    stack = backend.chart_fonts(DEFAULT_FONT)
+    theme = [name for name in DEFAULT_FONT if name in installed]
+    assert stack[: len(theme)] == theme
+    assert set(stack) <= set(installed)
+    assert backend.fonts_for("plain", stack) == stack
+    assert backend.chart_fonts(("DejaVu Sans",))[0] == "DejaVu Sans"
+
+
+@pytest.mark.parametrize("family", ["Noto Sans CJK JP", "Some Nanum Font"])
+def test_charts_use_the_fallback_families_of_diagrams(family, monkeypatch, clean_fonts) -> None:
+    """matplotlib 3.8 knows the file of fonts-noto-cjk by its first name only, "... JP"."""
+    known = {"DejaVu Sans": backend.installed_fonts()["DejaVu Sans"]}
+    known[family] = (frozenset({False}), frozenset({False}))
+    korean = frozenset(map(ord, "가나다"))
+    latin = backend._charmap(backend._Face("DejaVu Sans", "normal", "normal", 0.0))
+    with monkeypatch.context() as patch:
+        patch.setattr(backend, "installed_fonts", lambda: known)
+        patch.setattr(backend, "_charmap", lambda face: korean if face.family == family else latin)
+        assert backend.chart_fonts(DEFAULT_FONT) == ["DejaVu Sans", family]
+        assert backend.fonts_for("나", ["DejaVu Sans"], bold=True) == ["DejaVu Sans", family]
 
 
 def test_the_font_probe_is_quiet_and_restores_the_logger(clean_fonts, caplog) -> None:

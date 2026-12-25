@@ -9,6 +9,7 @@ import time
 import warnings
 from collections.abc import Callable, Iterator
 from functools import partial
+from pathlib import Path
 from typing import Any
 
 import pytest
@@ -26,6 +27,7 @@ from matplotlib.figure import Figure
 
 import intarsia as ia
 from intarsia.plot import charts as c
+from intarsia.viz import _mpl as backend
 from intarsia.viz import available_themes, get_theme
 from intarsia.viz import theme as use_theme
 
@@ -217,19 +219,65 @@ def test_summary_figure() -> None:
     assert png(order_only)
 
 
-def test_hangul_draws_without_missing_glyphs() -> None:
-    from intarsia.viz._mpl import installed_fonts
-
-    if not {"Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", "NanumGothic"} & set(installed_fonts()):  # fmt: skip
-        pytest.skip("no CJK font installed")
+@pytest.mark.needs_korean_font
+@pytest.mark.parametrize("font", [None, ("DejaVu Sans",)], ids=["theme", "font without Korean"])
+def test_hangul_draws_without_missing_glyphs(font: tuple[str, ...] | None) -> None:
     names = {a: f"활동 {i} 확인" for i, a in enumerate(TOY.activities)}
     log = TOY.map_activities(names)
+    look = get_theme("light") if font is None else get_theme("light").replace(font=font)
     with warnings.catch_warnings():
         warnings.simplefilter("error")
         for chart, _ in OF_LOG.values():
-            png(chart(log).figure)
+            png(chart(log, theme=look, title="업무").figure)
             plt.close("all")
-        png(c.summary_figure(log, title="업무 개요"))
+        png(c.summary_figure(log, title="업무 개요", theme=look))
+
+
+@pytest.fixture
+def only_dejavu(monkeypatch: pytest.MonkeyPatch) -> Iterator[None]:
+    """A machine whose only font is the one inside matplotlib."""
+    backend.clear_font_caches()
+    only = {"DejaVu Sans": backend.installed_fonts()["DejaVu Sans"]}
+    with monkeypatch.context() as patch:
+        patch.setattr(backend, "installed_fonts", lambda: only)
+        yield
+    backend.clear_font_caches()
+
+
+@pytest.mark.usefixtures("only_dejavu")
+def test_a_missing_font_gives_one_warning_of_ours(tmp_path: Path) -> None:
+    log = ia.EventLog.from_text("접수 심사 종료, 접수 종료", start="2024-01-01")
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        warnings.filterwarnings("ignore", "More than 20 figures", RuntimeWarning)
+        before = list(warnings.filters)
+        axes = [chart(log) for chart, _ in OF_LOG.values()]
+        figure = c.summary_figure(log, title="업무 개요")
+        assert warnings.filters == before
+        ia.plot.save(axes[0], tmp_path / "chart.png")
+        assert warnings.filters == before
+        assert [str(w.message)[:58] for w in caught] == [
+            "No font that matplotlib can use draws Korean characters (f"
+        ]
+        # A figure that the user draws is out of our hands: matplotlib speaks for itself.
+        png(figure)
+        assert all("missing from" in str(w.message) for w in caught[1:])
+        assert len(caught) > 1
+    assert any("접수" in text.get_text() for text in figure.axes[0].texts)
+
+
+@pytest.mark.usefixtures("only_dejavu")
+def test_other_glyph_warnings_are_not_hidden(tmp_path: Path) -> None:
+    c.activity_chart(ia.EventLog.from_text("ab")).set_title("ไทย")
+    with pytest.warns(UserWarning, match="missing from"):
+        ia.plot.save(plt.gcf(), tmp_path / "chart.png")
+
+
+def test_charts_without_missing_characters_leave_the_filters_alone(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr(backend, "warnings", None)  # any use would fail
+    assert c.variants_chart(TOY).get_title(loc="left")
 
 
 def test_labels_are_never_formulas() -> None:

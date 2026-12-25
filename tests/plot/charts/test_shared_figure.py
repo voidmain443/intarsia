@@ -168,6 +168,22 @@ def test_later_layout_changes(call: str) -> None:
         check(ax, slack=2.5)
 
 
+def test_text_has_room_at_every_resolution() -> None:
+    """Glyphs are fitted to the pixels, so a text is not equally wide in points at each."""
+    figure, axes = plt.subplots(2, 2, figsize=(9, 6))
+    names = ("histogram_by", "variants", "forest", "duration")
+    for ax, chart in zip(axes.flat, names, strict=True):
+        ALL[chart](ax=ax)
+    figure.canvas.draw()
+    before = [ax.get_position().bounds for ax in axes.flat]
+    for dpi in (72, 110, 120, 144, 150, 170, 192, 200, 300, 100):
+        figure.set_dpi(dpi)
+        figure.canvas.draw()
+        for ax in axes.flat:
+            check(ax, slack=1.0 + dpi / 72)  # a point, and a pixel of rounding
+    assert [ax.get_position().bounds for ax in axes.flat] == before
+
+
 def test_other_ways_to_make_axes() -> None:
     figure = plt.figure(figsize=(12, 7))
     left, right = figure.subfigures(1, 2)

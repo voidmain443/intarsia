@@ -29,6 +29,7 @@ from intarsia.plot.charts._base import (
     check_positive,
     count,
     duration_text,
+    fonts,
     identity_legend,
     need_log,
     need_table,
@@ -500,6 +501,7 @@ def timeline_chart(
                     ax.text(
                         left[e] + width / 2, row, text, ha="center", va="center_baseline",
                         size=frame.small, color=readable_text_color(fill), zorder=3,
+                        family=fonts(text),
                     )  # fmt: skip
             for code in np.unique(codes[points]):
                 at = points[codes[points] == code]

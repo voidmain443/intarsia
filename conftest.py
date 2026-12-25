@@ -6,6 +6,7 @@ Applies to the doctests collected from ``src/intarsia`` as well as to ``tests/``
 from __future__ import annotations
 
 import doctest
+import sys
 from collections.abc import Generator
 from typing import Any
 
@@ -20,6 +21,18 @@ OPTIONAL_PACKAGES = frozenset({"matplotlib", "pandas", "polars", "pyarrow", "duc
 def _doctest_namespace(doctest_namespace: dict[str, object]) -> None:
     """Names available in every docstring example without an import."""
     doctest_namespace["np"] = np
+
+
+@pytest.fixture(autouse=True)
+def _font_warning_is_new() -> None:
+    """Let every test meet the once-per-process warning about a missing font by itself.
+
+    Otherwise the first test that draws such a character gets it, and which one that is
+    depends on the order and on the pytest-xdist worker.
+    """
+    backend = sys.modules.get("intarsia.viz._mpl")
+    if backend is not None and backend._warned:
+        backend.clear_font_caches()
 
 
 def missing_optional_package(error: BaseException | None) -> str | None:

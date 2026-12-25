@@ -21,6 +21,7 @@ PAGE = Path(__file__).resolve().parents[3] / "docs" / "guide" / "charts.md"
 TEXT = PAGE.read_text(encoding="utf-8")
 
 
+@pytest.mark.draws_korean
 def test_code_runs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.chdir(tmp_path)
     blocks = re.findall(r"```python\n(.*?)```", TEXT, flags=re.DOTALL)

@@ -51,6 +51,7 @@ def clean_session(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Iterator[N
     ia.plot.reset_colors()
 
 
+@pytest.mark.draws_korean
 @pytest.mark.parametrize("page", PAGES, ids=lambda p: str(p.relative_to(ROOT)))
 @pytest.mark.usefixtures("clean_session")
 def test_page(page: Path) -> None:

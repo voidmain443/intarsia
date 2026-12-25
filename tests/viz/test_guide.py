@@ -10,6 +10,7 @@ import pytest
 GUIDE = Path(__file__).resolve().parents[2] / "docs" / "guide" / "rendering.md"
 
 
+@pytest.mark.draws_korean
 def test_guide_examples_run(tmp_path, monkeypatch) -> None:
     pytest.importorskip("matplotlib").use("Agg")
     import matplotlib.pyplot as plt

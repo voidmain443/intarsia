@@ -14,7 +14,9 @@ import logging
 import math
 import unicodedata
 import warnings
-from collections.abc import Iterator
+from collections.abc import Iterator, Sequence
+from contextlib import contextmanager
+from contextvars import ContextVar
 from functools import lru_cache
 from statistics import NormalDist
 from typing import TYPE_CHECKING, Any, NamedTuple
@@ -201,7 +203,11 @@ def _faces(family: str, bold: bool, italic: bool) -> _Face | None:
 
 
 def _candidates(fonts: tuple[str, ...], bold: bool) -> Iterator[str]:
-    """Families to look for a glyph in, best first."""
+    """Families to look for a glyph in, best first.
+
+    The one rule for which fonts are tried: diagrams ask it for every character
+    (`_face_for`), charts for the characters that their own fonts lack (`chart_fonts`).
+    """
     available = installed_fonts()
     named = [name for name in dict.fromkeys((*fonts, *_FALLBACK_FONTS)) if name in available]
     if bold:  # prefer a family with a real bold face over a fake one
@@ -219,6 +225,108 @@ def _face_for(char: str, fonts: tuple[str, ...], bold: bool, italic: bool) -> _F
         if face is not None and ord(char) in _charmap(face):
             return face
     return None
+
+
+def chart_fonts(fonts: Iterable[str]) -> list[str]:
+    """The ``font.family`` of a chart: what matplotlib may use for text nobody has seen yet.
+
+    The installed families of ``fonts`` and DejaVu Sans, then the families that diagrams use
+    for Korean, Japanese and Chinese. `fonts_for` adds what a certain text needs beyond that.
+    Listing every family of the rule instead would make matplotlib open all of them, and
+    a full set of Noto fonts is more than a hundred files.
+    """
+    stack = list(dict.fromkeys([*available(fonts), "DejaVu Sans"]))
+    for char in "가あ中门":  # Korean, Japanese, Chinese in both scripts
+        if not _drawn_by(char, stack, bold=False):
+            face = _face_for(char, tuple(stack), False, False)
+            if face is not None:
+                stack.append(face.family)
+    return stack
+
+
+def fonts_for(text: str, fonts: Sequence[str], *, bold: bool = False) -> list[str]:
+    """``fonts``, followed by the families that diagrams would use for the rest of ``text``.
+
+    matplotlib takes each character from the first family that has it, so the added families
+    draw nothing but what ``fonts`` lack. Warns, once, about a character that no font has.
+    """
+    stack = list(fonts)
+    if text.isascii():
+        return stack
+    for char in dict.fromkeys(text):
+        if char.isspace() or _drawn_by(char, stack, bold=bold):
+            continue
+        face = _face_for(char, tuple(stack), bold, False)
+        if face is not None:
+            stack.append(face.family)
+            continue
+        if not is_invisible(char):
+            _warn_missing(char)
+        _undrawable.add(ord(char))
+        quiet = _quiet.get()
+        if quiet is not None:
+            quiet.hush([ord(char)])
+    return stack
+
+
+def _drawn_by(char: str, families: Iterable[str], *, bold: bool) -> bool:
+    faces = (_faces(family, bold, False) for family in families)
+    return any(face is not None and ord(char) in _charmap(face) for face in faces)
+
+
+_undrawable: set[int] = set()  # characters of charts that no font has
+
+
+class _Quiet:
+    """Ignore matplotlib's "Glyph ... missing" for certain characters, until closed.
+
+    The warning filters are touched only if there is such a character.
+    """
+
+    def __init__(self) -> None:
+        self._saved: warnings.catch_warnings[None] | None = None
+        self._codes: set[int] = set()
+
+    def hush(self, codes: Iterable[int]) -> None:
+        new = set(codes) - self._codes
+        if not new:
+            return
+        self._codes |= new
+        pattern = "|".join(map(str, sorted(new)))
+        if self._saved is None:
+            self._saved = warnings.catch_warnings()
+            self._saved.__enter__()
+        warnings.filterwarnings("ignore", rf"Glyph ({pattern})\b.* missing from", UserWarning)
+
+    def close(self) -> None:
+        if self._saved is not None:
+            self._saved.__exit__(None, None, None)
+
+
+_quiet: ContextVar[_Quiet | None] = ContextVar("intarsia_quiet_glyphs", default=None)
+
+
+@contextmanager
+def quiet_glyphs(*, known: bool = False) -> Iterator[None]:
+    """While intarsia itself measures or saves a chart, one warning about fonts is enough.
+
+    matplotlib warns about each missing character whenever it measures or draws it. Inside
+    this block those that `fonts_for` has reported are left out: the ones it finds inside
+    the block and, with ``known``, the ones it found before. The filters of the process are
+    restored at the end, so a figure that the user draws still gives matplotlib's warnings.
+    """
+    if _quiet.get() is not None:  # a chart inside a figure of charts: the outer block does it
+        yield
+        return
+    quiet = _Quiet()
+    token = _quiet.set(quiet)
+    try:
+        if known:
+            quiet.hush(_undrawable)
+        yield
+    finally:
+        _quiet.reset(token)
+        quiet.close()
 
 
 _warned = False
@@ -362,6 +470,7 @@ def clear_font_caches() -> None:
     """Forget everything learned about installed fonts (for tests)."""
     global _warned
     _warned = False
+    _undrawable.clear()
     for cached in (installed_fonts, _charmap, _faces, _face_for, _line_outline):
         cached.cache_clear()
 

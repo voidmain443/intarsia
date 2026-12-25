@@ -347,7 +347,8 @@ def mpl_rcparams(name_or_theme: str | Theme | None = None, /) -> dict[str, Any]:
     """matplotlib rcParams that make ordinary charts match the diagrams.
 
     Font sizes and line widths are converted from pixels to points. Only installed fonts
-    are listed, so that matplotlib does not complain about the others.
+    are listed, so that matplotlib does not complain about the others: those of the theme,
+    then the ones that diagrams use for Korean, Japanese and Chinese.
 
     Examples
     --------
@@ -357,7 +358,7 @@ def mpl_rcparams(name_or_theme: str | Theme | None = None, /) -> dict[str, Any]:
     True
     """
     import_optional("matplotlib", purpose="mpl_rcparams()")
-    from intarsia.viz._mpl import available
+    from intarsia.viz._mpl import chart_fonts
 
     t = get_theme(name_or_theme)
     colors = ", ".join(repr(c) for c in t.categorical)
@@ -405,7 +406,7 @@ def mpl_rcparams(name_or_theme: str | Theme | None = None, /) -> dict[str, Any]:
         "legend.frameon": False,
         "legend.fontsize": small,
         "legend.labelcolor": t.muted,
-        "font.family": [*dict.fromkeys([*available(t.font), "DejaVu Sans"])],
+        "font.family": chart_fonts(t.font),
         "font.size": normal,
     }
 

@@ -10,6 +10,7 @@ from typing import TYPE_CHECKING, Any, Protocol, cast, overload
 from intarsia.core import PieceFactory, import_optional
 from intarsia.viz import Diagram, RenderError, get_theme
 from intarsia.viz._html import InteractiveDiagram
+from intarsia.viz._mpl import quiet_glyphs
 
 if TYPE_CHECKING:
     from intarsia.core import Piece
@@ -122,7 +123,7 @@ def _save(
     elif suffix == ".pdf":
         metadata = {"CreationDate": None}
     face = "none" if transparent else figure.get_facecolor()
-    with mpl.rc_context({"svg.hashsalt": "intarsia"}):
+    with mpl.rc_context({"svg.hashsalt": "intarsia"}), quiet_glyphs(known=True):
         figure.savefig(
             target,
             dpi=dpi or _DPI,

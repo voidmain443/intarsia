@@ -192,6 +192,7 @@ TIMED: dict[str, Callable[[ia.EventLog], Any]] = {
 ORDER_IS_ENOUGH = ("enrich", "fit")
 
 
+@pytest.mark.draws_korean
 @pytest.mark.parametrize("operation", list(TIMED))
 def test_time_based_operations(edge: ia.EventLog, operation: str) -> None:
     if not edge.has_timestamps and operation not in ORDER_IS_ENOUGH:
@@ -211,6 +212,7 @@ def test_charts_without_time_work_on_order_only_logs() -> None:
     assert ia.plot.matrix_chart(log) is not None
 
 
+@pytest.mark.draws_korean
 def test_hangul_labels_survive_every_output(tmp_path: pathlib.Path) -> None:
     log = hangul()
     svg = ia.plot.process_map(log).to_svg()

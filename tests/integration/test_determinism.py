@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import multiprocessing
 import pathlib
 import random
 import subprocess
@@ -125,13 +126,16 @@ def test_results_do_not_depend_on_the_number_of_workers() -> None:
 
 NOTEBOOK_METRIC = textwrap.dedent(
     """
+    import multiprocessing
+    import sys
     import warnings
     import intarsia as ia
 
-    def edges(graph):  # lives in __main__ of `python -c`: no worker process can import it
+    def edges(graph):  # lives in __main__ of `python -c`: no new process can import it
         return graph.n_edges
 
     if __name__ == "__main__":
+        multiprocessing.set_start_method(sys.argv[1])
         experiment = ia.experiment.Experiment(
             ia.filters.sample(n=100) | ia.discover.dfg(),
             logs=ia.datasets.loan_application(n_cases=200),
@@ -144,6 +148,8 @@ NOTEBOOK_METRIC = textwrap.dedent(
             warnings.simplefilter("always")
             parallel = experiment.run(n_jobs=2).table()
         serial = experiment.run(n_jobs=1).table()
+        # Python's own remark about fork and threads depends on the machine.
+        caught = [w for w in caught if w.category is not DeprecationWarning]
         print("warnings", len(caught))
         for warning in caught:
             text = str(warning.message).replace(chr(10), " ")
@@ -154,26 +160,43 @@ NOTEBOOK_METRIC = textwrap.dedent(
 )
 
 
-@pytest.mark.slow
-def test_a_metric_that_workers_cannot_import_gives_a_warning_and_a_serial_run() -> None:
-    """F-002: what a notebook user gets. Run with ``-I -c`` so that ``sys.path`` is fixed.
+def run_like_a_notebook(method: str) -> subprocess.CompletedProcess[str]:
+    """Run with ``-I -c`` so that ``sys.path`` is fixed.
 
     However pytest is started, the metric lives in ``__main__`` of a process without a main
     file, which is what a notebook cell is to a worker process (audit E-015).
     """
-    done = subprocess.run(
-        [sys.executable, "-I", "-c", NOTEBOOK_METRIC],
+    return subprocess.run(
+        [sys.executable, "-I", "-c", NOTEBOOK_METRIC, method],
         capture_output=True,
         text=True,
         check=True,
         timeout=600,
     )
+
+
+@pytest.mark.slow
+@pytest.mark.parametrize(
+    "method", [m for m in ("spawn", "forkserver") if m in multiprocessing.get_all_start_methods()]
+)
+def test_a_metric_that_workers_cannot_import_gives_a_warning_and_a_serial_run(method: str) -> None:
+    """F-002: what a notebook user gets on macOS, Windows and, from Python 3.14, Linux."""
+    done = run_like_a_notebook(method)
     lines = done.stdout.splitlines()
     assert lines[0] == "warnings 1", done.stdout + done.stderr
     assert lines[1].startswith("message UserWarning"), lines[1]
     assert "edges" in lines[1], lines[1]
     assert "n_jobs" in lines[1] or "serial" in lines[1], lines[1]
     assert lines[2:] == ["errors False", "same True"]
+    assert "Traceback" not in done.stderr
+
+
+@pytest.mark.slow
+@pytest.mark.skipif(sys.platform != "linux", reason="fork is only safe on Linux")
+def test_a_notebook_metric_runs_in_forked_workers_without_a_warning() -> None:
+    """What a notebook user gets on Linux up to Python 3.13."""
+    done = run_like_a_notebook("fork")
+    assert done.stdout.splitlines() == ["warnings 0", "errors False", "same True"], done.stderr
     assert "Traceback" not in done.stderr
 
 

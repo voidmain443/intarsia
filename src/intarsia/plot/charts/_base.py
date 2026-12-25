@@ -29,6 +29,7 @@ from intarsia.core import (
 )
 from intarsia.viz import RenderError, SequentialScale, Theme, get_theme, mix, mpl_style
 from intarsia.viz import theme as use_theme
+from intarsia.viz._mpl import fonts_for, quiet_glyphs
 
 if TYPE_CHECKING:
     from matplotlib.artist import Artist
@@ -159,16 +160,20 @@ def _width(text: str, size: float, bold: bool, family: tuple[str, ...]) -> float
     return float(width)
 
 
-def _family() -> list[str]:
-    """The fonts of the current style; artists of given axes do not know them."""
+def fonts(text: str = "", *, bold: bool = False) -> list[str]:
+    """The fonts of the current style and what ``text`` needs beyond them.
+
+    Every text of a chart that may hold a name from the data gets its family from here, and
+    is measured with it. Artists of given axes do not know the style by themselves.
+    """
     import matplotlib as mpl
 
-    return list(mpl.rcParams["font.family"])
+    return fonts_for(text, mpl.rcParams["font.family"], bold=bold)
 
 
 def text_width(text: str, size: float, *, bold: bool = False) -> float:
     """Width of the widest line, in points, in the font of the current style."""
-    family = tuple(_family())
+    family = tuple(fonts(text, bold=bold))
     return max((_width(line, size, bold, family) for line in text.split("\n") if line), default=0.0)
 
 
@@ -358,7 +363,7 @@ def _legend_box(
     size, line = t.small_font_size * PT, t.small_font_size * PT * 1.55
 
     def words(text: str) -> TextArea:
-        return TextArea(text, textprops={"size": size, "color": t.muted})
+        return TextArea(text, textprops={"size": size, "color": t.muted, "family": fonts(text)})
 
     rows: list[list[Artist]] = [[]]
     used = 0.0
@@ -419,7 +424,8 @@ def styled(theme: str | Theme | None, chart: str) -> Iterator[Theme]:
     mpl = import_optional("matplotlib", purpose=f"{chart}()")
     t = get_theme(theme)
     # Activity names are text, never TeX formulas, even with two dollar signs in them.
-    with use_theme(t), mpl_style(t), mpl.rc_context({"text.parse_math": False}):
+    plain = mpl.rc_context({"text.parse_math": False})
+    with use_theme(t), mpl_style(t), plain, quiet_glyphs():
         yield t
 
 
@@ -448,6 +454,8 @@ class Slot:
     def clear(self) -> None:
         self.insets = (0.0, 0.0, 0.0, 0.0)  # left, bottom, right, top, in points
         self.measured: tuple[float, float] | None = None
+        self.dpi = 0.0  # the resolution of that measure
+        self.wider: dict[float, tuple[float, float, float, float]] = {}  # at other ones
         self.busy = False
 
     def cell(self, ax: Axes, renderer: Any = None) -> tuple[Any, float, float]:
@@ -468,9 +476,34 @@ class Slot:
                 ax.apply_aspect(self(ax, renderer))
                 self.insets = overhang(ax, renderer)
             self.measured = self.size(ax)
+            self.dpi, self.wider = float(ax.figure.dpi), {}
             ax.apply_aspect(self(ax, renderer))
         finally:
             self.busy = False
+
+    def at_resolution(self, ax: Axes, renderer: Any) -> tuple[float, float, float, float]:
+        """The insets at the resolution of the figure now.
+
+        Text is not equally wide in points at every resolution: its glyphs are fitted to the
+        pixels, which can change a short word by a point or two. Where the text needs over a
+        point more than was measured, the axes give way; otherwise the layout stays the same
+        at every resolution.
+        """
+        dpi = float(ax.figure.dpi)
+        if self.measured is None or self.busy or dpi == self.dpi:
+            return self.insets
+        if dpi not in self.wider:
+            self.busy = True
+            try:
+                ax.apply_aspect(self(ax, renderer))
+                now = overhang(ax, renderer)
+            finally:
+                self.busy = False
+            fits = all(b - a <= 1.0 for a, b in zip(self.insets, now, strict=True))
+            self.wider[dpi] = (
+                self.insets if fits else tuple(map(max, self.insets, now))  # type: ignore[assignment]
+            )
+        return self.wider[dpi]
 
     def __call__(self, ax: Axes, renderer: Any) -> Any:
         from matplotlib.transforms import Bbox
@@ -480,7 +513,7 @@ class Slot:
             if max(abs(a - b) for a, b in zip(now, self.measured, strict=True)) > 0.5:
                 self.measure(ax, renderer)  # a layout engine or a new figure size
         box, wide, high = self.cell(ax, renderer)
-        left, bottom, right, top = self.insets
+        left, bottom, right, top = self.at_resolution(ax, renderer)
         x0, y0 = box.x0 + left / wide, box.y0 + bottom / high
         return Bbox.from_bounds(
             x0,
@@ -555,7 +588,7 @@ class Frame:
             pad=5,
             labelsize=self.small,
             labelcolor=t.muted,
-            labelfontfamily=_family(),
+            labelfontfamily=fonts(),
         )
 
     # ------------------------------------------------------------------ measures
@@ -606,6 +639,7 @@ class Frame:
         from matplotlib.ticker import NullLocator
 
         which = self.ax.xaxis if axis == "x" else self.ax.yaxis
+        self.ax.tick_params(axis=axis, labelfontfamily=fonts("".join(labels)))  # type: ignore[arg-type]
         which.set_minor_locator(NullLocator())
         which.set_ticks(list(ticks), labels=list(labels))
 
@@ -645,7 +679,7 @@ class Frame:
         axis.set_major_locator(locator)
         formatter = ConciseDateFormatter(locator, tz=UTC)  # type: ignore[no-untyped-call]
         axis.set_major_formatter(formatter)
-        axis.get_offset_text().set(color=self.t.muted, size=self.small, family=_family())
+        axis.get_offset_text().set(color=self.t.muted, size=self.small, family=fonts())
 
     # ------------------------------------------------------------------ texts
 
@@ -653,6 +687,7 @@ class Frame:
         """Text at a data position, shifted by ``dx`` and ``dy`` points."""
         offset = (style.pop("dx", 0.0), style.pop("dy", 0.0))
         style = {"size": self.small, "color": self.t.muted, "va": "center", **style}
+        style.setdefault("family", fonts(text, bold=style.get("weight") == "bold"))
         coords = style.pop("coords", "data")
         return self.ax.annotate(
             text,
@@ -758,7 +793,7 @@ class Frame:
             made = ax.set_title(title, loc="left", y=1.0, pad=0)
             made.set(
                 size=large,
-                family=_family(),
+                family=fonts(title, bold=True),
                 weight="bold",
                 color=t.ink,
                 va="bottom",

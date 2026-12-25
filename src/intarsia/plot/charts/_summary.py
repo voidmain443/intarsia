@@ -16,6 +16,7 @@ from intarsia.plot.charts._base import (
     Frame,
     count,
     duration_text,
+    fonts,
     need_log,
     percent,
     styled,
@@ -131,6 +132,7 @@ def summary_figure(
 
         def write(x: float, y: float, text: str, size: float, **style: Any) -> None:
             style = {"color": t.ink, "va": "baseline", "ha": "left", **style}
+            style["family"] = fonts(text, bold=style.get("weight") == "bold")
             figure.text(x / w, y / h, text, size=size, **style)
 
         top = h - margin
