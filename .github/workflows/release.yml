@@ -1,0 +1,91 @@
+# Publishing uses PyPI trusted publishing: GitHub proves its identity with a short-lived
+# OIDC token, and no password or API token is stored anywhere.
+#
+# One-time setup, before the first release:
+#   1. In the GitHub repository settings, create the environments `pypi` and `testpypi`.
+#      Require a reviewer for `pypi`.
+#   2. On PyPI and on TestPyPI, add a (pending) trusted publisher for the project `intarsia`
+#      with this repository, the workflow file `release.yml` and the matching environment.
+#
+# Release:  set the version in src/intarsia/_version.py, merge, then push the tag vX.Y.Z.
+# Dry run:  start this workflow by hand; it publishes the current version to TestPyPI only.
+name: Release
+
+on:
+  push:
+    tags: ["v[0-9]*"]
+  workflow_dispatch:
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/ci.yml
+
+  build:
+    name: build
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: false # nothing from a shared cache may end up in a release
+      - run: uv build
+      - name: The tag must match the version of the package
+        if: github.event_name == 'push'
+        run: |
+          test -f "dist/intarsia-${GITHUB_REF_NAME#v}-py3-none-any.whl" || {
+            echo "::error::tag $GITHUB_REF_NAME does not match the built version:" dist/*.whl
+            exit 1
+          }
+      - run: uvx twine check --strict dist/*
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/*
+          if-no-files-found: error
+
+  testpypi:
+    name: publish to TestPyPI (dry run)
+    if: github.event_name == 'workflow_dispatch'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: testpypi
+    permissions:
+      id-token: write # trusted publishing
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          repository-url: https://test.pypi.org/legacy/
+          skip-existing: true # the same version can be tried more than once
+
+  pypi:
+    name: publish to PyPI
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: pypi
+    permissions:
+      id-token: write # trusted publishing
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@release/v1

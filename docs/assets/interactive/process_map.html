@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process map: 7 activities, 7 edges</title>
+<style>html,body{margin:0;background:#ffffff}body{padding:16px;text-align:center}</style>
+</head>
+<body>
+<div class="intarsia-diagram" data-intarsia-root="diagram" style="--ia-tip-bg:#202124;--ia-tip-fg:#ffffff;--ia-accent:#257de0">
+<style>.intarsia-diagram{position:relative;display:inline-block;max-width:100%;line-height:0;vertical-align:top}
+.intarsia-diagram>svg{max-width:100%;height:auto;display:block}
+.intarsia-diagram[data-intarsia-ready]>svg{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}
+.intarsia-diagram[data-intarsia-ready]>svg.ia-drag{cursor:grabbing}
+.intarsia-diagram[data-intarsia-ready] [data-ia-role]{cursor:pointer}
+.intarsia-diagram [data-ia-role]:focus{outline:none}
+.intarsia-diagram [data-ia-role]:focus-visible{outline:2px solid var(--ia-accent);outline-offset:2px;border-radius:4px}
+.intarsia-diagram>svg:focus-visible{outline:2px solid var(--ia-accent);outline-offset:-2px}
+.intarsia-diagram .ia-dim{opacity:.14}
+.intarsia-diagram .ia-hit{stroke:#000;stroke-opacity:0;fill:none;pointer-events:stroke}
+.intarsia-diagram .ia-tip{position:absolute;left:0;top:0;z-index:2;pointer-events:none;box-sizing:border-box;max-width:min(280px,90%);padding:7px 9px;border-radius:6px;background:var(--ia-tip-bg);color:var(--ia-tip-fg);font:12px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.22);white-space:pre-wrap;overflow-wrap:anywhere}
+.intarsia-diagram .ia-tip[hidden]{display:none}
+.intarsia-diagram .ia-hint{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:3;pointer-events:none;padding:4px 11px;border-radius:13px;white-space:nowrap;background:var(--ia-tip-bg);color:var(--ia-tip-fg);opacity:.92;font:12px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.intarsia-diagram .ia-tip-h{font-weight:600}
+.intarsia-diagram .ia-tip-r{display:flex;gap:12px;justify-content:space-between;opacity:.92}
+.intarsia-diagram .ia-tip-r>span:last-child{font-variant-numeric:tabular-nums;text-align:right}
+.intarsia-diagram .ia-tip-p{margin-top:3px;font-size:11px;opacity:.7}
+@media (prefers-reduced-motion:no-preference){.intarsia-diagram [data-ia-role]{transition:opacity .12s}}
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="461.9" height="716.32" viewBox="0 0 461.9 716.32" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process map: 7 activities, 7 edges" style="max-width:100%;height:auto">
+<defs><filter id="intarsia-25e27834-shadow-59a04cc4" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="0" dy="1" result="b"/><feFlood flood-color="#000000" flood-opacity="0.122"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="461.9" height="716.32" fill="#ffffff"/>
+<text x="18" y="32.7" font-size="15" font-weight="bold" fill="#191919">Median waiting time</text>
+<g transform="translate(18 48.75)">
+<g class="edge terminal" data-source="" data-target="visit" data-ia-role="edge" data-ia-from="n0" data-ia-to="n7" data-ia-label="Start → visit" data-ia-info="[[&quot;Cases&quot;,&quot;20K&quot;]]">
+<title>Starts here: 20K</title>
+<path d="M318.56 15C318.56 25.53 318.56 36.06 318.56 46.58" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="318.56,51.75 316.15,46.01 320.98,46.01" fill="#b8b8b8"/>
+</g>
+<g class="edge" data-source="add to cart" data-target="start checkout" data-ia-role="edge" data-ia-from="n1" data-ia-to="n5" data-ia-label="add to cart → start checkout" data-ia-info="[[&quot;Frequency&quot;,&quot;3,667&quot;],[&quot;Mean time between activities&quot;,&quot;52s&quot;],[&quot;Median time between activities&quot;,&quot;35s&quot;],[&quot;Shortest time between activities&quot;,&quot;1.37s&quot;],[&quot;Longest time between activities&quot;,&quot;11m 19s&quot;]]">
+<title>add to cart → start checkout
+Median time between activities: 35s</title>
+<path d="M193.34 260.65C193.34 274.03 193.34 287.42 193.34 300.8" fill="none" stroke="#2c80df" stroke-width="2.39" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,308.02 189.97,300 196.71,300" fill="#2c80df"/>
+</g>
+<g class="edge" data-source="enter payment" data-target="payment failed" data-ia-role="edge" data-ia-from="n2" data-ia-to="n3" data-ia-label="enter payment → payment failed" data-ia-info="[[&quot;Frequency&quot;,&quot;753&quot;],[&quot;Mean time between activities&quot;,&quot;54s&quot;],[&quot;Median time between activities&quot;,&quot;47s&quot;],[&quot;Shortest time between activities&quot;,&quot;6.75s&quot;],[&quot;Longest time between activities&quot;,&quot;5m 2s&quot;]]">
+<title>enter payment → payment failed
+Median time between activities: 47s</title>
+<path d="M170.37 424.77C158.16 433.57 65.7 442.37 65.7 451.17C65.7 457.72 65.7 464.27 65.7 470.82" fill="none" stroke="#206ac5" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="65.7,476.92 62.86,470.14 68.55,470.14" fill="#206ac5"/>
+</g>
+<g class="edge" data-source="enter payment" data-target="purchase" data-ia-role="edge" data-ia-from="n2" data-ia-to="n4" data-ia-label="enter payment → purchase" data-ia-info="[[&quot;Frequency&quot;,&quot;2,914&quot;],[&quot;Mean time between activities&quot;,&quot;53s&quot;],[&quot;Median time between activities&quot;,&quot;47s&quot;],[&quot;Shortest time between activities&quot;,&quot;9.19s&quot;],[&quot;Longest time between activities&quot;,&quot;5m 27s&quot;]]">
+<title>enter payment → purchase
+Median time between activities: 47s</title>
+<path d="M193.34 424.77C193.34 439.82 193.34 454.87 193.34 469.92" fill="none" stroke="#206ac5" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,476.92 190.08,469.14 196.6,469.14" fill="#206ac5"/>
+</g>
+<g class="edge" data-source="start checkout" data-target="enter payment" data-ia-role="edge" data-ia-from="n5" data-ia-to="n2" data-ia-label="start checkout → enter payment" data-ia-info="[[&quot;Frequency&quot;,&quot;3,667&quot;],[&quot;Mean time between activities&quot;,&quot;1m 22s&quot;],[&quot;Median time between activities&quot;,&quot;1m 12s&quot;],[&quot;Shortest time between activities&quot;,&quot;11s&quot;],[&quot;Longest time between activities&quot;,&quot;7m 20s&quot;]]">
+<title>start checkout → enter payment
+Median time between activities: 1m 12s</title>
+<path d="M193.34 348.02C193.34 357.86 193.34 367.71 193.34 377.55" fill="none" stroke="#0e3d7e" stroke-width="2.39" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,384.77 189.97,376.75 196.71,376.75" fill="#0e3d7e"/>
+</g>
+<g class="edge" data-source="view product" data-target="add to cart" data-ia-role="edge" data-ia-from="n6" data-ia-to="n1" data-ia-label="view product → add to cart" data-ia-info="[[&quot;Frequency&quot;,&quot;6,734&quot;],[&quot;Mean time between activities&quot;,&quot;30s&quot;],[&quot;Median time between activities&quot;,&quot;25s&quot;],[&quot;Shortest time between activities&quot;,&quot;2.37s&quot;],[&quot;Longest time between activities&quot;,&quot;3m 26s&quot;]]">
+<title>view product → add to cart
+Median time between activities: 25s</title>
+<path d="M296.02 168.5C284.04 177.3 193.34 186.1 193.34 194.9C193.34 200.83 193.34 206.77 193.34 212.7" fill="none" stroke="#4294ee" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,220.65 189.63,211.82 197.05,211.82" fill="#4294ee"/>
+</g>
+<g class="edge" data-source="view product" data-target="view product" data-ia-role="edge" data-ia-from="n6" data-ia-to="n6" data-ia-label="view product → view product" data-ia-info="[[&quot;Frequency&quot;,&quot;30.3K&quot;],[&quot;Mean time between activities&quot;,&quot;45s&quot;],[&quot;Median time between activities&quot;,&quot;33s&quot;],[&quot;Shortest time between activities&quot;,&quot;1.27s&quot;],[&quot;Longest time between activities&quot;,&quot;11m 5s&quot;]]">
+<title>view product → view product
+Median time between activities: 33s</title>
+<path d="M376.99 141.5C386.89 139.7 394.99 142.92 394.99 148.5C394.99 151.73 392.27 154.17 388.06 155.3" fill="none" stroke="#2f85e4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="376.99,155.5 389.04,149.77 389.52,160.09" fill="#2f85e4"/>
+</g>
+<g class="edge" data-source="visit" data-target="view product" data-ia-role="edge" data-ia-from="n7" data-ia-to="n6" data-ia-label="visit → view product" data-ia-info="[[&quot;Frequency&quot;,&quot;20K&quot;],[&quot;Mean time between activities&quot;,&quot;45s&quot;],[&quot;Median time between activities&quot;,&quot;33s&quot;],[&quot;Shortest time between activities&quot;,&quot;1.25s&quot;],[&quot;Longest time between activities&quot;,&quot;11m 22s&quot;]]">
+<title>visit → view product
+Median time between activities: 33s</title>
+<path d="M318.56 91.75C318.56 100.68 318.56 109.61 318.56 118.54" fill="none" stroke="#2f85e4" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="318.56,128.5 313.92,117.43 323.21,117.43" fill="#2f85e4"/>
+</g>
+<g class="edge terminal" data-source="add to cart" data-target="" data-ia-role="edge" data-ia-from="n1" data-ia-to="n8" data-ia-label="add to cart → End" data-ia-info="[[&quot;Cases&quot;,&quot;3,067&quot;]]">
+<title>Ends here: 3,067</title>
+<path d="M210.85 260.65C220.16 267.86 290.62 275.06 290.62 282.27C290.62 369.07 290.62 455.87 290.62 542.67C290.62 549.95 308.71 557.22 314.96 564.5" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="317.06,569.22 312.39,565.1 316.73,563" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="payment failed" data-target="" data-ia-role="edge" data-ia-from="n3" data-ia-to="n8" data-ia-label="payment failed → End" data-ia-info="[[&quot;Cases&quot;,&quot;753&quot;]]">
+<title>Ends here: 753</title>
+<path d="M65.7 516.92C65.7 525.5 65.7 534.08 65.7 542.67C65.7 550.82 278.8 558.97 310.22 567.12" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="314.06,570.57 308.08,568.84 311.11,565.09" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="purchase" data-target="" data-ia-role="edge" data-ia-from="n4" data-ia-to="n8" data-ia-label="purchase → End" data-ia-info="[[&quot;Cases&quot;,&quot;2,914&quot;]]">
+<title>Ends here: 2,914</title>
+<path d="M193.34 516.92C193.34 525.5 193.34 534.08 193.34 542.67C193.34 550.53 290.94 558.39 311.71 566.26" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="315.56,569.69 309.6,567.91 312.66,564.19" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="view product" data-target="" data-ia-role="edge" data-ia-from="n6" data-ia-to="n8" data-ia-label="view product → End" data-ia-info="[[&quot;Cases&quot;,&quot;13.3K&quot;]]">
+<title>Ends here: 13.3K</title>
+<path d="M318.56 168.5C318.56 300.3 318.56 432.1 318.56 563.9" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="318.56,569.07 316.15,563.33 320.98,563.33" fill="#b8b8b8"/>
+</g>
+<g class="node start" data-ia-role="node" data-ia-key="n0" data-ia-label="Start" transform="translate(318.56 7.5)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#1f9d66"/>
+</g>
+<g class="node activity" data-activity="add to cart" data-ia-role="node" data-ia-key="n1" data-ia-label="add to cart" data-ia-info="[[&quot;Frequency&quot;,&quot;6,734&quot;],[&quot;Cases ending here&quot;,&quot;3,067&quot;]]" transform="translate(193.34 240.65)">
+<title>add to cart
+Frequency: 6,734</title>
+<rect x="-50.62" y="-20" width="101.25" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-25e27834-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">add to cart</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">6,734</text>
+</g>
+<g class="node activity" data-activity="enter payment" data-ia-role="node" data-ia-key="n2" data-ia-label="enter payment" data-ia-info="[[&quot;Frequency&quot;,&quot;3,667&quot;]]" transform="translate(193.34 404.77)">
+<title>enter payment
+Frequency: 3,667</title>
+<rect x="-64.66" y="-20" width="129.33" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-25e27834-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">enter payment</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">3,667</text>
+</g>
+<g class="node activity" data-activity="payment failed" data-ia-role="node" data-ia-key="n3" data-ia-label="payment failed" data-ia-info="[[&quot;Frequency&quot;,&quot;753&quot;],[&quot;Cases ending here&quot;,&quot;753&quot;]]" transform="translate(65.7 496.92)">
+<title>payment failed
+Frequency: 753</title>
+<rect x="-65.7" y="-20" width="131.41" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-25e27834-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">payment failed</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">753</text>
+</g>
+<g class="node activity" data-activity="purchase" data-ia-role="node" data-ia-key="n4" data-ia-label="purchase" data-ia-info="[[&quot;Frequency&quot;,&quot;2,914&quot;],[&quot;Cases ending here&quot;,&quot;2,914&quot;]]" transform="translate(193.34 496.92)">
+<title>purchase
+Frequency: 2,914</title>
+<rect x="-43.93" y="-20" width="87.86" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-25e27834-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">purchase</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">2,914</text>
+</g>
+<g class="node activity" data-activity="start checkout" data-ia-role="node" data-ia-key="n5" data-ia-label="start checkout" data-ia-info="[[&quot;Frequency&quot;,&quot;3,667&quot;]]" transform="translate(193.34 328.02)">
+<title>start checkout
+Frequency: 3,667</title>
+<rect x="-63.69" y="-20" width="127.38" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-25e27834-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">start checkout</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">3,667</text>
+</g>
+<g class="node activity" data-activity="view product" data-ia-role="node" data-ia-key="n6" data-ia-label="view product" data-ia-info="[[&quot;Frequency&quot;,&quot;50.3K&quot;],[&quot;Cases ending here&quot;,&quot;13.3K&quot;]]" transform="translate(318.56 148.5)">
+<title>view product
+Frequency: 50.3K</title>
+<rect x="-58.42" y="-20" width="116.85" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-25e27834-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">view product</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">50.3K</text>
+</g>
+<g class="node activity" data-activity="visit" data-ia-role="node" data-ia-key="n7" data-ia-label="visit" data-ia-info="[[&quot;Frequency&quot;,&quot;20K&quot;],[&quot;Cases starting here&quot;,&quot;20K&quot;]]" transform="translate(318.56 71.75)">
+<title>visit
+Frequency: 20K</title>
+<rect x="-26" y="-20" width="52" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-25e27834-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">visit</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">20K</text>
+</g>
+<g class="node end" data-ia-role="node" data-ia-key="n8" data-ia-label="End" transform="translate(318.56 576.57)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#d4555a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#d4555a"/>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n0" data-ia-to="n7" data-ia-label="Start → visit" data-ia-info="[[&quot;Cases&quot;,&quot;20K&quot;]]">
+<rect x="304.17" y="26" width="28.78" height="14.75" rx="3" fill="#ffffff"/>
+<text x="318.56" y="37.28" font-size="11" text-anchor="middle" fill="#8a8a8a">20K</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n1" data-ia-to="n5" data-ia-label="add to cart → start checkout" data-ia-info="[[&quot;Frequency&quot;,&quot;3,667&quot;],[&quot;Mean time between activities&quot;,&quot;52s&quot;],[&quot;Median time between activities&quot;,&quot;35s&quot;],[&quot;Shortest time between activities&quot;,&quot;1.37s&quot;],[&quot;Longest time between activities&quot;,&quot;11m 19s&quot;]]">
+<rect x="179.88" y="282.27" width="26.91" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="293.55" font-size="11" text-anchor="middle" fill="#666666">35s</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n2" data-ia-to="n3" data-ia-label="enter payment → payment failed" data-ia-info="[[&quot;Frequency&quot;,&quot;753&quot;],[&quot;Mean time between activities&quot;,&quot;54s&quot;],[&quot;Median time between activities&quot;,&quot;47s&quot;],[&quot;Shortest time between activities&quot;,&quot;6.75s&quot;],[&quot;Longest time between activities&quot;,&quot;5m 2s&quot;]]">
+<rect x="52.25" y="451.17" width="26.91" height="14.75" rx="3" fill="#ffffff"/>
+<text x="65.7" y="462.45" font-size="11" text-anchor="middle" fill="#666666">47s</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n2" data-ia-to="n4" data-ia-label="enter payment → purchase" data-ia-info="[[&quot;Frequency&quot;,&quot;2,914&quot;],[&quot;Mean time between activities&quot;,&quot;53s&quot;],[&quot;Median time between activities&quot;,&quot;47s&quot;],[&quot;Shortest time between activities&quot;,&quot;9.19s&quot;],[&quot;Longest time between activities&quot;,&quot;5m 27s&quot;]]">
+<rect x="179.88" y="451.17" width="26.91" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="462.45" font-size="11" text-anchor="middle" fill="#666666">47s</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n5" data-ia-to="n2" data-ia-label="start checkout → enter payment" data-ia-info="[[&quot;Frequency&quot;,&quot;3,667&quot;],[&quot;Mean time between activities&quot;,&quot;1m 22s&quot;],[&quot;Median time between activities&quot;,&quot;1m 12s&quot;],[&quot;Shortest time between activities&quot;,&quot;11s&quot;],[&quot;Longest time between activities&quot;,&quot;7m 20s&quot;]]">
+<rect x="168.99" y="359.02" width="48.69" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="370.3" font-size="11" text-anchor="middle" fill="#666666">1m 12s</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n6" data-ia-to="n1" data-ia-label="view product → add to cart" data-ia-info="[[&quot;Frequency&quot;,&quot;6,734&quot;],[&quot;Mean time between activities&quot;,&quot;30s&quot;],[&quot;Median time between activities&quot;,&quot;25s&quot;],[&quot;Shortest time between activities&quot;,&quot;2.37s&quot;],[&quot;Longest time between activities&quot;,&quot;3m 26s&quot;]]">
+<rect x="179.88" y="194.9" width="26.91" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="206.18" font-size="11" text-anchor="middle" fill="#666666">25s</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n6" data-ia-to="n6" data-ia-label="view product → view product" data-ia-info="[[&quot;Frequency&quot;,&quot;30.3K&quot;],[&quot;Mean time between activities&quot;,&quot;45s&quot;],[&quot;Median time between activities&quot;,&quot;33s&quot;],[&quot;Shortest time between activities&quot;,&quot;1.27s&quot;],[&quot;Longest time between activities&quot;,&quot;11m 5s&quot;]]">
+<rect x="398.99" y="141.12" width="26.91" height="14.75" rx="3" fill="#ffffff"/>
+<text x="412.44" y="152.41" font-size="11" text-anchor="middle" fill="#666666">33s</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n7" data-ia-to="n6" data-ia-label="visit → view product" data-ia-info="[[&quot;Frequency&quot;,&quot;20K&quot;],[&quot;Mean time between activities&quot;,&quot;45s&quot;],[&quot;Median time between activities&quot;,&quot;33s&quot;],[&quot;Shortest time between activities&quot;,&quot;1.25s&quot;],[&quot;Longest time between activities&quot;,&quot;11m 22s&quot;]]">
+<rect x="305.11" y="102.75" width="26.91" height="14.75" rx="3" fill="#ffffff"/>
+<text x="318.56" y="114.03" font-size="11" text-anchor="middle" fill="#666666">33s</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n1" data-ia-to="n8" data-ia-label="add to cart → End" data-ia-info="[[&quot;Cases&quot;,&quot;3,067&quot;]]">
+<rect x="271" y="397.39" width="39.23" height="14.75" rx="3" fill="#ffffff"/>
+<text x="290.62" y="408.67" font-size="11" text-anchor="middle" fill="#8a8a8a">3,067</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n3" data-ia-to="n8" data-ia-label="payment failed → End" data-ia-info="[[&quot;Cases&quot;,&quot;753&quot;]]">
+<rect x="51.64" y="527.92" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="65.7" y="539.2" font-size="11" text-anchor="middle" fill="#8a8a8a">753</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n4" data-ia-to="n8" data-ia-label="purchase → End" data-ia-info="[[&quot;Cases&quot;,&quot;2,914&quot;]]">
+<rect x="173.72" y="527.92" width="39.23" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="539.2" font-size="11" text-anchor="middle" fill="#8a8a8a">2,914</text>
+</g>
+<g class="edge-label" data-ia-role="label" data-ia-from="n6" data-ia-to="n8" data-ia-label="view product → End" data-ia-info="[[&quot;Cases&quot;,&quot;13.3K&quot;]]">
+<rect x="298.62" y="359.02" width="39.89" height="14.75" rx="3" fill="#ffffff"/>
+<text x="318.56" y="370.3" font-size="11" text-anchor="middle" fill="#8a8a8a">13.3K</text>
+</g>
+</g>
+<g transform="translate(18 652.82)">
+<g class="legend" transform="translate(2.43 0)">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Median time between activities (arrows)</text>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="#b3b3b3"/>
+<rect x="4.06" y="17.75" width="121.94" height="8" fill="#a6b2c0"/>
+<rect x="6.09" y="17.75" width="119.91" height="8" fill="#a1b2c5"/>
+<rect x="8.12" y="17.75" width="117.88" height="8" fill="#9bb1ca"/>
+<rect x="10.16" y="17.75" width="115.84" height="8" fill="#96b1cf"/>
+<rect x="12.19" y="17.75" width="113.81" height="8" fill="#90b0d4"/>
+<rect x="14.22" y="17.75" width="111.78" height="8" fill="#8bafd8"/>
+<rect x="16.25" y="17.75" width="109.75" height="8" fill="#85afdd"/>
+<rect x="18.28" y="17.75" width="107.72" height="8" fill="#7faee2"/>
+<rect x="20.31" y="17.75" width="105.69" height="8" fill="#79ade6"/>
+<rect x="22.34" y="17.75" width="103.66" height="8" fill="#73aceb"/>
+<rect x="24.38" y="17.75" width="101.62" height="8" fill="#6cabf0"/>
+<rect x="26.41" y="17.75" width="99.59" height="8" fill="#67a9f1"/>
+<rect x="28.44" y="17.75" width="97.56" height="8" fill="#63a7f1"/>
+<rect x="30.47" y="17.75" width="95.53" height="8" fill="#5fa5f0"/>
+<rect x="32.5" y="17.75" width="93.5" height="8" fill="#5ba2f0"/>
+<rect x="34.53" y="17.75" width="91.47" height="8" fill="#57a0f0"/>
+<rect x="36.56" y="17.75" width="89.44" height="8" fill="#539def"/>
+<rect x="38.59" y="17.75" width="87.41" height="8" fill="#4f9bef"/>
+<rect x="40.62" y="17.75" width="85.38" height="8" fill="#4b99ef"/>
+<rect x="42.66" y="17.75" width="83.34" height="8" fill="#4696ee"/>
+<rect x="44.69" y="17.75" width="81.31" height="8" fill="#4294ee"/>
+<rect x="46.72" y="17.75" width="79.28" height="8" fill="#3d91ee"/>
+<rect x="48.75" y="17.75" width="77.25" height="8" fill="#388fed"/>
+<rect x="50.78" y="17.75" width="75.22" height="8" fill="#348ced"/>
+<rect x="52.81" y="17.75" width="73.19" height="8" fill="#328aeb"/>
+<rect x="54.84" y="17.75" width="71.16" height="8" fill="#3188e8"/>
+<rect x="56.88" y="17.75" width="69.12" height="8" fill="#2f86e6"/>
+<rect x="58.91" y="17.75" width="67.09" height="8" fill="#2e83e3"/>
+<rect x="60.94" y="17.75" width="65.06" height="8" fill="#2d81e1"/>
+<rect x="62.97" y="17.75" width="63.03" height="8" fill="#2c7fde"/>
+<rect x="65" y="17.75" width="61" height="8" fill="#2a7ddc"/>
+<rect x="67.03" y="17.75" width="58.97" height="8" fill="#297bd9"/>
+<rect x="69.06" y="17.75" width="56.94" height="8" fill="#2878d7"/>
+<rect x="71.09" y="17.75" width="54.91" height="8" fill="#2776d4"/>
+<rect x="73.12" y="17.75" width="52.88" height="8" fill="#2574d2"/>
+<rect x="75.16" y="17.75" width="50.84" height="8" fill="#2472cf"/>
+<rect x="77.19" y="17.75" width="48.81" height="8" fill="#2370cd"/>
+<rect x="79.22" y="17.75" width="46.78" height="8" fill="#226eca"/>
+<rect x="81.25" y="17.75" width="44.75" height="8" fill="#216cc8"/>
+<rect x="83.28" y="17.75" width="42.72" height="8" fill="#206ac5"/>
+<rect x="85.31" y="17.75" width="40.69" height="8" fill="#1f68c2"/>
+<rect x="87.34" y="17.75" width="38.66" height="8" fill="#1e66c0"/>
+<rect x="89.38" y="17.75" width="36.62" height="8" fill="#1d64bd"/>
+<rect x="91.41" y="17.75" width="34.59" height="8" fill="#1c62bb"/>
+<rect x="93.44" y="17.75" width="32.56" height="8" fill="#1b60b8"/>
+<rect x="95.47" y="17.75" width="30.53" height="8" fill="#1a5eb5"/>
+<rect x="97.5" y="17.75" width="28.5" height="8" fill="#195cb3"/>
+<rect x="99.53" y="17.75" width="26.47" height="8" fill="#195ab0"/>
+<rect x="101.56" y="17.75" width="24.44" height="8" fill="#1858ae"/>
+<rect x="103.59" y="17.75" width="22.41" height="8" fill="#1756ab"/>
+<rect x="105.62" y="17.75" width="20.38" height="8" fill="#1654a7"/>
+<rect x="107.66" y="17.75" width="18.34" height="8" fill="#1552a4"/>
+<rect x="109.69" y="17.75" width="16.31" height="8" fill="#1550a0"/>
+<rect x="111.72" y="17.75" width="14.28" height="8" fill="#144e9c"/>
+<rect x="113.75" y="17.75" width="12.25" height="8" fill="#134c99"/>
+<rect x="115.78" y="17.75" width="10.22" height="8" fill="#134a95"/>
+<rect x="117.81" y="17.75" width="8.19" height="8" fill="#124891"/>
+<rect x="119.84" y="17.75" width="6.16" height="8" fill="#11468e"/>
+<rect x="121.88" y="17.75" width="4.12" height="8" fill="#10448a"/>
+<rect x="123.91" y="17.75" width="2.09" height="8" fill="#104287"/>
+<rect x="125.94" y="17.75" width="0.06" height="8" fill="#0f4083"/>
+<path d="M126 17.75C128.21 17.75 130 19.54 130 21.75L130 21.75C130 23.96 128.21 25.75 126 25.75Z" fill="#0e3d7e"/>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0s</text>
+<path d="M36.13 27.75L36.13 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="36.13" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">20s</text>
+<path d="M72.26 27.75L72.26 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="72.26" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">40s</text>
+<path d="M108.39 27.75L108.39 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="108.39" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">1m</text>
+</g>
+</g>
+<g transform="translate(278.23 652.82)">
+<g>
+<text x="0" y="10.78" font-size="11" fill="#666666">Frequency (arrows)</text>
+<path d="M0 26.62L28 26.62" fill="none" stroke="#949494" stroke-width="1.73" stroke-linejoin="round"/>
+<text x="34" y="30.53" font-size="11" fill="#666666">1,000</text>
+<path d="M78.23 26.62L106.23 26.62" fill="none" stroke="#949494" stroke-width="4.25" stroke-linejoin="round"/>
+<text x="112.23" y="30.53" font-size="11" fill="#666666">20K</text>
+</g>
+</g>
+</svg>
+<div class="ia-tip" role="status" hidden></div>
+</div>
+<script>(function(){
+"use strict";
+var roots=document.querySelectorAll(
+'.intarsia-diagram[data-intarsia-root~="diagram"]:not([data-intarsia-ready])');
+Array.prototype.forEach.call(roots,function(root){
+var svg=root.querySelector('svg');var tip=root.querySelector('.ia-tip');
+if(!svg||!tip||!svg.viewBox||!svg.viewBox.baseVal){return;}
+root.setAttribute('data-intarsia-ready','');
+var NS='http://www.w3.org/2000/svg';
+var base=svg.viewBox.baseVal;var home=[base.x,base.y,base.width,base.height];
+var vb=home.slice();
+var items=Array.prototype.slice.call(svg.querySelectorAll('[data-ia-role]'));
+var pinned=null,shown=null;
+function attr(el,name){return el.getAttribute('data-ia-'+name);}
+function setView(){svg.setAttribute('viewBox',vb.join(' '));}
+function point(cx,cy){var r=svg.getBoundingClientRect();
+return [vb[0]+(cx-r.left)/r.width*vb[2],vb[1]+(cy-r.top)/r.height*vb[3]];}
+function zoom(factor,cx,cy){var w=Math.min(Math.max(vb[2]*factor,home[2]/24),home[2]*3);
+var k=w/vb[2];var p=point(cx,cy);
+vb=[p[0]-(p[0]-vb[0])*k,p[1]-(p[1]-vb[1])*k,w,vb[3]*k];setView();}
+function center(){var r=svg.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2];}
+function related(el){var role=attr(el,'role');var out=[];
+if(role==='node'){var key=attr(el,'key');var ends=[];
+items.forEach(function(i){if(attr(i,'role')!=='node'&&key!==null&&(attr(i,'from')===key||
+attr(i,'to')===key)){out.push(i);ends.push(attr(i,'from'),attr(i,'to'));}});
+items.forEach(function(i){if(i===el||(attr(i,'role')==='node'&&ends.indexOf(attr(i,
+'key'))>=0)){out.push(i);}});
+}else{var f=attr(el,'from'),t=attr(el,'to');
+items.forEach(function(i){var r=attr(i,'role');
+if(i===el||(r==='node'&&(attr(i,'key')===f||attr(i,'key')===t))||(r!=='node'&&attr(i,
+'from')===f&&attr(i,'to')===t)){out.push(i);}});}
+return out;}
+function emphasize(el){var keep=el?related(el):null;
+items.forEach(function(i){if(keep&&keep.indexOf(i)<0){i.classList.add('ia-dim');}else{
+i.classList.remove('ia-dim');}});}
+function line(cls,a,b){var d=document.createElement('div');d.className=cls;
+if(b===undefined){d.textContent=a;}else{var x=document.createElement('span');x.textContent=a;
+var y=document.createElement('span');y.textContent=b;d.appendChild(x);d.appendChild(y);}
+return d;}
+function fill(el){while(tip.firstChild){tip.removeChild(tip.firstChild);}
+var label=attr(el,'label');if(label){tip.appendChild(line('ia-tip-h',label));}
+var rows=[];try{rows=JSON.parse(attr(el,'info')||'[]');}catch(e){rows=[];}
+if(Array.isArray(rows)){rows.forEach(function(r){if(Array.isArray(r)&&r.length===2){
+tip.appendChild(line('ia-tip-r',String(r[0]),String(r[1])));}});}
+if(pinned===el){tip.appendChild(line('ia-tip-p',
+'pinned \u00b7 click again or press Esc to release'));}
+return tip.firstChild!==null;}
+function place(cx,cy){var r=root.getBoundingClientRect();var w=tip.offsetWidth,
+h=tip.offsetHeight;var el=shown,avoid=[],a;
+if(el&&attr(el,'role')==='node'){a=el.getBoundingClientRect();avoid.push(a);}
+else{a={left:cx-12,top:cy-12,right:cx+12,bottom:cy+12};avoid.push(a);
+if(el){related(el).forEach(function(i){
+if(attr(i,'role')!=='edge'){avoid.push(i.getBoundingClientRect());}});}}
+var g=10,W=document.documentElement.clientWidth,H=document.documentElement.clientHeight;
+var spots=[[a.right+g,a.top],[a.left-w-g,a.top],[a.left,a.bottom+g],[a.left,a.top-h-g],
+[a.right+g,a.bottom+g],[a.left-w-g,a.bottom+g],[a.right+g,a.top-h-g],[a.left-w-g,a.top-h-g]];
+var best=null,cost=Infinity;
+spots.forEach(function(p){var x=Math.min(Math.max(p[0],4),Math.max(4,W-w-4));
+var y=Math.min(Math.max(p[1],4),Math.max(4,H-h-4));var k=0;
+avoid.forEach(function(b){var ox=Math.min(x+w,b.right)-Math.max(x,b.left);
+var oy=Math.min(y+h,b.bottom)-Math.max(y,b.top);if(ox>0&&oy>0){k+=ox*oy;}});
+if(k<cost){cost=k;best=[x,y];}});
+tip.style.transform='translate('+Math.round(best[0]-r.left)+'px,'+Math.round(best[1]-r.top)+
+'px)';}
+function show(el,cx,cy){shown=el;emphasize(el);
+if(fill(el)){tip.hidden=false;place(cx,cy);}else{tip.hidden=true;}}
+function anchor(el){var r=el.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2];
+}
+function hide(){shown=null;
+if(pinned){var a=anchor(pinned);show(pinned,a[0],a[1]);}else{emphasize(null);tip.hidden=true;}}
+function pin(el){if(pinned===el){pinned=null;}else{pinned=el;}
+items.forEach(function(i){i.setAttribute('aria-pressed',i===pinned?'true':'false');});
+if(pinned){var a=anchor(pinned);show(pinned,a[0],a[1]);}else{hide();}}
+items.forEach(function(el){
+var title=null;for(var c=el.firstElementChild;c;c=c.nextElementSibling){
+if(c.tagName.toLowerCase()==='title'){title=c;break;}}
+var name=attr(el,'label')||'';var rows=[];try{rows=JSON.parse(attr(el,'info')||'[]');}catch(e){
+rows=[];}
+if(Array.isArray(rows)){rows.forEach(function(r){if(Array.isArray(r)&&r.length===2){
+name+=', '+r[0]+' '+r[1];}});}
+if(title){el.removeChild(title);}
+if(attr(el,'role')==='label'){return;}
+el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-pressed',
+'false');
+if(name){el.setAttribute('aria-label',name);}
+if(attr(el,'role')==='edge'){var path=el.querySelector('path');
+if(path){var hit=document.createElementNS(NS,'path');hit.setAttribute('d',
+path.getAttribute('d'));
+hit.setAttribute('class','ia-hit');hit.setAttribute('stroke-width','14');el.appendChild(hit);}}
+el.addEventListener('pointerenter',function(e){if(!pinned&&e.pointerType!=='touch'){show(el,
+e.clientX,e.clientY);}});
+el.addEventListener('pointermove',function(e){if(!pinned&&shown===el&&e.pointerType!=='touch'){
+place(e.clientX,e.clientY);}});
+el.addEventListener('pointerleave',function(){if(!pinned&&shown===el){hide();}});
+el.addEventListener('focus',function(){if(!pinned){var a=anchor(el);show(el,a[0],a[1]);}});
+el.addEventListener('blur',function(){if(!pinned&&shown===el){hide();}});
+el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();
+e.stopPropagation();pin(el);}});
+el.addEventListener('click',function(e){if(moved){return;}e.stopPropagation();pin(el);});
+});
+var pointers={},moved=false,start=null,gap=0;
+function count(){return Object.keys(pointers).length;}
+function spread(){var k=Object.keys(pointers);var a=pointers[k[0]],b=pointers[k[1]];
+return [Math.hypot(a[0]-b[0],a[1]-b[1]),(a[0]+b[0])/2,(a[1]+b[1])/2];}
+svg.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button!==0){return;
+}
+pointers[e.pointerId]=[e.clientX,e.clientY];
+if(count()===1){moved=false;start=[e.clientX,e.clientY];}else if(count()===2){gap=spread()[0];
+moved=true;}});
+svg.addEventListener('pointermove',function(e){if(!(e.pointerId in pointers)){return;}
+var last=pointers[e.pointerId];pointers[e.pointerId]=[e.clientX,e.clientY];
+if(count()===1){if(!moved&&Math.hypot(e.clientX-start[0],e.clientY-start[1])<4){
+pointers[e.pointerId]=last;return;}
+if(!moved){moved=true;svg.classList.add('ia-drag');try{svg.setPointerCapture(e.pointerId);}
+catch(x){}}
+var r=svg.getBoundingClientRect();
+vb[0]-=(e.clientX-last[0])/r.width*vb[2];vb[1]-=(e.clientY-last[1])/r.height*vb[3];setView();
+}else if(count()===2){var s=spread();if(gap>0&&s[0]>0){zoom(gap/s[0],s[1],s[2]);}gap=s[0];}});
+function release(e){if(!(e.pointerId in pointers)){return;}delete pointers[e.pointerId];
+if(count()===0){svg.classList.remove('ia-drag');setTimeout(function(){moved=false;},0);}}
+svg.addEventListener('pointerup',release);svg.addEventListener('pointercancel',release);
+var hinted=false;
+function hint(){if(hinted){return;}hinted=true;var d=document.createElement('div');
+d.className='ia-hint';
+d.textContent=(/Mac|iPhone|iPad/.test(navigator.platform||'')?'\u2318':'Ctrl')+
+' + scroll to zoom';root.appendChild(d);
+setTimeout(function(){if(d.parentNode){d.parentNode.removeChild(d);}},2600);}
+svg.addEventListener('wheel',function(e){
+if(!(e.ctrlKey||e.metaKey)){hint();return;}
+e.preventDefault();var d=e.deltaY*(e.deltaMode===1?16:1);
+var k=(e.ctrlKey&&d!==Math.round(d))?0.012:0.0022;
+zoom(Math.exp(Math.max(-60,Math.min(60,d))*k),e.clientX,e.clientY);},{passive:false});
+svg.addEventListener('dblclick',function(e){e.preventDefault();vb=home.slice();setView();});
+svg.addEventListener('click',function(){if(!moved&&pinned){pin(pinned);}});
+svg.setAttribute('tabindex','0');
+root.addEventListener('keydown',function(e){
+if(/^(INPUT|SELECT|BUTTON|TEXTAREA)$/.test(e.target.tagName)){return;}
+var c=center();var step=vb[2]*0.08;
+if(e.key==='Escape'){if(pinned){pin(pinned);}}
+else if(e.key==='+'||e.key==='='){zoom(1/1.25,c[0],c[1]);}
+else if(e.key==='-'||e.key==='_'){zoom(1.25,c[0],c[1]);}
+else if(e.key==='0'){vb=home.slice();setView();}
+else if(e.key==='ArrowLeft'){vb[0]-=step;setView();}
+else if(e.key==='ArrowRight'){vb[0]+=step;setView();}
+else if(e.key==='ArrowUp'){vb[1]-=step;setView();}
+else if(e.key==='ArrowDown'){vb[1]+=step;setView();}
+else{return;}
+e.preventDefault();});
+});
+})();</script>
+</body>
+</html>

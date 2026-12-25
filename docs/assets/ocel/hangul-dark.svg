@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412.62" height="888.45" viewBox="0 0 412.62 888.45" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="주문 처리: 객체 중심 프로세스">
+<rect width="412.62" height="888.45" fill="#191919"/>
+<text x="18" y="32.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="15" font-weight="bold" fill="#efefef">주문 처리: 객체 중심 프로세스</text>
+<g transform="translate(18 48.75)">
+<g class="edge" data-object-type="상품">
+<title>상품: 3 start with 주문 접수</title>
+<path d="M199.07 22.75C199.07 33 199.07 43.25 199.07 53.5C199.07 55.1 199.08 56.7 199.1 58.31" fill="none" stroke="#00a888" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="199.18,68.64 194.27,57.2 203.91,57.12" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="상품">
+<title>상품: 배송 출발 → 배송 완료, 3 times</title>
+<path d="M294.89 396.92C295.98 401.92 304.23 406.92 304.23 411.92C304.23 417.17 304.23 422.42 304.23 427.67C304.23 435.01 289.78 442.34 280.76 449.67" fill="none" stroke="#00a888" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="274.07,457.55 278.06,445.75 285.29,452.14" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="상품">
+<title>상품: 상품 집품 → 포장 완료, 3 times</title>
+<path d="M334.35 217.42C334.35 227.67 334.35 237.92 334.35 248.17C334.35 251.66 319.58 255.15 309.29 258.64" fill="none" stroke="#00a888" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="300.01,263.17 308.33,253.91 312.45,262.63" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="상품">
+<title>상품: 주문 접수 → 상품 집품, 3 times</title>
+<path d="M223.52 112.64C236.45 122.65 334.35 132.66 334.35 142.67C334.35 149.48 334.35 156.28 334.35 163.09" fill="none" stroke="#00a888" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334.35,173.42 329.53,161.94 339.17,161.94" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="상품">
+<title>상품: 포장 완료 → 배송 출발, 3 times</title>
+<path d="M294.59 307.17C295.71 312.17 304.23 317.17 304.23 322.17C304.23 327.42 304.23 332.67 304.23 337.92C304.23 340.13 302.58 342.33 300.63 344.54" fill="none" stroke="#00a888" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="294.59,352.92 297.49,340.81 305.27,346.52" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="고객">
+<title>고객: 결제 확인 → 배송 완료, 2 times</title>
+<path d="M130.16 396.92C130.16 407.17 130.16 417.42 130.16 427.67C130.16 436.47 204.58 445.27 230.59 454.07" fill="none" stroke="#338ced" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="238.07,457.55 228.13,457.29 231.3,450.27" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="고객">
+<title>고객: 주문 접수 → 결제 확인, 2 times</title>
+<path d="M179.22 112.64C171.92 122.65 116.64 132.66 116.64 142.67C116.64 207.76 116.64 272.84 116.64 337.92C116.64 340.57 118.74 343.21 120.86 345.86" fill="none" stroke="#338ced" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="125.12,352.92 117.01,347.17 123.55,343.1" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="배송">
+<title>배송: 2 start with 포장 완료</title>
+<path d="M247.07 205.8C247.07 219.92 247.07 234.05 247.07 248.17C247.07 251.95 265.86 255.73 276.91 259.51" fill="none" stroke="#e76624" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="284.3,263.17 274.37,262.69 277.7,255.74" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="배송">
+<title>배송: 배송 출발 → 배송 완료, 2 times</title>
+<path d="M282.89 396.92C278 401.92 240.95 406.92 240.95 411.92C240.95 417.17 240.95 422.42 240.95 427.67C240.95 435.24 251.73 442.81 257.98 450.38" fill="none" stroke="#e76624" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="262.07,457.55 254.07,451.64 260.69,447.7" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="배송">
+<title>배송: 포장 완료 → 배송 출발, 2 times</title>
+<path d="M282.46 307.17C277.14 312.17 236.83 317.17 236.83 322.17C236.83 327.42 236.83 332.67 236.83 337.92C236.83 341.84 261.61 345.76 274.87 349.68" fill="none" stroke="#e76624" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="282.46,352.92 272.52,352.98 275.45,345.87" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="배송">
+<title>배송: 2 end with 배송 완료</title>
+<path d="M264.59 501.55C264.59 521.38 264.59 541.21 264.59 561.05" fill="none" stroke="#e76624" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="264.59,569.3 260.74,560.13 268.44,560.13" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="상품">
+<title>상품: 2 end with 배송 완료</title>
+<path d="M254.5 501.55C250.13 510 217.07 518.46 217.07 526.92C217.07 568.77 217.07 610.61 217.07 652.46" fill="none" stroke="#00a888" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="217.07,660.7 213.22,651.54 220.92,651.54" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="주문">
+<title>주문: 2 start with 주문 접수</title>
+<path d="M267.07 22.75C267.07 33 267.07 43.25 267.07 53.5C267.07 57.58 234.87 61.67 219.14 65.75" fill="none" stroke="#d28e05" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="211.42,68.64 218.73,61.9 221.34,69.15" fill="#d28e05"/>
+</g>
+<g class="edge" data-object-type="주문">
+<title>주문: 주문 접수 → 결제 확인, 2 times</title>
+<path d="M191.22 112.64C186.91 122.65 154.28 132.66 154.28 142.67C154.28 207.76 154.28 272.84 154.28 337.92C154.28 341.08 148.22 344.25 143.25 347.41" fill="none" stroke="#d28e05" stroke-width="3.09" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="137.12,352.92 141.51,344.01 146.56,349.82" fill="#d28e05"/>
+</g>
+<g class="edge" data-object-type="고객">
+<title>고객: 1 start with 주문 접수</title>
+<path d="M131.07 22.75C131.07 33 131.07 43.25 131.07 53.5C131.07 57.83 167.4 62.16 181.83 66.49" fill="none" stroke="#338ced" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="186.94,68.64 180.27,68.71 182.22,63.92" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="고객">
+<title>고객: 배송 완료 → 주문 접수, 1 times</title>
+<path d="M250.07 457.55C243.49 447.59 193.68 437.63 193.68 427.67C193.68 332.67 193.68 237.67 193.68 142.67C193.68 134.46 199.35 126.25 202 118.04" fill="none" stroke="#338ced" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="203.22,112.64 204.32,119.22 199.29,118.03" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="고객">
+<title>고객: 배송 완료 → 환불 처리, 1 times</title>
+<path d="M234.31 501.55C224.52 510 150.4 518.46 150.4 526.92C150.4 532.17 150.4 537.42 150.4 542.67C150.4 545.83 150.31 548.98 150.23 552.14" fill="none" stroke="#338ced" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150.14,557.67 147.67,551.48 152.83,551.57" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="고객">
+<title>고객: 1 end with 환불 처리</title>
+<path d="M127.37 601.67C115.19 611.1 23 620.53 23 629.95C23 638.36 23 646.76 23 655.17" fill="none" stroke="#338ced" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="23,660.7 20.42,654.55 25.58,654.55" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="상품">
+<title>상품: 배송 완료 → 환불 처리, 1 times</title>
+<path d="M244.41 501.55C237.77 510 187.55 518.46 187.55 526.92C187.55 532.17 187.55 537.42 187.55 542.67C187.55 546.56 173.99 550.44 166.56 554.33" fill="none" stroke="#00a888" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="162.14,557.67 165.59,551.96 168.63,556.13" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="상품">
+<title>상품: 1 end with 환불 처리</title>
+<path d="M162.28 601.67C165.22 611.1 187.55 620.53 187.55 629.95C187.55 635.2 187.55 640.45 187.55 645.7C187.55 649.39 195.95 653.07 201.19 656.76" fill="none" stroke="#00a888" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="205.07,660.7 198.87,658.25 202.48,654.56" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="주문">
+<title>주문: 결제 확인 → 환불 처리, 1 times</title>
+<path d="M118.16 396.92C117.29 401.92 110.64 406.92 110.64 411.92C110.64 455.51 110.64 499.09 110.64 542.67C110.64 546.6 125.65 550.53 133.63 554.46" fill="none" stroke="#d28e05" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="138.14,557.67 131.61,556.32 134.53,552.06" fill="#d28e05"/>
+</g>
+<g class="edge" data-object-type="주문">
+<title>주문: 1 end with 결제 확인</title>
+<path d="M106.16 396.92C104.39 401.92 91 406.92 91 411.92C91 489.85 91 567.78 91 645.7C91 648.91 92.37 652.12 93.46 655.32" fill="none" stroke="#d28e05" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="94.76,660.7 90.76,655.37 95.76,654.11" fill="#d28e05"/>
+</g>
+<g class="edge" data-object-type="주문">
+<title>주문: 1 end with 환불 처리</title>
+<path d="M150.28 601.67C150.28 616.35 150.28 631.03 150.28 645.7C150.28 649.88 123.52 654.05 111.71 658.22" fill="none" stroke="#d28e05" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.76,660.7 111.16,655.69 113.42,660.34" fill="#d28e05"/>
+</g>
+<g>
+<rect x="125.05" y="38.75" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="131.07" y="49.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">1</text>
+</g>
+<g>
+<rect x="124.14" y="412.92" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="130.16" y="423.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">2</text>
+</g>
+<g>
+<rect x="187.66" y="278.3" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="193.68" y="289.08" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">1</text>
+</g>
+<g>
+<rect x="144.38" y="527.92" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="150.4" y="538.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">1</text>
+</g>
+<g>
+<rect x="110.62" y="233.42" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="116.64" y="244.2" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">2</text>
+</g>
+<g>
+<rect x="16.98" y="630.95" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="23" y="641.73" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">1</text>
+</g>
+<g>
+<rect x="241.05" y="233.42" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="247.07" y="244.2" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">2</text>
+</g>
+<g>
+<rect x="234.93" y="412.92" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="240.95" y="423.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">2</text>
+</g>
+<g>
+<rect x="230.81" y="323.17" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="236.83" y="333.95" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">2</text>
+</g>
+<g>
+<rect x="258.57" y="527.92" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="264.59" y="538.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">2</text>
+</g>
+<g>
+<rect x="193.05" y="38.75" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="199.07" y="49.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">3</text>
+</g>
+<g>
+<rect x="181.53" y="527.92" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="187.55" y="538.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">1</text>
+</g>
+<g>
+<rect x="298.21" y="412.92" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="304.23" y="423.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">3</text>
+</g>
+<g>
+<rect x="328.33" y="233.42" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="334.35" y="244.2" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">3</text>
+</g>
+<g>
+<rect x="328.33" y="143.67" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="334.35" y="154.45" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">3</text>
+</g>
+<g>
+<rect x="298.21" y="323.17" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="304.23" y="333.95" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">3</text>
+</g>
+<g>
+<rect x="211.05" y="572.8" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="217.07" y="583.58" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">2</text>
+</g>
+<g>
+<rect x="181.53" y="630.95" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="187.55" y="641.73" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">1</text>
+</g>
+<g>
+<rect x="261.06" y="38.75" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="267.07" y="49.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#e2bf91">2</text>
+</g>
+<g>
+<rect x="104.62" y="472.67" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="110.64" y="483.45" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#e2bf91">1</text>
+</g>
+<g>
+<rect x="148.26" y="233.42" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="154.28" y="244.2" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#e2bf91">2</text>
+</g>
+<g>
+<rect x="84.98" y="527.92" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="91" y="538.7" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#e2bf91">1</text>
+</g>
+<g>
+<rect x="144.25" y="630.95" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="150.28" y="641.73" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#e2bf91">1</text>
+</g>
+<g class="activity" data-activity="결제 확인" transform="translate(130.16 374.92)">
+<title>결제 확인: 2 events
+고객: 1 objects
+주문: 2 objects</title>
+<rect x="-40.27" y="-22" width="80.55" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">결제 확인</text>
+<circle cx="-11.77" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-2.27" cy="8.12" r="3.25" fill="#d28e05"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">2</text>
+</g>
+<g class="activity" data-activity="배송 완료" transform="translate(264.59 479.55)">
+<title>배송 완료: 2 events
+고객: 1 objects
+배송: 2 objects
+상품: 3 objects</title>
+<rect x="-40.27" y="-22" width="80.55" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">배송 완료</text>
+<circle cx="-16.52" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-7.02" cy="8.12" r="3.25" fill="#e76624"/>
+<circle cx="2.48" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="16.25" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">2</text>
+</g>
+<g class="activity" data-activity="배송 출발" transform="translate(292.47 374.92)">
+<title>배송 출발: 2 events
+배송: 2 objects
+상품: 3 objects</title>
+<rect x="-40.27" y="-22" width="80.55" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">배송 출발</text>
+<circle cx="-11.77" cy="8.12" r="3.25" fill="#e76624"/>
+<circle cx="-2.27" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">2</text>
+</g>
+<g class="activity" data-activity="상품 집품" transform="translate(334.35 195.42)">
+<title>상품 집품: 3 events
+상품: 3 objects</title>
+<rect x="-40.27" y="-22" width="80.55" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">상품 집품</text>
+<circle cx="-7.02" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="6.75" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">3</text>
+</g>
+<g class="activity" data-activity="주문 접수" transform="translate(199.2 90.64)">
+<title>주문 접수: 2 events
+고객: 1 objects
+상품: 3 objects
+주문: 2 objects</title>
+<rect x="-40.27" y="-22" width="80.55" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">주문 접수</text>
+<circle cx="-16.52" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-7.02" cy="8.12" r="3.25" fill="#00a888"/>
+<circle cx="2.48" cy="8.12" r="3.25" fill="#d28e05"/>
+<text x="16.25" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">2</text>
+</g>
+<g class="activity" data-activity="포장 완료" transform="translate(292.47 285.17)">
+<title>포장 완료: 2 events
+배송: 2 objects
+상품: 3 objects</title>
+<rect x="-40.27" y="-22" width="80.55" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">포장 완료</text>
+<circle cx="-11.77" cy="8.12" r="3.25" fill="#e76624"/>
+<circle cx="-2.27" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">2</text>
+</g>
+<g class="activity" data-activity="환불 처리" transform="translate(150.28 579.67)">
+<title>환불 처리: 1 events
+고객: 1 objects
+상품: 1 objects
+주문: 1 objects</title>
+<rect x="-40.27" y="-22" width="80.55" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">환불 처리</text>
+<circle cx="-16.52" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-7.02" cy="8.12" r="3.25" fill="#00a888"/>
+<circle cx="2.48" cy="8.12" r="3.25" fill="#d28e05"/>
+<text x="16.25" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">1</text>
+</g>
+<g class="start" data-object-type="고객" transform="translate(131.07 12.38)">
+<title>start of 고객</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#338ced" stroke="#338ced" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#191919">고객</text>
+</g>
+<g class="end" data-object-type="고객" transform="translate(23 671.08)">
+<title>end of 고객</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#191919" stroke="#338ced" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#efefef">고객</text>
+</g>
+<g class="start" data-object-type="배송" transform="translate(247.07 195.42)">
+<title>start of 배송</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#e76624" stroke="#e76624" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#191919">배송</text>
+</g>
+<g class="end" data-object-type="배송" transform="translate(264.59 579.67)">
+<title>end of 배송</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#191919" stroke="#e76624" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#efefef">배송</text>
+</g>
+<g class="start" data-object-type="상품" transform="translate(199.07 12.38)">
+<title>start of 상품</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#00a888" stroke="#00a888" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#191919">상품</text>
+</g>
+<g class="end" data-object-type="상품" transform="translate(217.07 671.08)">
+<title>end of 상품</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#191919" stroke="#00a888" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#efefef">상품</text>
+</g>
+<g class="start" data-object-type="주문" transform="translate(267.07 12.38)">
+<title>start of 주문</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#d28e05" stroke="#d28e05" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#191919">주문</text>
+</g>
+<g class="end" data-object-type="주문" transform="translate(96.4 671.08)">
+<title>end of 주문</title>
+<rect x="-21" y="-10.38" width="42" height="20.75" rx="10.38" fill="#191919" stroke="#d28e05" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#efefef">주문</text>
+</g>
+</g>
+<g transform="translate(18 748.2)">
+<g>
+<g class="legend">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#9c9c9c">Object types</text>
+<circle cx="4" cy="26.62" r="4" fill="#338ced"/>
+<text x="14" y="30.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#efefef">고객 (1)</text>
+<circle cx="4" cy="44.38" r="4" fill="#e76624"/>
+<text x="14" y="48.28" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#efefef">배송 (2)</text>
+<circle cx="4" cy="62.12" r="4" fill="#00a888"/>
+<text x="14" y="66.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#efefef">상품 (3)</text>
+<circle cx="4" cy="79.88" r="4" fill="#d28e05"/>
+<text x="14" y="83.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#efefef">주문 (2)</text>
+</g>
+<text font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#9c9c9c"><tspan x="0" y="105.53">Numbers in boxes: events. On arrows: how often objects take</tspan><tspan x="0" y="119.28">that step.</tspan></text>
+</g>
+</g>
+</svg>

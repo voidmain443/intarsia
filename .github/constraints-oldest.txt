@@ -1,0 +1,10 @@
+# Upper bounds for the "oldest dependencies" job in workflows/ci.yml.
+#
+# That job installs the lowest version of everything pyproject.toml declares, but packages
+# that are only pulled in indirectly still resolve to their newest release. List here the
+# indirect packages whose newest release does not work with our oldest direct ones, with
+# the reason. This file constrains CI only; it never reaches users.
+
+# matplotlib 3.8 calls pyparsing names that pyparsing 3.3 deprecates, and the test suite
+# turns every warning into an error.
+pyparsing<3.3

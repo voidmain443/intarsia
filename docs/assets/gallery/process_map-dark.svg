@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="557.18" height="672.62" viewBox="0 0 557.18 672.62" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process map: 9 activities, 12 edges">
+<rect width="557.18" height="672.62" fill="#191919"/>
+<g transform="translate(18 18)">
+<g class="edge terminal" data-source="" data-target="open ticket">
+<title>Starts here: 1,000</title>
+<path d="M272.41 15C272.41 25.53 272.41 36.06 272.41 46.58" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="272.41,51.75 270,46.01 274.82,46.01" fill="#4f4f4f"/>
+</g>
+<g class="edge" data-source="assign agent" data-target="investigate">
+<title>assign agent → investigate
+Frequency: 1,000</title>
+<path d="M272.41 168.5C272.41 177.24 272.41 185.99 272.41 194.73" fill="none" stroke="#b1b1b1" stroke-width="4.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="272.41,205.25 267.5,193.56 277.32,193.56" fill="#b1b1b1"/>
+</g>
+<g class="edge" data-source="customer responds" data-target="investigate">
+<title>customer responds → investigate
+Frequency: 531</title>
+<path d="M78.93 402.61C77.87 393.81 69.89 385.01 69.89 376.21C69.89 341.36 69.89 306.5 69.89 271.65C69.89 263.59 193.01 255.53 228.56 247.46" fill="none" stroke="#777777" stroke-width="2.73" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="235.96,245.25 228.73,251.11 226.71,244.19" fill="#777777"/>
+</g>
+<g class="edge" data-source="escalate" data-target="investigate">
+<title>escalate → investigate
+Frequency: 277</title>
+<path d="M133.69 297.4C131.5 293.73 114.88 290.07 114.88 286.4C114.88 281.48 114.88 276.57 114.88 271.65C114.88 263.66 209.03 255.66 237.58 247.67" fill="none" stroke="#6c6c6c" stroke-width="2.18" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="244.06,245.25 237.94,250.9 235.74,244.84" fill="#6c6c6c"/>
+</g>
+<g class="edge" data-source="investigate" data-target="escalate">
+<title>investigate → escalate
+Frequency: 277</title>
+<path d="M256.55 245.25C248.11 254.05 184.28 262.85 184.28 271.65C184.28 276.57 184.28 281.48 184.28 286.4C184.28 289.17 165.01 291.95 153.7 294.72" fill="none" stroke="#8b8b8b" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="146.18,297.4 153.36,290.99 155.78,298.04" fill="#8b8b8b"/>
+</g>
+<g class="edge" data-source="investigate" data-target="reply to customer">
+<title>investigate → reply to customer
+Frequency: 1,216</title>
+<path d="M272.41 245.25C272.41 258.94 272.41 272.64 272.41 286.33" fill="none" stroke="#bababa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="272.41,297.4 267.24,285.1 277.58,285.1" fill="#bababa"/>
+</g>
+<g class="edge" data-source="investigate" data-target="resolve ticket">
+<title>investigate → resolve ticket
+Frequency: 421</title>
+<path d="M290.91 245.25C300.74 254.05 375.19 262.85 375.19 271.65C375.19 306.5 375.19 341.36 375.19 376.21C375.19 383.76 320.51 391.3 298.68 398.84" fill="none" stroke="#959595" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="290.91,402.61 297.88,394.88 301.31,402.18" fill="#959595"/>
+</g>
+<g class="edge" data-source="open ticket" data-target="assign agent">
+<title>open ticket → assign agent
+Frequency: 1,000</title>
+<path d="M272.41 91.75C272.41 100.49 272.41 109.24 272.41 117.98" fill="none" stroke="#b1b1b1" stroke-width="4.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="272.41,128.5 267.5,116.81 277.32,116.81" fill="#b1b1b1"/>
+</g>
+<g class="edge" data-source="reopen ticket" data-target="investigate">
+<title>reopen ticket → investigate
+Frequency: 106</title>
+<path d="M461.71 297.4C461.71 288.82 461.71 280.23 461.71 271.65C461.71 263.49 343.94 255.34 312.27 247.18" fill="none" stroke="#606060" stroke-width="1.64" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="306.48,245.25 313.82,244.64 312.05,250.06" fill="#606060"/>
+</g>
+<g class="edge" data-source="reply to customer" data-target="customer responds">
+<title>reply to customer → customer responds
+Frequency: 531</title>
+<path d="M252.92 337.4C242.56 345.42 164.12 353.44 164.12 361.46C164.12 366.38 164.12 371.3 164.12 376.21C164.12 383.54 122.4 390.86 103.8 398.18" fill="none" stroke="#9b9b9b" stroke-width="3.64" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="95.89,402.61 102.73,394.09 106.77,401.53" fill="#9b9b9b"/>
+</g>
+<g class="edge" data-source="reply to customer" data-target="resolve ticket">
+<title>reply to customer → resolve ticket
+Frequency: 685</title>
+<path d="M272.41 337.4C272.41 355.94 272.41 374.48 272.41 393.02" fill="none" stroke="#a3a3a3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="272.41,402.61 267.93,391.95 276.89,391.95" fill="#a3a3a3"/>
+</g>
+<g class="edge" data-source="resolve ticket" data-target="close ticket">
+<title>resolve ticket → close ticket
+Frequency: 1,000</title>
+<path d="M272.41 442.61C272.41 451.36 272.41 460.1 272.41 468.84" fill="none" stroke="#b1b1b1" stroke-width="4.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="272.41,479.36 267.5,467.68 277.32,467.68" fill="#b1b1b1"/>
+</g>
+<g class="edge" data-source="resolve ticket" data-target="reopen ticket">
+<title>resolve ticket → reopen ticket
+Frequency: 106</title>
+<path d="M306.48 402.61C324.59 393.81 461.71 385.01 461.71 376.21C461.71 365.31 461.71 354.41 461.71 343.5" fill="none" stroke="#606060" stroke-width="1.64" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="461.71,337.4 464.56,344.18 458.86,344.18" fill="#606060"/>
+</g>
+<g class="edge terminal" data-source="close ticket" data-target="">
+<title>Ends here: 1,000</title>
+<path d="M272.41 519.37C272.41 529.89 272.41 540.42 272.41 550.95" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="272.41,556.12 270,550.38 274.82,550.38" fill="#4f4f4f"/>
+</g>
+<g class="node start" transform="translate(272.41 7.5)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#3fb983"/>
+</g>
+<g class="node activity" data-activity="assign agent" transform="translate(272.41 148.5)">
+<title>assign agent
+Frequency: 1,000</title>
+<rect x="-57.45" y="-20" width="114.9" height="40" rx="8" fill="#1a4783" stroke="#5475a2" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">assign agent</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a8b7cd">1,000</text>
+</g>
+<g class="node activity" data-activity="close ticket" transform="translate(272.41 499.36)">
+<title>close ticket
+Frequency: 1,000</title>
+<rect x="-52.51" y="-20" width="105.02" height="40" rx="8" fill="#1a4783" stroke="#5475a2" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">close ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a8b7cd">1,000</text>
+</g>
+<g class="node activity" data-activity="customer responds" transform="translate(80.92 422.61)">
+<title>customer responds
+Frequency: 531</title>
+<rect x="-80.92" y="-20" width="161.83" height="40" rx="8" fill="#1b3c67" stroke="#526b8d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">customer responds</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7b3c3">531</text>
+</g>
+<g class="node activity" data-activity="escalate" transform="translate(137.82 317.4)">
+<title>escalate
+Frequency: 277</title>
+<rect x="-40.88" y="-20" width="81.75" height="40" rx="8" fill="#1d3758" stroke="#536781" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">escalate</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a6b0bd">277</text>
+</g>
+<g class="node activity" data-activity="investigate" transform="translate(272.41 225.25)">
+<title>investigate
+Frequency: 1,914</title>
+<rect x="-51.6" y="-20" width="103.2" height="40" rx="8" fill="#1757ac" stroke="#5782c1" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">investigate</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#aabedc">1,914</text>
+</g>
+<g class="node activity" data-activity="open ticket" transform="translate(272.41 71.75)">
+<title>open ticket
+Frequency: 1,000</title>
+<rect x="-51.8" y="-20" width="103.59" height="40" rx="8" fill="#1a4783" stroke="#5475a2" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">open ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a8b7cd">1,000</text>
+</g>
+<g class="node activity" data-activity="reopen ticket" transform="translate(461.71 317.4)">
+<title>reopen ticket
+Frequency: 106</title>
+<rect x="-59.47" y="-20" width="118.93" height="40" rx="8" fill="#1f324a" stroke="#536275" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">reopen ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7aeb7">106</text>
+</g>
+<g class="node activity" data-activity="reply to customer" transform="translate(272.41 317.4)">
+<title>reply to customer
+Frequency: 1,216</title>
+<rect x="-75.72" y="-20" width="151.43" height="40" rx="8" fill="#1a4c8e" stroke="#5579ab" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">reply to customer</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a9bad1">1,216</text>
+</g>
+<g class="node activity" data-activity="resolve ticket" transform="translate(272.41 422.61)">
+<title>resolve ticket
+Frequency: 1,106</title>
+<rect x="-60.57" y="-20" width="121.14" height="40" rx="8" fill="#1a4a88" stroke="#5577a6" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">resolve ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a8b9cf">1,106</text>
+</g>
+<g class="node end" transform="translate(272.41 563.62)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#e8787a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#e8787a"/>
+</g>
+<g class="edge-label">
+<rect x="252.8" y="26" width="39.23" height="14.75" rx="3" fill="#191919"/>
+<text x="272.41" y="37.28" font-size="11" text-anchor="middle" fill="#787878">1,000</text>
+</g>
+<g class="edge-label">
+<rect x="252.8" y="179.5" width="39.23" height="14.75" rx="3" fill="#191919"/>
+<text x="272.41" y="190.78" font-size="11" text-anchor="middle" fill="#9c9c9c">1,000</text>
+</g>
+<g class="edge-label">
+<rect x="55.83" y="310.02" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="69.89" y="321.3" font-size="11" text-anchor="middle" fill="#9c9c9c">531</text>
+</g>
+<g class="edge-label">
+<rect x="100.82" y="271.65" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="114.88" y="282.93" font-size="11" text-anchor="middle" fill="#9c9c9c">277</text>
+</g>
+<g class="edge-label">
+<rect x="170.22" y="271.65" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="184.28" y="282.93" font-size="11" text-anchor="middle" fill="#9c9c9c">277</text>
+</g>
+<g class="edge-label">
+<rect x="252.8" y="271.65" width="39.23" height="14.75" rx="3" fill="#191919"/>
+<text x="272.41" y="282.93" font-size="11" text-anchor="middle" fill="#9c9c9c">1,216</text>
+</g>
+<g class="edge-label">
+<rect x="361.12" y="310.02" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="375.19" y="321.3" font-size="11" text-anchor="middle" fill="#9c9c9c">421</text>
+</g>
+<g class="edge-label">
+<rect x="252.8" y="102.75" width="39.23" height="14.75" rx="3" fill="#191919"/>
+<text x="272.41" y="114.03" font-size="11" text-anchor="middle" fill="#9c9c9c">1,000</text>
+</g>
+<g class="edge-label">
+<rect x="447.65" y="271.65" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="461.71" y="282.93" font-size="11" text-anchor="middle" fill="#9c9c9c">106</text>
+</g>
+<g class="edge-label">
+<rect x="150.06" y="361.46" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="164.12" y="372.74" font-size="11" text-anchor="middle" fill="#9c9c9c">531</text>
+</g>
+<g class="edge-label">
+<rect x="258.35" y="361.46" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="272.41" y="372.74" font-size="11" text-anchor="middle" fill="#9c9c9c">685</text>
+</g>
+<g class="edge-label">
+<rect x="252.8" y="453.61" width="39.23" height="14.75" rx="3" fill="#191919"/>
+<text x="272.41" y="464.89" font-size="11" text-anchor="middle" fill="#9c9c9c">1,000</text>
+</g>
+<g class="edge-label">
+<rect x="447.65" y="361.46" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="461.71" y="372.74" font-size="11" text-anchor="middle" fill="#9c9c9c">106</text>
+</g>
+<g class="edge-label">
+<rect x="252.8" y="530.37" width="39.23" height="14.75" rx="3" fill="#191919"/>
+<text x="272.41" y="541.64" font-size="11" text-anchor="middle" fill="#787878">1,000</text>
+</g>
+</g>
+<g transform="translate(18 609.12)">
+<g class="legend">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#9c9c9c">Frequency (activities)</text>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="#212a35"/>
+<rect x="4.06" y="17.75" width="121.94" height="8" fill="#212b38"/>
+<rect x="6.09" y="17.75" width="119.91" height="8" fill="#212c3a"/>
+<rect x="8.12" y="17.75" width="117.88" height="8" fill="#212c3b"/>
+<rect x="10.16" y="17.75" width="115.84" height="8" fill="#202d3d"/>
+<rect x="12.19" y="17.75" width="113.81" height="8" fill="#202e3e"/>
+<rect x="14.22" y="17.75" width="111.78" height="8" fill="#202e40"/>
+<rect x="16.25" y="17.75" width="109.75" height="8" fill="#202f41"/>
+<rect x="18.28" y="17.75" width="107.72" height="8" fill="#202f42"/>
+<rect x="20.31" y="17.75" width="105.69" height="8" fill="#203044"/>
+<rect x="22.34" y="17.75" width="103.66" height="8" fill="#203045"/>
+<rect x="24.38" y="17.75" width="101.62" height="8" fill="#203147"/>
+<rect x="26.41" y="17.75" width="99.59" height="8" fill="#1f3148"/>
+<rect x="28.44" y="17.75" width="97.56" height="8" fill="#1f3249"/>
+<rect x="30.47" y="17.75" width="95.53" height="8" fill="#1f324b"/>
+<rect x="32.5" y="17.75" width="93.5" height="8" fill="#1f334c"/>
+<rect x="34.53" y="17.75" width="91.47" height="8" fill="#1f334e"/>
+<rect x="36.56" y="17.75" width="89.44" height="8" fill="#1e344f"/>
+<rect x="38.59" y="17.75" width="87.41" height="8" fill="#1e3551"/>
+<rect x="40.62" y="17.75" width="85.38" height="8" fill="#1e3552"/>
+<rect x="42.66" y="17.75" width="83.34" height="8" fill="#1e3654"/>
+<rect x="44.69" y="17.75" width="81.31" height="8" fill="#1e3655"/>
+<rect x="46.72" y="17.75" width="79.28" height="8" fill="#1d3756"/>
+<rect x="48.75" y="17.75" width="77.25" height="8" fill="#1d3758"/>
+<rect x="50.78" y="17.75" width="75.22" height="8" fill="#1d3859"/>
+<rect x="52.81" y="17.75" width="73.19" height="8" fill="#1d385b"/>
+<rect x="54.84" y="17.75" width="71.16" height="8" fill="#1c395c"/>
+<rect x="56.88" y="17.75" width="69.12" height="8" fill="#1c395e"/>
+<rect x="58.91" y="17.75" width="67.09" height="8" fill="#1c3a5f"/>
+<rect x="60.94" y="17.75" width="65.06" height="8" fill="#1b3a61"/>
+<rect x="62.97" y="17.75" width="63.03" height="8" fill="#1b3b62"/>
+<rect x="65" y="17.75" width="61" height="8" fill="#1b3b64"/>
+<rect x="67.03" y="17.75" width="58.97" height="8" fill="#1b3c66"/>
+<rect x="69.06" y="17.75" width="56.94" height="8" fill="#1b3d68"/>
+<rect x="71.09" y="17.75" width="54.91" height="8" fill="#1b3e6b"/>
+<rect x="73.12" y="17.75" width="52.88" height="8" fill="#1b3f6d"/>
+<rect x="75.16" y="17.75" width="50.84" height="8" fill="#1b406f"/>
+<rect x="77.19" y="17.75" width="48.81" height="8" fill="#1b4171"/>
+<rect x="79.22" y="17.75" width="46.78" height="8" fill="#1b4274"/>
+<rect x="81.25" y="17.75" width="44.75" height="8" fill="#1b4276"/>
+<rect x="83.28" y="17.75" width="42.72" height="8" fill="#1b4378"/>
+<rect x="85.31" y="17.75" width="40.69" height="8" fill="#1b447a"/>
+<rect x="87.34" y="17.75" width="38.66" height="8" fill="#1b457c"/>
+<rect x="89.38" y="17.75" width="36.62" height="8" fill="#1b467f"/>
+<rect x="91.41" y="17.75" width="34.59" height="8" fill="#1a4781"/>
+<rect x="93.44" y="17.75" width="32.56" height="8" fill="#1a4883"/>
+<rect x="95.47" y="17.75" width="30.53" height="8" fill="#1a4986"/>
+<rect x="97.5" y="17.75" width="28.5" height="8" fill="#1a4988"/>
+<rect x="99.53" y="17.75" width="26.47" height="8" fill="#1a4a8a"/>
+<rect x="101.56" y="17.75" width="24.44" height="8" fill="#1a4b8c"/>
+<rect x="103.59" y="17.75" width="22.41" height="8" fill="#1a4c8f"/>
+<rect x="105.62" y="17.75" width="20.38" height="8" fill="#1a4d91"/>
+<rect x="107.66" y="17.75" width="18.34" height="8" fill="#194e93"/>
+<rect x="109.69" y="17.75" width="16.31" height="8" fill="#194f96"/>
+<rect x="111.72" y="17.75" width="14.28" height="8" fill="#195098"/>
+<rect x="113.75" y="17.75" width="12.25" height="8" fill="#19509a"/>
+<rect x="115.78" y="17.75" width="10.22" height="8" fill="#19519d"/>
+<rect x="117.81" y="17.75" width="8.19" height="8" fill="#18529f"/>
+<rect x="119.84" y="17.75" width="6.16" height="8" fill="#1853a1"/>
+<rect x="121.88" y="17.75" width="4.12" height="8" fill="#1854a4"/>
+<rect x="123.91" y="17.75" width="2.09" height="8" fill="#1855a6"/>
+<rect x="125.94" y="17.75" width="0.06" height="8" fill="#1756a8"/>
+<path d="M126 17.75C128.21 17.75 130 19.54 130 21.75L130 21.75C130 23.96 128.21 25.75 126 25.75Z" fill="#1757ac"/>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="none" stroke="#5a5a5a" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#9c9c9c" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">0</text>
+<path d="M93.97 27.75L93.97 30.75" fill="none" stroke="#9c9c9c" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="93.97" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">1,000</text>
+</g>
+</g>
+<g transform="translate(176 609.12)">
+<g>
+<text x="0" y="10.78" font-size="11" fill="#9c9c9c">Frequency (arrows)</text>
+<path d="M0 26.62L28 26.62" fill="none" stroke="#707070" stroke-width="2.62" stroke-linejoin="round"/>
+<text x="34" y="30.53" font-size="11" fill="#9c9c9c">200</text>
+<path d="M67.12 26.62L95.12 26.62" fill="none" stroke="#707070" stroke-width="3.56" stroke-linejoin="round"/>
+<text x="101.12" y="30.53" font-size="11" fill="#9c9c9c">500</text>
+<path d="M134.24 26.62L162.24 26.62" fill="none" stroke="#707070" stroke-width="4.63" stroke-linejoin="round"/>
+<text x="168.24" y="30.53" font-size="11" fill="#9c9c9c">1,000</text>
+</g>
+</g>
+</svg>

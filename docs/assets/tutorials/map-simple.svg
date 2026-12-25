@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450.55" height="823.56" viewBox="0 0 450.55 823.56" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process map: 9 activities, 12 edges">
+<defs><filter id="intarsia-shadow-59a04cc4" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="0" dy="1" result="b"/><feFlood flood-color="#000000" flood-opacity="0.122"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="450.55" height="823.56" fill="#ffffff"/>
+<g transform="translate(18 18)">
+<g class="edge terminal" data-source="" data-target="create requisition">
+<title>Starts here: 853</title>
+<path d="M106.69 15C106.69 25.53 106.69 36.06 106.69 46.58" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,51.75 104.28,46.01 109.11,46.01" fill="#b8b8b8"/>
+</g>
+<g class="edge" data-source="approve requisition" data-target="create purchase order">
+<title>approve requisition → create purchase order
+Frequency: 733</title>
+<path d="M106.69 183.9C106.69 192.46 106.69 201.02 106.69 209.58" fill="none" stroke="#464646" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,220.65 101.53,208.35 111.86,208.35" fill="#464646"/>
+</g>
+<g class="edge" data-source="create purchase order" data-target="receive goods">
+<title>create purchase order → receive goods
+Frequency: 560</title>
+<path d="M106.69 276.9C106.69 290.84 106.69 304.78 106.69 318.72" fill="none" stroke="#515151" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,329.05 101.88,317.58 111.51,317.58" fill="#515151"/>
+</g>
+<g class="edge" data-source="create purchase order" data-target="receive invoice">
+<title>create purchase order → receive invoice
+Frequency: 173</title>
+<path d="M133.72 276.9C148.08 285.7 256.82 294.5 256.82 303.3C256.82 338.5 256.82 373.69 256.82 408.89C256.82 416.75 170.49 424.61 141.89 432.47" fill="none" stroke="#747474" stroke-width="2.94" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="134.37,435.29 141.48,428.71 144.04,435.76" fill="#747474"/>
+</g>
+<g class="edge" data-source="create requisition" data-target="approve requisition">
+<title>create requisition → approve requisition
+Frequency: 733</title>
+<path d="M106.69 91.75C106.69 105.44 106.69 119.14 106.69 132.83" fill="none" stroke="#464646" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,143.9 101.53,131.6 111.86,131.6" fill="#464646"/>
+</g>
+<g class="edge" data-source="create requisition" data-target="reject requisition">
+<title>create requisition → reject requisition
+Frequency: 120</title>
+<path d="M148.77 91.75C171.14 100.55 340.46 109.35 340.46 118.15C340.46 124.22 340.46 130.28 340.46 136.35" fill="none" stroke="#7c7c7c" stroke-width="2.62" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="340.46,143.9 336.94,135.51 343.99,135.51" fill="#7c7c7c"/>
+</g>
+<g class="edge" data-source="match invoice" data-target="pay invoice">
+<title>match invoice → pay invoice
+Frequency: 733</title>
+<path d="M106.69 561.62C106.69 575.69 106.69 589.77 106.69 603.84" fill="none" stroke="#464646" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,614.91 101.53,602.61 111.86,602.61" fill="#464646"/>
+</g>
+<g class="edge" data-source="match invoice" data-target="resolve mismatch">
+<title>match invoice → resolve mismatch
+Frequency: 132</title>
+<path d="M123.03 561.62C131.71 570.42 197.44 579.22 197.44 588.02C197.44 592.94 197.44 597.85 197.44 602.77C197.44 605.96 222.04 609.15 235.01 612.34" fill="none" stroke="#7a7a7a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="242.24,614.91 233.02,615.53 235.34,608.76" fill="#7a7a7a"/>
+</g>
+<g class="edge" data-source="receive goods" data-target="match invoice">
+<title>receive goods → match invoice
+Frequency: 173</title>
+<path d="M90.02 369.05C81.16 377.41 14.06 385.77 14.06 394.14C14.06 429.77 14.06 465.4 14.06 501.04C14.06 506.87 62.65 512.71 82.6 518.55" fill="none" stroke="#747474" stroke-width="2.94" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="90.02,521.62 80.34,521.79 83.12,514.82" fill="#747474"/>
+</g>
+<g class="edge" data-source="receive goods" data-target="receive invoice">
+<title>receive goods → receive invoice
+Frequency: 560</title>
+<path d="M106.69 369.05C106.69 387.69 106.69 406.32 106.69 424.96" fill="none" stroke="#515151" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,435.29 101.88,423.81 111.51,423.81" fill="#515151"/>
+</g>
+<g class="edge" data-source="receive invoice" data-target="match invoice">
+<title>receive invoice → match invoice
+Frequency: 560</title>
+<path d="M106.69 475.29C106.69 487.29 106.69 499.29 106.69 511.29" fill="none" stroke="#515151" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,521.62 101.88,510.15 111.51,510.15" fill="#515151"/>
+</g>
+<g class="edge" data-source="receive invoice" data-target="receive goods">
+<title>receive invoice → receive goods
+Frequency: 173</title>
+<path d="M126.37 435.29C137.24 426.49 219.58 417.69 219.58 408.89C219.58 403.97 219.58 399.05 219.58 394.14C219.58 386.74 155.56 379.34 133.33 371.94" fill="none" stroke="#959595" stroke-width="2.21" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="127.01,369.05 135.39,369.21 132.76,375.14" fill="#959595"/>
+</g>
+<g class="edge" data-source="resolve mismatch" data-target="match invoice">
+<title>resolve mismatch → match invoice
+Frequency: 132</title>
+<path d="M258.04 614.91C261.22 610.86 285.24 606.82 285.24 602.77C285.24 597.85 285.24 592.94 285.24 588.02C285.24 579.94 176.22 571.86 145.15 563.78" fill="none" stroke="#9a9a9a" stroke-width="2.02" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="138.83,561.62 146.86,561.01 144.89,566.92" fill="#9a9a9a"/>
+</g>
+<g class="edge terminal" data-source="pay invoice" data-target="">
+<title>Ends here: 733</title>
+<path d="M106.69 654.91C106.69 670.57 106.69 686.23 106.69 701.9" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="106.69,707.06 104.28,701.32 109.11,701.32" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="reject requisition" data-target="">
+<title>Ends here: 120</title>
+<path d="M340.46 183.9C340.46 349.49 340.46 515.07 340.46 680.66C340.46 688.79 144.8 696.92 114.98 705.05" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="111.19,708.56 114.06,703.03 117.15,706.74" fill="#b8b8b8"/>
+</g>
+<g class="node start" transform="translate(106.69 7.5)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#1f9d66"/>
+</g>
+<g class="node activity" data-activity="approve requisition" transform="translate(106.69 163.9)">
+<title>approve requisition
+Frequency: 733</title>
+<rect x="-82.54" y="-20" width="165.08" height="40" rx="8" fill="#a5ccf8" stroke="#7a95b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">approve requisition</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#424c58">733</text>
+</g>
+<g class="node activity" data-activity="create purchase order" transform="translate(106.69 248.78)">
+<title>create purchase order
+Frequency: 733</title>
+<rect x="-69.73" y="-28.12" width="139.47" height="56.25" rx="8" fill="#a5ccf8" stroke="#7a95b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text font-size="13" font-weight="bold" text-anchor="middle" fill="#191919"><tspan x="0" y="-10.38">create purchase</tspan><tspan x="0" y="5.87">order</tspan></text>
+<text x="0" y="20.16" font-size="11" text-anchor="middle" fill="#424c58">733</text>
+</g>
+<g class="node activity" data-activity="create requisition" transform="translate(106.69 71.75)">
+<title>create requisition
+Frequency: 853</title>
+<rect x="-75.84" y="-20" width="151.69" height="40" rx="8" fill="#9ec8f7" stroke="#7592b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">create requisition</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#404b57">853</text>
+</g>
+<g class="node activity" data-activity="match invoice" transform="translate(106.69 541.62)">
+<title>match invoice
+Frequency: 865</title>
+<rect x="-61.61" y="-20" width="123.22" height="40" rx="8" fill="#9dc8f7" stroke="#7592b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">match invoice</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#3f4b57">865</text>
+</g>
+<g class="node activity" data-activity="pay invoice" transform="translate(106.69 634.91)">
+<title>pay invoice
+Frequency: 733</title>
+<rect x="-51.99" y="-20" width="103.98" height="40" rx="8" fill="#a5ccf8" stroke="#7a95b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">pay invoice</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#424c58">733</text>
+</g>
+<g class="node activity" data-activity="receive goods" transform="translate(106.69 349.05)">
+<title>receive goods
+Frequency: 733</title>
+<rect x="-61.48" y="-20" width="122.96" height="40" rx="8" fill="#a5ccf8" stroke="#7a95b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">receive goods</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#424c58">733</text>
+</g>
+<g class="node activity" data-activity="receive invoice" transform="translate(106.69 455.29)">
+<title>receive invoice
+Frequency: 733</title>
+<rect x="-65.58" y="-20" width="131.15" height="40" rx="8" fill="#a5ccf8" stroke="#7a95b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">receive invoice</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#424c58">733</text>
+</g>
+<g class="node activity" data-activity="reject requisition" transform="translate(340.46 163.9)">
+<title>reject requisition
+Frequency: 120</title>
+<rect x="-74.09" y="-20" width="148.18" height="40" rx="8" fill="#d5e8fd" stroke="#9ba8b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">reject requisition</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#4e5359">120</text>
+</g>
+<g class="node activity" data-activity="resolve mismatch" transform="translate(252.07 634.91)">
+<title>resolve mismatch
+Frequency: 132</title>
+<rect x="-75.39" y="-20" width="150.78" height="40" rx="8" fill="#d4e7fd" stroke="#9aa7b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">resolve mismatch</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#4e5359">132</text>
+</g>
+<g class="node end" transform="translate(106.69 714.56)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#d4555a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#d4555a"/>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="26" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="37.28" font-size="11" text-anchor="middle" fill="#8a8a8a">853</text>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="194.9" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="206.18" font-size="11" text-anchor="middle" fill="#666666">733</text>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="303.3" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="314.58" font-size="11" text-anchor="middle" fill="#666666">560</text>
+</g>
+<g class="edge-label">
+<rect x="242.76" y="341.68" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="256.82" y="352.95" font-size="11" text-anchor="middle" fill="#666666">173</text>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="118.15" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="129.43" font-size="11" text-anchor="middle" fill="#666666">733</text>
+</g>
+<g class="edge-label">
+<rect x="326.4" y="118.15" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="340.46" y="129.43" font-size="11" text-anchor="middle" fill="#666666">120</text>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="588.02" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="599.3" font-size="11" text-anchor="middle" fill="#666666">733</text>
+</g>
+<g class="edge-label">
+<rect x="183.38" y="588.02" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="197.44" y="599.3" font-size="11" text-anchor="middle" fill="#666666">132</text>
+</g>
+<g class="edge-label">
+<rect x="0" y="447.91" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="14.06" y="459.19" font-size="11" text-anchor="middle" fill="#666666">173</text>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="394.14" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="405.42" font-size="11" text-anchor="middle" fill="#666666">560</text>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="486.29" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="497.57" font-size="11" text-anchor="middle" fill="#666666">560</text>
+</g>
+<g class="edge-label">
+<rect x="205.52" y="394.14" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="219.58" y="405.42" font-size="11" text-anchor="middle" fill="#666666">173</text>
+</g>
+<g class="edge-label">
+<rect x="271.18" y="588.02" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="285.24" y="599.3" font-size="11" text-anchor="middle" fill="#666666">132</text>
+</g>
+<g class="edge-label">
+<rect x="92.63" y="665.91" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="106.69" y="677.19" font-size="11" text-anchor="middle" fill="#8a8a8a">733</text>
+</g>
+<g class="edge-label">
+<rect x="326.4" y="447.91" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="340.46" y="459.19" font-size="11" text-anchor="middle" fill="#8a8a8a">120</text>
+</g>
+</g>
+<g transform="translate(18 760.06)">
+<g class="legend">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Frequency (activities)</text>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="#f1f7fe"/>
+<rect x="4.06" y="17.75" width="121.94" height="8" fill="#eef5fe"/>
+<rect x="6.09" y="17.75" width="119.91" height="8" fill="#edf5fe"/>
+<rect x="8.12" y="17.75" width="117.88" height="8" fill="#ecf4fe"/>
+<rect x="10.16" y="17.75" width="115.84" height="8" fill="#ebf4fe"/>
+<rect x="12.19" y="17.75" width="113.81" height="8" fill="#e9f3fe"/>
+<rect x="14.22" y="17.75" width="111.78" height="8" fill="#e8f2fe"/>
+<rect x="16.25" y="17.75" width="109.75" height="8" fill="#e7f2fe"/>
+<rect x="18.28" y="17.75" width="107.72" height="8" fill="#e6f1fe"/>
+<rect x="20.31" y="17.75" width="105.69" height="8" fill="#e5f0fe"/>
+<rect x="22.34" y="17.75" width="103.66" height="8" fill="#e4f0fe"/>
+<rect x="24.38" y="17.75" width="101.62" height="8" fill="#e3effe"/>
+<rect x="26.41" y="17.75" width="99.59" height="8" fill="#e1effe"/>
+<rect x="28.44" y="17.75" width="97.56" height="8" fill="#e0eefe"/>
+<rect x="30.47" y="17.75" width="95.53" height="8" fill="#dfedfe"/>
+<rect x="32.5" y="17.75" width="93.5" height="8" fill="#deedfe"/>
+<rect x="34.53" y="17.75" width="91.47" height="8" fill="#ddecfe"/>
+<rect x="36.56" y="17.75" width="89.44" height="8" fill="#dcebfe"/>
+<rect x="38.59" y="17.75" width="87.41" height="8" fill="#daebfe"/>
+<rect x="40.62" y="17.75" width="85.38" height="8" fill="#d9eafd"/>
+<rect x="42.66" y="17.75" width="83.34" height="8" fill="#d8eafd"/>
+<rect x="44.69" y="17.75" width="81.31" height="8" fill="#d7e9fd"/>
+<rect x="46.72" y="17.75" width="79.28" height="8" fill="#d6e8fd"/>
+<rect x="48.75" y="17.75" width="77.25" height="8" fill="#d5e8fd"/>
+<rect x="50.78" y="17.75" width="75.22" height="8" fill="#d4e7fd"/>
+<rect x="52.81" y="17.75" width="73.19" height="8" fill="#d2e6fd"/>
+<rect x="54.84" y="17.75" width="71.16" height="8" fill="#d1e6fd"/>
+<rect x="56.88" y="17.75" width="69.12" height="8" fill="#d0e5fd"/>
+<rect x="58.91" y="17.75" width="67.09" height="8" fill="#cfe5fd"/>
+<rect x="60.94" y="17.75" width="65.06" height="8" fill="#cee4fd"/>
+<rect x="62.97" y="17.75" width="63.03" height="8" fill="#cde3fd"/>
+<rect x="65" y="17.75" width="61" height="8" fill="#cbe3fd"/>
+<rect x="67.03" y="17.75" width="58.97" height="8" fill="#cae2fd"/>
+<rect x="69.06" y="17.75" width="56.94" height="8" fill="#c8e1fd"/>
+<rect x="71.09" y="17.75" width="54.91" height="8" fill="#c7e0fc"/>
+<rect x="73.12" y="17.75" width="52.88" height="8" fill="#c5dffc"/>
+<rect x="75.16" y="17.75" width="50.84" height="8" fill="#c4defc"/>
+<rect x="77.19" y="17.75" width="48.81" height="8" fill="#c2defc"/>
+<rect x="79.22" y="17.75" width="46.78" height="8" fill="#c1ddfc"/>
+<rect x="81.25" y="17.75" width="44.75" height="8" fill="#c0dcfc"/>
+<rect x="83.28" y="17.75" width="42.72" height="8" fill="#bedbfb"/>
+<rect x="85.31" y="17.75" width="40.69" height="8" fill="#bddafb"/>
+<rect x="87.34" y="17.75" width="38.66" height="8" fill="#bbd9fb"/>
+<rect x="89.38" y="17.75" width="36.62" height="8" fill="#bad8fb"/>
+<rect x="91.41" y="17.75" width="34.59" height="8" fill="#b8d8fb"/>
+<rect x="93.44" y="17.75" width="32.56" height="8" fill="#b7d7fa"/>
+<rect x="95.47" y="17.75" width="30.53" height="8" fill="#b5d6fa"/>
+<rect x="97.5" y="17.75" width="28.5" height="8" fill="#b4d5fa"/>
+<rect x="99.53" y="17.75" width="26.47" height="8" fill="#b2d4fa"/>
+<rect x="101.56" y="17.75" width="24.44" height="8" fill="#b1d3fa"/>
+<rect x="103.59" y="17.75" width="22.41" height="8" fill="#afd3fa"/>
+<rect x="105.62" y="17.75" width="20.38" height="8" fill="#aed2f9"/>
+<rect x="107.66" y="17.75" width="18.34" height="8" fill="#acd1f9"/>
+<rect x="109.69" y="17.75" width="16.31" height="8" fill="#abd0f9"/>
+<rect x="111.72" y="17.75" width="14.28" height="8" fill="#aacff9"/>
+<rect x="113.75" y="17.75" width="12.25" height="8" fill="#a8cef9"/>
+<rect x="115.78" y="17.75" width="10.22" height="8" fill="#a7cef8"/>
+<rect x="117.81" y="17.75" width="8.19" height="8" fill="#a5cdf8"/>
+<rect x="119.84" y="17.75" width="6.16" height="8" fill="#a4ccf8"/>
+<rect x="121.88" y="17.75" width="4.12" height="8" fill="#a2cbf8"/>
+<rect x="123.91" y="17.75" width="2.09" height="8" fill="#a1caf8"/>
+<rect x="125.94" y="17.75" width="0.06" height="8" fill="#9fc9f7"/>
+<path d="M126 17.75C128.21 17.75 130 19.54 130 21.75L130 21.75C130 23.96 128.21 25.75 126 25.75Z" fill="#9dc8f7"/>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<path d="M98.84 27.75L98.84 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="98.84" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">500</text>
+</g>
+</g>
+<g transform="translate(176 760.06)">
+<g>
+<text x="0" y="10.78" font-size="11" fill="#666666">Frequency (arrows)</text>
+<path d="M0 26.62L28 26.62" fill="none" stroke="#949494" stroke-width="3.09" stroke-linejoin="round"/>
+<text x="34" y="30.53" font-size="11" fill="#666666">200</text>
+<path d="M67.12 26.62L95.12 26.62" fill="none" stroke="#949494" stroke-width="4.3" stroke-linejoin="round"/>
+<text x="101.12" y="30.53" font-size="11" fill="#666666">500</text>
+</g>
+</g>
+</svg>

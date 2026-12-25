@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="409.32" height="821.26" viewBox="0 0 409.32 821.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Petri net: 10 places, 10 transitions">
+<rect width="409.32" height="821.26" fill="#ffffff"/>
+<g transform="translate(18 18)">
+<g class="arc" data-source="approve requisition" data-target="p2">
+<path d="M121.96 190C121.96 196.82 121.96 203.64 121.96 210.46" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="121.96,216 119.38,209.85 124.55,209.85" fill="#949494"/>
+</g>
+<g class="arc" data-source="create purchase order" data-target="p6">
+<path d="M110.04 312.5C105.2 320.24 71.9 327.98 64.85 335.72" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="63.53,341.1 62.87,334.46 67.81,335.98" fill="#949494"/>
+</g>
+<g class="arc" data-source="create purchase order" data-target="p7">
+<path d="M134.72 312.5C139.97 320.25 176.05 328 183.64 335.74" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="185.04,341.1 180.67,336.06 185.58,334.45" fill="#949494"/>
+</g>
+<g class="arc" data-source="create requisition" data-target="p1">
+<path d="M200.61 82C200.61 88.82 200.61 95.64 200.61 102.46" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="200.61,108 198.03,101.85 203.19,101.85" fill="#949494"/>
+</g>
+<g class="arc" data-source="match invoice" data-target="p11">
+<path d="M55.54 615.5C55.54 622.32 55.54 629.14 55.54 635.96" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="55.54,641.5 52.96,635.35 58.12,635.35" fill="#949494"/>
+</g>
+<g class="arc" data-source="p1" data-target="approve requisition">
+<path d="M192.81 131.4C192.81 132.27 192.81 133.13 192.81 134C192.81 141.56 154.66 149.13 140.56 156.69" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="136.12,160 139.6,154.31 142.62,158.5" fill="#949494"/>
+</g>
+<g class="arc" data-source="p1" data-target="reject requisition">
+<path d="M208.41 131.4C208.41 132.27 208.41 133.13 208.41 134C208.41 141.76 264.9 149.51 283.46 157.27" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="288.27,160 281.64,159.3 284.13,154.77" fill="#949494"/>
+</g>
+<g class="arc" data-source="p10" data-target="match invoice">
+<path d="M114.16 556.9C114.16 557.77 114.16 558.63 114.16 559.5C114.16 566.95 83.67 574.41 71.67 581.86" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="67.5,585.5 70.54,579.56 73.87,583.52" fill="#949494"/>
+</g>
+<g class="arc" data-source="p11" data-target="pay invoice">
+<path d="M55.54 667.5C55.54 675.5 55.54 683.49 55.54 691.49" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="55.54,697.02 52.96,690.87 58.12,690.87" fill="#949494"/>
+</g>
+<g class="arc" data-source="p11" data-target="resolve mismatch">
+<path d="M63.34 664.9C63.34 665.77 63.34 666.63 63.34 667.5C63.34 676.47 137.49 685.43 159.6 694.4" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="164.48,697.02 157.83,696.46 160.23,691.88" fill="#949494"/>
+</g>
+<g class="arc" data-source="p2" data-target="create purchase order">
+<path d="M121.96 242C121.96 248.82 121.96 255.64 121.96 262.46" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="121.96,268 119.38,261.85 124.55,261.85" fill="#949494"/>
+</g>
+<g class="arc" data-source="p6" data-target="receive goods">
+<path d="M55.73 364.5C55.73 371.32 55.73 378.14 55.73 384.96" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="55.73,390.5 53.15,384.35 58.32,384.35" fill="#949494"/>
+</g>
+<g class="arc" data-source="p7" data-target="receive invoice">
+<path d="M192.84 364.5C192.84 371.32 192.84 378.14 192.84 384.96" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="192.84,390.5 190.26,384.35 195.43,384.35" fill="#949494"/>
+</g>
+<g class="arc" data-source="p8" data-target="tau3">
+<path d="M63.53 469.9C63.53 470.77 63.53 471.63 63.53 472.5C63.53 479.99 96.12 487.47 108.71 494.96" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="112.96,498.5 106.55,496.66 109.79,492.63" fill="#949494"/>
+</g>
+<g class="arc" data-source="p9" data-target="tau3">
+<path d="M185.04 469.9C185.04 470.77 185.04 471.63 185.04 472.5C185.04 480.04 148.91 487.58 135.34 495.11" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="130.96,498.5 134.34,492.75 137.44,496.88" fill="#949494"/>
+</g>
+<g class="arc" data-source="pay invoice" data-target="sink">
+<path d="M81.65 727.02C93.57 736.9 177.42 746.77 190.96 756.64" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="192.81,761.86 187.98,757.26 192.72,755.19" fill="#949494"/>
+</g>
+<g class="arc" data-source="receive goods" data-target="p8">
+<path d="M55.73 420.5C55.73 427.32 55.73 434.14 55.73 440.96" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="55.73,446.5 53.15,440.35 58.32,440.35" fill="#949494"/>
+</g>
+<g class="arc" data-source="receive invoice" data-target="p9">
+<path d="M192.84 420.5C192.84 427.32 192.84 434.14 192.84 440.96" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="192.84,446.5 190.26,440.35 195.43,440.35" fill="#949494"/>
+</g>
+<g class="arc" data-source="reject requisition" data-target="sink">
+<path d="M307.51 190C307.51 369.01 307.51 548.01 307.51 727.02C307.51 736.9 223.84 746.77 210.26 756.64" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="208.41,761.86 208.51,755.19 213.24,757.26" fill="#949494"/>
+</g>
+<g class="arc" data-source="resolve mismatch" data-target="p10">
+<path d="M188.39 697.02C188.39 659.85 188.39 622.67 188.39 585.5C188.39 577.72 141.15 569.94 131.48 562.16" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="129.76,556.9 134.46,561.63 129.67,563.57" fill="#949494"/>
+</g>
+<g class="arc" data-source="source" data-target="create requisition">
+<path d="M200.61 26C200.61 32.82 200.61 39.64 200.61 46.46" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="200.61,52 198.03,45.85 203.19,45.85" fill="#949494"/>
+</g>
+<g class="arc" data-source="tau3" data-target="p10">
+<path d="M121.96 507.5C121.96 514.32 121.96 521.14 121.96 527.96" fill="none" stroke="#949494" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="121.96,533.5 119.38,527.35 124.55,527.35" fill="#949494"/>
+</g>
+<g class="place" data-name="p1" transform="translate(200.61 121)">
+<title>Place p1</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p10" transform="translate(121.96 546.5)">
+<title>Place p10</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p11" transform="translate(55.54 654.5)">
+<title>Place p11</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p2" transform="translate(121.96 229)">
+<title>Place p2</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p6" transform="translate(55.73 351.5)">
+<title>Place p6</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p7" transform="translate(192.84 351.5)">
+<title>Place p7</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p8" transform="translate(55.73 459.5)">
+<title>Place p8</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p9" transform="translate(192.84 459.5)">
+<title>Place p9</title>
+<circle cx="0" cy="0" r="12.38" fill="#ffffff" stroke="#606060" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="sink" transform="translate(200.61 772.26)">
+<title>Place sink</title>
+<circle cx="0" cy="0" r="12.25" fill="#ffffff" stroke="#d4555a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#d4555a"/>
+</g>
+<g class="place" data-name="source" transform="translate(200.61 13)">
+<title>Place source</title>
+<circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#1f9d66" stroke-width="2"/>
+<circle cx="0" cy="0" r="2.6" fill="#191919"/>
+</g>
+<g class="transition visible" data-name="approve requisition" transform="translate(121.96 175)">
+<title>Transition approve requisition</title>
+<rect x="-73.48" y="-15" width="146.96" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">approve requisition</text>
+</g>
+<g class="transition visible" data-name="create purchase order" transform="translate(121.96 290.25)">
+<title>Transition create purchase order</title>
+<rect x="-62.76" y="-22.25" width="125.51" height="44.5" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text font-size="13" text-anchor="middle" fill="#191919"><tspan x="0" y="-3.51">create purchase</tspan><tspan x="0" y="12.74">order</tspan></text>
+</g>
+<g class="transition visible" data-name="create requisition" transform="translate(200.61 67)">
+<title>Transition create requisition</title>
+<rect x="-67.44" y="-15" width="134.87" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">create requisition</text>
+</g>
+<g class="transition visible" data-name="match invoice" transform="translate(55.54 600.5)">
+<title>Transition match invoice</title>
+<rect x="-55.54" y="-15" width="111.08" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">match invoice</text>
+</g>
+<g class="transition visible" data-name="pay invoice" transform="translate(55.54 712.02)">
+<title>Transition pay invoice</title>
+<rect x="-46.9" y="-15" width="93.79" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">pay invoice</text>
+</g>
+<g class="transition visible" data-name="receive goods" transform="translate(55.73 405.5)">
+<title>Transition receive goods</title>
+<rect x="-55.41" y="-15" width="110.82" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">receive goods</text>
+</g>
+<g class="transition visible" data-name="receive invoice" transform="translate(192.84 405.5)">
+<title>Transition receive invoice</title>
+<rect x="-59.05" y="-15" width="118.1" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">receive invoice</text>
+</g>
+<g class="transition visible" data-name="reject requisition" transform="translate(307.51 175)">
+<title>Transition reject requisition</title>
+<rect x="-65.81" y="-15" width="131.62" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">reject requisition</text>
+</g>
+<g class="transition visible" data-name="resolve mismatch" transform="translate(188.39 712.02)">
+<title>Transition resolve mismatch</title>
+<rect x="-67.95" y="-15" width="135.91" height="30" rx="5" fill="#ffffff" stroke="#adadad" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">resolve mismatch</text>
+</g>
+<g class="transition silent" data-name="tau3" transform="translate(121.96 503)">
+<title>Transition silent</title>
+<rect x="-15" y="-4.5" width="30" height="9" rx="2" fill="#474747"/>
+</g>
+</g>
+</svg>

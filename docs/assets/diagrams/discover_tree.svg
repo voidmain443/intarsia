@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330.39" height="275.05" viewBox="0 0 330.39 275.05" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process tree: 8 nodes, 5 activities">
+<rect width="330.39" height="275.05" fill="#ffffff"/>
+<g transform="translate(102.44 18)">
+<g class="branch">
+<path d="M54.92 25.06C46.17 36.33 37.43 47.6 28.68 58.88" fill="none" stroke="#a3a3a3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M63.5 28C63.5 38 63.5 48 63.5 58" fill="none" stroke="#a3a3a3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M58.44 85.05C54.31 95.68 50.19 106.32 46.06 116.95" fill="none" stroke="#a3a3a3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M35.58 142.91C31.22 153.27 26.87 163.64 22.51 174" fill="none" stroke="#a3a3a3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M46.42 142.91C50.78 153.27 55.13 163.64 59.49 174" fill="none" stroke="#a3a3a3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M68.56 85.05C72.68 95.66 76.79 106.27 80.91 116.88" fill="none" stroke="#a3a3a3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M72.08 25.06C80.83 36.33 89.57 47.6 98.32 58.88" fill="none" stroke="#a3a3a3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="operator" transform="translate(63.5 14)">
+<title>Sequence</title>
+<circle cx="0" cy="0" r="13.4" fill="#f9f9f9" stroke="#6b6b6b" stroke-width="1.2"/>
+<path d="M-6.5 0L5.65 0" fill="none" stroke="#191919" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M1.96 2.12L5.65 0L1.96 -2.12" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="leaf" data-activity="a" transform="translate(18.5 72)">
+<title>a</title>
+<rect x="-17" y="-13.12" width="34" height="26.25" rx="6" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">a</text>
+</g>
+<g class="operator" transform="translate(63.5 72)">
+<title>Exclusive choice</title>
+<circle cx="0" cy="0" r="13.4" fill="#f9f9f9" stroke="#6b6b6b" stroke-width="1.2"/>
+<path d="M-4.6 -4.6L4.6 4.6" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-4.6 4.6L4.6 -4.6" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="operator" transform="translate(41 130)">
+<title>Parallel</title>
+<circle cx="0" cy="0" r="13.4" fill="#f9f9f9" stroke="#6b6b6b" stroke-width="1.2"/>
+<path d="M-6 0L6 0" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -6L0 6" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="leaf" data-activity="b" transform="translate(17 187.12)">
+<title>b</title>
+<rect x="-17" y="-13.12" width="34" height="26.25" rx="6" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">b</text>
+</g>
+<g class="leaf" data-activity="c" transform="translate(65 187.12)">
+<title>c</title>
+<rect x="-17" y="-13.12" width="34" height="26.25" rx="6" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">c</text>
+</g>
+<g class="leaf" data-activity="e" transform="translate(86 130)">
+<title>e</title>
+<rect x="-17" y="-13.12" width="34" height="26.25" rx="6" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">e</text>
+</g>
+<g class="leaf" data-activity="d" transform="translate(108.5 72)">
+<title>d</title>
+<rect x="-17" y="-13.12" width="34" height="26.25" rx="6" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#191919">d</text>
+</g>
+</g>
+<g transform="translate(18 238.25)">
+<g>
+<g transform="translate(10 10)">
+<circle cx="0" cy="0" r="9.4" fill="#f9f9f9" stroke="#6b6b6b"/>
+<g>
+<path d="M-6.5 0L5.65 0" fill="none" stroke="#191919" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M1.96 2.12L5.65 0L1.96 -2.12" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="25" y="13.9" font-size="11" fill="#666666">sequence</text>
+<g transform="translate(104.46 10)">
+<circle cx="0" cy="0" r="9.4" fill="#f9f9f9" stroke="#6b6b6b"/>
+<g>
+<path d="M-4.6 -4.6L4.6 4.6" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-4.6 4.6L4.6 -4.6" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="119.46" y="13.9" font-size="11" fill="#666666">exclusive choice</text>
+<g transform="translate(237.86 10)">
+<circle cx="0" cy="0" r="9.4" fill="#f9f9f9" stroke="#6b6b6b"/>
+<g>
+<path d="M-6 0L6 0" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -6L0 6" fill="none" stroke="#191919" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="252.86" y="13.9" font-size="11" fill="#666666">parallel</text>
+</g>
+</g>
+</svg>

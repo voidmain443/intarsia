@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="515.7" height="651.96" viewBox="0 0 515.7 651.96" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process map: 8 activities, 14 edges">
+<rect width="515.7" height="651.96" fill="#191919"/>
+<g transform="translate(18 18)">
+<g class="edge terminal" data-source="" data-target="place order">
+<title>Starts here: 100</title>
+<path d="M278.87 15C278.87 25.53 278.87 36.06 278.87 46.58" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="278.87,51.75 276.45,46.01 281.28,46.01" fill="#4f4f4f"/>
+</g>
+<g class="edge" data-source="confirm order" data-target="item out of stock">
+<title>confirm order → item out of stock
+Frequency: 12</title>
+<path d="M233.24 168.5C208.98 177.3 25.36 186.1 25.36 194.9C25.36 230.53 25.36 266.17 25.36 301.8C25.36 304.55 41.05 307.3 50.46 310.04" fill="none" stroke="#7d7d7d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="56.98,312.8 48.45,312.88 50.95,306.76" fill="#7d7d7d"/>
+</g>
+<g class="edge" data-source="confirm order" data-target="pick item">
+<title>confirm order → pick item
+Frequency: 88</title>
+<path d="M278.87 168.5C278.87 182.43 278.87 196.36 278.87 210.3" fill="none" stroke="#afafaf" stroke-width="4.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="278.87,220.65 274.03,209.15 283.7,209.15" fill="#afafaf"/>
+</g>
+<g class="edge" data-source="item out of stock" data-target="pick item">
+<title>item out of stock → pick item
+Frequency: 15</title>
+<path d="M64.98 312.8C62.53 309.13 43.91 305.47 43.91 301.8C43.91 296.88 43.91 291.97 43.91 287.05C43.91 278.8 199.54 270.56 238.43 262.31" fill="none" stroke="#656565" stroke-width="1.84" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="244.61,260.65 238.49,265.35 236.97,259.57" fill="#656565"/>
+</g>
+<g class="edge" data-source="item out of stock" data-target="reorder item">
+<title>item out of stock → reorder item
+Frequency: 16</title>
+<path d="M72.98 352.8C72.98 366.52 72.98 380.23 72.98 393.95C72.98 401.76 143.62 409.56 167.84 417.37" fill="none" stroke="#828282" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="174.59,420.35 165.7,420.29 168.41,413.96" fill="#828282"/>
+</g>
+<g class="edge" data-source="payment reminder" data-target="pay order">
+<title>payment reminder → pay order
+Frequency: 19</title>
+<path d="M381.05 460.35C381.05 468.93 381.05 477.52 381.05 486.1C381.05 492.67 325.36 499.23 304.21 505.8" fill="none" stroke="#858585" stroke-width="2.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="297.26,508.81 303.65,502.29 306.39,508.81" fill="#858585"/>
+</g>
+<g class="edge" data-source="pick item" data-target="item out of stock">
+<title>pick item → item out of stock
+Frequency: 18</title>
+<path d="M252.61 260.65C231.65 269.45 72.98 278.25 72.98 287.05C72.98 293.13 72.98 299.21 72.98 305.29" fill="none" stroke="#848484" stroke-width="2.59" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="72.98,312.8 69.48,304.45 76.49,304.45" fill="#848484"/>
+</g>
+<g class="edge" data-source="pick item" data-target="pick item">
+<title>pick item → pick item
+Frequency: 114</title>
+<path d="M323.12 233.65C333.02 231.85 341.12 235.07 341.12 240.65C341.12 243.88 338.4 246.32 334.19 247.45" fill="none" stroke="#bababa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="323.12,247.65 335.17,241.92 335.65,252.24" fill="#bababa"/>
+</g>
+<g class="edge" data-source="pick item" data-target="reorder item">
+<title>pick item → reorder item
+Frequency: 15</title>
+<path d="M260.61 260.65C249.98 269.45 169.51 278.25 169.51 287.05C169.51 322.68 169.51 358.32 169.51 393.95C169.51 400.7 180.45 407.44 186.67 414.19" fill="none" stroke="#818181" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="190.59,420.35 183.26,415.47 188.94,411.7" fill="#818181"/>
+</g>
+<g class="edge" data-source="pick item" data-target="send invoice">
+<title>pick item → send invoice
+Frequency: 100</title>
+<path d="M278.87 260.65C278.87 274.47 278.87 288.29 278.87 302.1" fill="none" stroke="#b4b4b4" stroke-width="4.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="278.87,312.8 273.87,300.92 283.86,300.92" fill="#b4b4b4"/>
+</g>
+<g class="edge" data-source="place order" data-target="confirm order">
+<title>place order → confirm order
+Frequency: 100</title>
+<path d="M278.87 91.75C278.87 100.43 278.87 109.12 278.87 117.8" fill="none" stroke="#b4b4b4" stroke-width="4.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="278.87,128.5 273.87,116.62 283.86,116.62" fill="#b4b4b4"/>
+</g>
+<g class="edge" data-source="reorder item" data-target="item out of stock">
+<title>reorder item → item out of stock
+Frequency: 1</title>
+<path d="M182.59 420.35C176.05 411.55 126.52 402.75 126.52 393.95C126.52 389.03 126.52 384.12 126.52 379.2C126.52 371.6 97.58 363.99 86.4 356.39" fill="none" stroke="#545454" stroke-width="1.03" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="82.62,352.8 88.53,354.93 85.24,358.51" fill="#545454"/>
+</g>
+<g class="edge" data-source="reorder item" data-target="pick item">
+<title>reorder item → pick item
+Frequency: 30</title>
+<path d="M198.59 420.35C198.59 375.92 198.59 331.48 198.59 287.05C198.59 279.45 244.67 271.86 262.53 264.26" fill="none" stroke="#6e6e6e" stroke-width="2.29" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="268.61,260.65 263.45,267.43 260.16,261.71" fill="#6e6e6e"/>
+</g>
+<g class="edge" data-source="send invoice" data-target="pay order">
+<title>send invoice → pay order
+Frequency: 74</title>
+<path d="M278.87 352.8C278.87 401.49 278.87 450.19 278.87 498.88" fill="none" stroke="#a8a8a8" stroke-width="4.22" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="278.87,508.81 274.23,497.78 283.5,497.78" fill="#a8a8a8"/>
+</g>
+<g class="edge" data-source="send invoice" data-target="payment reminder">
+<title>send invoice → payment reminder
+Frequency: 20</title>
+<path d="M297.26 352.8C307.03 361.6 381.05 370.4 381.05 379.2C381.05 390.37 381.05 401.54 381.05 412.71" fill="none" stroke="#868686" stroke-width="2.68" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="381.05,420.35 377.48,411.86 384.61,411.86" fill="#868686"/>
+</g>
+<g class="edge terminal" data-source="pay order" data-target="">
+<title>Ends here: 93</title>
+<path d="M278.87 548.81C278.87 564.47 278.87 580.13 278.87 595.79" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="278.87,600.96 276.45,595.22 281.28,595.22" fill="#4f4f4f"/>
+</g>
+<g class="edge terminal" data-source="payment reminder" data-target="">
+<title>Ends here: 1</title>
+<path d="M389.61 460.35C394.16 464.02 428.62 467.68 428.62 471.35C428.62 505.75 428.62 540.15 428.62 574.56C428.62 582.47 309.37 590.38 285.31 598.29" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="281.12,601.3 284.55,596.11 287.23,600.12" fill="#4f4f4f"/>
+</g>
+<g class="edge terminal" data-source="send invoice" data-target="">
+<title>Ends here: 6</title>
+<path d="M313.75 352.8C332.29 361.6 472.69 370.4 472.69 379.2C472.69 444.32 472.69 509.44 472.69 574.56C472.69 582.63 313.24 590.71 287 598.78" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="283.37,602.46 286,596.82 289.24,600.39" fill="#4f4f4f"/>
+</g>
+<g class="node start" transform="translate(278.87 7.5)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#3fb983"/>
+</g>
+<g class="node activity" data-activity="confirm order" transform="translate(278.87 148.5)">
+<title>confirm order
+Frequency: 100</title>
+<rect x="-60.7" y="-20" width="121.4" height="40" rx="8" fill="#1b4376" stroke="#547198" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">confirm order</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7b6c9">100</text>
+</g>
+<g class="node activity" data-activity="item out of stock" transform="translate(72.98 332.8)">
+<title>item out of stock
+Frequency: 31</title>
+<rect x="-72.98" y="-20" width="145.97" height="40" rx="8" fill="#1e3655" stroke="#53667e" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">item out of stock</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7b0bc">31</text>
+</g>
+<g class="node activity" data-activity="pay order" transform="translate(278.87 528.81)">
+<title>pay order
+Frequency: 93</title>
+<rect x="-45.75" y="-20" width="91.5" height="40" rx="8" fill="#1b4173" stroke="#536f96" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">pay order</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7b5c7">93</text>
+</g>
+<g class="node activity" data-activity="payment reminder" transform="translate(381.05 440.35)">
+<title>payment reminder
+Frequency: 20</title>
+<rect x="-78.64" y="-20" width="157.28" height="40" rx="8" fill="#1f344f" stroke="#54647a" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">payment reminder</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7afb9">20</text>
+</g>
+<g class="node activity" data-activity="pick item" transform="translate(278.87 240.65)">
+<title>pick item
+Frequency: 247</title>
+<rect x="-44.26" y="-20" width="88.51" height="40" rx="8" fill="#1757ac" stroke="#5782c1" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">pick item</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#aabedc">247</text>
+</g>
+<g class="node activity" data-activity="place order" transform="translate(278.87 71.75)">
+<title>place order
+Frequency: 100</title>
+<rect x="-52.05" y="-20" width="104.11" height="40" rx="8" fill="#1b4376" stroke="#547198" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">place order</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7b6c9">100</text>
+</g>
+<g class="node activity" data-activity="reorder item" transform="translate(198.59 440.35)">
+<title>reorder item
+Frequency: 31</title>
+<rect x="-56.73" y="-20" width="113.47" height="40" rx="8" fill="#1e3655" stroke="#53667e" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">reorder item</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7b0bc">31</text>
+</g>
+<g class="node activity" data-activity="send invoice" transform="translate(278.87 332.8)">
+<title>send invoice
+Frequency: 100</title>
+<rect x="-56.28" y="-20" width="112.56" height="40" rx="8" fill="#1b4376" stroke="#547198" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">send invoice</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#a7b6c9">100</text>
+</g>
+<g class="node end" transform="translate(278.87 608.46)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#e8787a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#e8787a"/>
+</g>
+<g class="edge-label">
+<rect x="264.81" y="26" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="278.87" y="37.28" font-size="11" text-anchor="middle" fill="#787878">100</text>
+</g>
+<g class="edge-label">
+<rect x="14.82" y="233.28" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="25.36" y="244.56" font-size="11" text-anchor="middle" fill="#9c9c9c">12</text>
+</g>
+<g class="edge-label">
+<rect x="268.32" y="194.9" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="278.87" y="206.18" font-size="11" text-anchor="middle" fill="#9c9c9c">88</text>
+</g>
+<g class="edge-label">
+<rect x="33.37" y="287.05" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="43.91" y="298.33" font-size="11" text-anchor="middle" fill="#9c9c9c">15</text>
+</g>
+<g class="edge-label">
+<rect x="62.45" y="379.2" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="72.98" y="390.48" font-size="11" text-anchor="middle" fill="#9c9c9c">16</text>
+</g>
+<g class="edge-label">
+<rect x="370.5" y="471.35" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="381.05" y="482.63" font-size="11" text-anchor="middle" fill="#9c9c9c">19</text>
+</g>
+<g class="edge-label">
+<rect x="62.45" y="287.05" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="72.98" y="298.33" font-size="11" text-anchor="middle" fill="#9c9c9c">18</text>
+</g>
+<g class="edge-label">
+<rect x="345.12" y="233.28" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="359.18" y="244.56" font-size="11" text-anchor="middle" fill="#9c9c9c">114</text>
+</g>
+<g class="edge-label">
+<rect x="158.97" y="325.43" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="169.51" y="336.7" font-size="11" text-anchor="middle" fill="#9c9c9c">15</text>
+</g>
+<g class="edge-label">
+<rect x="264.81" y="287.05" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="278.87" y="298.33" font-size="11" text-anchor="middle" fill="#9c9c9c">100</text>
+</g>
+<g class="edge-label">
+<rect x="264.81" y="102.75" width="28.12" height="14.75" rx="3" fill="#191919"/>
+<text x="278.87" y="114.03" font-size="11" text-anchor="middle" fill="#9c9c9c">100</text>
+</g>
+<g class="edge-label">
+<rect x="119.5" y="379.2" width="14.04" height="14.75" rx="3" fill="#191919"/>
+<text x="126.52" y="390.48" font-size="11" text-anchor="middle" fill="#9c9c9c">1</text>
+</g>
+<g class="edge-label">
+<rect x="188.05" y="325.43" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="198.59" y="336.7" font-size="11" text-anchor="middle" fill="#9c9c9c">30</text>
+</g>
+<g class="edge-label">
+<rect x="268.32" y="432.98" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="278.87" y="444.25" font-size="11" text-anchor="middle" fill="#9c9c9c">74</text>
+</g>
+<g class="edge-label">
+<rect x="370.5" y="379.2" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="381.05" y="390.48" font-size="11" text-anchor="middle" fill="#9c9c9c">20</text>
+</g>
+<g class="edge-label">
+<rect x="268.32" y="559.81" width="21.08" height="14.75" rx="3" fill="#191919"/>
+<text x="278.87" y="571.09" font-size="11" text-anchor="middle" fill="#787878">93</text>
+</g>
+<g class="edge-label">
+<rect x="421.61" y="521.43" width="14.04" height="14.75" rx="3" fill="#191919"/>
+<text x="428.62" y="532.71" font-size="11" text-anchor="middle" fill="#787878">1</text>
+</g>
+<g class="edge-label">
+<rect x="465.67" y="471.35" width="14.04" height="14.75" rx="3" fill="#191919"/>
+<text x="472.69" y="482.63" font-size="11" text-anchor="middle" fill="#787878">6</text>
+</g>
+</g>
+</svg>

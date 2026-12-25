@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1016.68" height="270.62" viewBox="0 0 1016.68 270.62" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process map: 7 activities, 7 edges">
+<defs><filter id="intarsia-shadow-59a04cc4" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="0" dy="1" result="b"/><feFlood flood-color="#000000" flood-opacity="0.122"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1016.68" height="270.62" fill="#ffffff"/>
+<text x="18" y="32.7" font-size="15" font-weight="bold" fill="#191919">주문 처리 프로세스</text>
+<g transform="translate(18 48.75)">
+<g class="edge terminal" data-source="" data-target="주문 접수">
+<title>Starts here: 445</title>
+<path d="M15 20C38.65 20 62.3 20 85.95 20" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="91.12,20 85.38,22.41 85.38,17.59" fill="#b8b8b8"/>
+</g>
+<g class="edge" data-source="결제 승인" data-target="포장">
+<title>결제 승인 → 포장
+Frequency: 405</title>
+<path d="M622.46 20C644.23 20 666.01 20 687.78 20" fill="none" stroke="#4a4a4a" stroke-width="4.82" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="698.58,20 686.58,25.04 686.58,14.96" fill="#4a4a4a"/>
+</g>
+<g class="edge" data-source="입고 대기" data-target="결제 승인">
+<title>입고 대기 → 결제 승인
+Frequency: 85</title>
+<path d="M476.83 60.38C496.19 60.38 515.55 60.38 534.91 60.38C537.61 60.38 540.31 44.87 543.01 35.18" fill="none" stroke="#797979" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="545.91,28 546.15,37.33 539.41,34.7" fill="#797979"/>
+</g>
+<g class="edge" data-source="재고 확인" data-target="결제 승인">
+<title>재고 확인 → 결제 승인
+Frequency: 320</title>
+<path d="M320.34 20C392.14 20 463.94 20 535.74 20" fill="none" stroke="#535353" stroke-width="4.39" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="545.91,20 534.61,24.75 534.61,15.25" fill="#535353"/>
+</g>
+<g class="edge" data-source="재고 확인" data-target="입고 대기">
+<title>재고 확인 → 입고 대기
+Frequency: 85</title>
+<path d="M320.34 26C327.63 30.01 334.91 60.38 342.2 60.38C358.98 60.38 375.76 60.38 392.53 60.38" fill="none" stroke="#797979" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400.28,60.38 391.67,63.99 391.67,56.76" fill="#797979"/>
+</g>
+<g class="edge" data-source="재고 확인" data-target="주문 취소">
+<title>재고 확인 → 주문 취소
+Frequency: 40</title>
+<path d="M320.34 32C327.63 42.08 334.91 118.38 342.2 118.38C359.25 118.38 376.3 118.38 393.35 118.38" fill="none" stroke="#868686" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400.28,118.38 392.57,121.61 392.57,115.14" fill="#868686"/>
+</g>
+<g class="edge" data-source="주문 접수" data-target="재고 확인">
+<title>주문 접수 → 재고 확인
+Frequency: 445</title>
+<path d="M167.67 20C189.35 20 211.04 20 232.72 20" fill="none" stroke="#464646" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="243.79,20 231.49,25.17 231.49,14.83" fill="#464646"/>
+</g>
+<g class="edge" data-source="포장" data-target="배송">
+<title>포장 → 배송
+Frequency: 405</title>
+<path d="M750.58 20C772.35 20 794.13 20 815.9 20" fill="none" stroke="#4a4a4a" stroke-width="4.82" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="826.7,20 814.7,25.04 814.7,14.96" fill="#4a4a4a"/>
+</g>
+<g class="edge terminal" data-source="배송" data-target="">
+<title>Ends here: 405</title>
+<path d="M878.7 20C905.97 20 933.24 20 960.52 20" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="965.68,20 959.94,22.41 959.94,17.59" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="주문 취소" data-target="">
+<title>Ends here: 40</title>
+<path d="M476.83 118.38C632.49 118.38 788.16 118.38 943.82 118.38C950.29 118.38 956.75 44.48 963.22 27.81" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="967.18,24.5 964.64,30.18 961.34,26.66" fill="#b8b8b8"/>
+</g>
+<g class="node start" transform="translate(7.5 20)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#1f9d66"/>
+</g>
+<g class="node activity" data-activity="결제 승인" transform="translate(584.19 20)">
+<title>결제 승인
+Frequency: 405</title>
+<rect x="-38.27" y="-20" width="76.55" height="40" rx="8" fill="#a1cbf8" stroke="#7894b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">결제 승인</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#404c58">405</text>
+</g>
+<g class="node activity" data-activity="배송" transform="translate(852.7 20)">
+<title>배송
+Frequency: 405</title>
+<rect x="-26" y="-20" width="52" height="40" rx="8" fill="#a1cbf8" stroke="#7894b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">배송</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#404c58">405</text>
+</g>
+<g class="node activity" data-activity="입고 대기" transform="translate(438.56 60.38)">
+<title>입고 대기
+Frequency: 85</title>
+<rect x="-38.27" y="-20" width="76.55" height="40" rx="8" fill="#d1e6fd" stroke="#98a6b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">입고 대기</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#4d5359">85</text>
+</g>
+<g class="node activity" data-activity="재고 확인" transform="translate(282.06 20)">
+<title>재고 확인
+Frequency: 445</title>
+<rect x="-38.27" y="-20" width="76.55" height="40" rx="8" fill="#9dc8f7" stroke="#7592b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">재고 확인</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#3f4b57">445</text>
+</g>
+<g class="node activity" data-activity="주문 접수" transform="translate(129.4 20)">
+<title>주문 접수
+Frequency: 445</title>
+<rect x="-38.27" y="-20" width="76.55" height="40" rx="8" fill="#9dc8f7" stroke="#7592b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">주문 접수</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#3f4b57">445</text>
+</g>
+<g class="node activity" data-activity="주문 취소" transform="translate(438.56 118.38)">
+<title>주문 취소
+Frequency: 40</title>
+<rect x="-38.27" y="-20" width="76.55" height="40" rx="8" fill="#dbebfe" stroke="#9faab6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">주문 취소</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#505459">40</text>
+</g>
+<g class="node activity" data-activity="포장" transform="translate(724.58 20)">
+<title>포장
+Frequency: 405</title>
+<rect x="-26" y="-20" width="52" height="40" rx="8" fill="#a1cbf8" stroke="#7894b3" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">포장</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#404c58">405</text>
+</g>
+<g class="node end" transform="translate(973.18 20)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#d4555a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#d4555a"/>
+</g>
+<g class="edge-label">
+<rect x="39" y="12.62" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="53.06" y="23.91" font-size="11" text-anchor="middle" fill="#8a8a8a">445</text>
+</g>
+<g class="edge-label">
+<rect x="646.46" y="12.62" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="660.52" y="23.91" font-size="11" text-anchor="middle" fill="#666666">405</text>
+</g>
+<g class="edge-label">
+<rect x="500.83" y="53" width="21.08" height="14.75" rx="3" fill="#ffffff"/>
+<text x="511.37" y="64.28" font-size="11" text-anchor="middle" fill="#666666">85</text>
+</g>
+<g class="edge-label">
+<rect x="424.5" y="12.62" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="438.56" y="23.91" font-size="11" text-anchor="middle" fill="#666666">320</text>
+</g>
+<g class="edge-label">
+<rect x="355.2" y="53" width="21.08" height="14.75" rx="3" fill="#ffffff"/>
+<text x="365.74" y="64.28" font-size="11" text-anchor="middle" fill="#666666">85</text>
+</g>
+<g class="edge-label">
+<rect x="355.2" y="111" width="21.08" height="14.75" rx="3" fill="#ffffff"/>
+<text x="365.74" y="122.28" font-size="11" text-anchor="middle" fill="#666666">40</text>
+</g>
+<g class="edge-label">
+<rect x="191.67" y="12.62" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="205.73" y="23.91" font-size="11" text-anchor="middle" fill="#666666">445</text>
+</g>
+<g class="edge-label">
+<rect x="774.58" y="12.62" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="788.64" y="23.91" font-size="11" text-anchor="middle" fill="#666666">405</text>
+</g>
+<g class="edge-label">
+<rect x="902.7" y="12.62" width="28.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="916.76" y="23.91" font-size="11" text-anchor="middle" fill="#8a8a8a">405</text>
+</g>
+<g class="edge-label">
+<rect x="714.04" y="111" width="21.08" height="14.75" rx="3" fill="#ffffff"/>
+<text x="724.58" y="122.28" font-size="11" text-anchor="middle" fill="#8a8a8a">40</text>
+</g>
+</g>
+<g transform="translate(18 207.12)">
+<g class="legend">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Frequency (activities)</text>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="#f1f7fe"/>
+<rect x="4.06" y="17.75" width="121.94" height="8" fill="#eef5fe"/>
+<rect x="6.09" y="17.75" width="119.91" height="8" fill="#edf5fe"/>
+<rect x="8.12" y="17.75" width="117.88" height="8" fill="#ecf4fe"/>
+<rect x="10.16" y="17.75" width="115.84" height="8" fill="#ebf4fe"/>
+<rect x="12.19" y="17.75" width="113.81" height="8" fill="#e9f3fe"/>
+<rect x="14.22" y="17.75" width="111.78" height="8" fill="#e8f2fe"/>
+<rect x="16.25" y="17.75" width="109.75" height="8" fill="#e7f2fe"/>
+<rect x="18.28" y="17.75" width="107.72" height="8" fill="#e6f1fe"/>
+<rect x="20.31" y="17.75" width="105.69" height="8" fill="#e5f0fe"/>
+<rect x="22.34" y="17.75" width="103.66" height="8" fill="#e4f0fe"/>
+<rect x="24.38" y="17.75" width="101.62" height="8" fill="#e3effe"/>
+<rect x="26.41" y="17.75" width="99.59" height="8" fill="#e1effe"/>
+<rect x="28.44" y="17.75" width="97.56" height="8" fill="#e0eefe"/>
+<rect x="30.47" y="17.75" width="95.53" height="8" fill="#dfedfe"/>
+<rect x="32.5" y="17.75" width="93.5" height="8" fill="#deedfe"/>
+<rect x="34.53" y="17.75" width="91.47" height="8" fill="#ddecfe"/>
+<rect x="36.56" y="17.75" width="89.44" height="8" fill="#dcebfe"/>
+<rect x="38.59" y="17.75" width="87.41" height="8" fill="#daebfe"/>
+<rect x="40.62" y="17.75" width="85.38" height="8" fill="#d9eafd"/>
+<rect x="42.66" y="17.75" width="83.34" height="8" fill="#d8eafd"/>
+<rect x="44.69" y="17.75" width="81.31" height="8" fill="#d7e9fd"/>
+<rect x="46.72" y="17.75" width="79.28" height="8" fill="#d6e8fd"/>
+<rect x="48.75" y="17.75" width="77.25" height="8" fill="#d5e8fd"/>
+<rect x="50.78" y="17.75" width="75.22" height="8" fill="#d4e7fd"/>
+<rect x="52.81" y="17.75" width="73.19" height="8" fill="#d2e6fd"/>
+<rect x="54.84" y="17.75" width="71.16" height="8" fill="#d1e6fd"/>
+<rect x="56.88" y="17.75" width="69.12" height="8" fill="#d0e5fd"/>
+<rect x="58.91" y="17.75" width="67.09" height="8" fill="#cfe5fd"/>
+<rect x="60.94" y="17.75" width="65.06" height="8" fill="#cee4fd"/>
+<rect x="62.97" y="17.75" width="63.03" height="8" fill="#cde3fd"/>
+<rect x="65" y="17.75" width="61" height="8" fill="#cbe3fd"/>
+<rect x="67.03" y="17.75" width="58.97" height="8" fill="#cae2fd"/>
+<rect x="69.06" y="17.75" width="56.94" height="8" fill="#c8e1fd"/>
+<rect x="71.09" y="17.75" width="54.91" height="8" fill="#c7e0fc"/>
+<rect x="73.12" y="17.75" width="52.88" height="8" fill="#c5dffc"/>
+<rect x="75.16" y="17.75" width="50.84" height="8" fill="#c4defc"/>
+<rect x="77.19" y="17.75" width="48.81" height="8" fill="#c2defc"/>
+<rect x="79.22" y="17.75" width="46.78" height="8" fill="#c1ddfc"/>
+<rect x="81.25" y="17.75" width="44.75" height="8" fill="#c0dcfc"/>
+<rect x="83.28" y="17.75" width="42.72" height="8" fill="#bedbfb"/>
+<rect x="85.31" y="17.75" width="40.69" height="8" fill="#bddafb"/>
+<rect x="87.34" y="17.75" width="38.66" height="8" fill="#bbd9fb"/>
+<rect x="89.38" y="17.75" width="36.62" height="8" fill="#bad8fb"/>
+<rect x="91.41" y="17.75" width="34.59" height="8" fill="#b8d8fb"/>
+<rect x="93.44" y="17.75" width="32.56" height="8" fill="#b7d7fa"/>
+<rect x="95.47" y="17.75" width="30.53" height="8" fill="#b5d6fa"/>
+<rect x="97.5" y="17.75" width="28.5" height="8" fill="#b4d5fa"/>
+<rect x="99.53" y="17.75" width="26.47" height="8" fill="#b2d4fa"/>
+<rect x="101.56" y="17.75" width="24.44" height="8" fill="#b1d3fa"/>
+<rect x="103.59" y="17.75" width="22.41" height="8" fill="#afd3fa"/>
+<rect x="105.62" y="17.75" width="20.38" height="8" fill="#aed2f9"/>
+<rect x="107.66" y="17.75" width="18.34" height="8" fill="#acd1f9"/>
+<rect x="109.69" y="17.75" width="16.31" height="8" fill="#abd0f9"/>
+<rect x="111.72" y="17.75" width="14.28" height="8" fill="#aacff9"/>
+<rect x="113.75" y="17.75" width="12.25" height="8" fill="#a8cef9"/>
+<rect x="115.78" y="17.75" width="10.22" height="8" fill="#a7cef8"/>
+<rect x="117.81" y="17.75" width="8.19" height="8" fill="#a5cdf8"/>
+<rect x="119.84" y="17.75" width="6.16" height="8" fill="#a4ccf8"/>
+<rect x="121.88" y="17.75" width="4.12" height="8" fill="#a2cbf8"/>
+<rect x="123.91" y="17.75" width="2.09" height="8" fill="#a1caf8"/>
+<rect x="125.94" y="17.75" width="0.06" height="8" fill="#9fc9f7"/>
+<path d="M126 17.75C128.21 17.75 130 19.54 130 21.75L130 21.75C130 23.96 128.21 25.75 126 25.75Z" fill="#9dc8f7"/>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<path d="M87.15 27.75L87.15 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="87.15" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<path d="M123.25 27.75L123.25 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="123.25" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">400</text>
+</g>
+</g>
+<g transform="translate(179.81 207.12)">
+<g>
+<text x="0" y="10.78" font-size="11" fill="#666666">Frequency (arrows)</text>
+<path d="M0 26.62L28 26.62" fill="none" stroke="#949494" stroke-width="2.34" stroke-linejoin="round"/>
+<text x="34" y="30.53" font-size="11" fill="#666666">50</text>
+<path d="M60.08 26.62L88.08 26.62" fill="none" stroke="#949494" stroke-width="3.68" stroke-linejoin="round"/>
+<text x="94.08" y="30.53" font-size="11" fill="#666666">200</text>
+</g>
+</g>
+</svg>

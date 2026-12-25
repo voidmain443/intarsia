@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="489.94" height="556.95" viewBox="0 0 489.94 556.95" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Difference map: 7 activities, 7 edges">
+<defs><filter id="intarsia-shadow-59a04cc4" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="0" dy="1" result="b"/><feFlood flood-color="#000000" flood-opacity="0.122"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="489.94" height="556.95" fill="#ffffff"/>
+<g transform="translate(21.4 18)">
+<g class="edge terminal" data-source="" data-target="visit">
+<path d="M334.63 15C334.63 20.61 334.63 26.22 334.63 31.83" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334.63,37 332.22,31.26 337.04,31.26" fill="#b8b8b8"/>
+</g>
+<g class="edge" data-source="add to cart" data-target="start checkout">
+<title>add to cart → start checkout
+Probability of the step: +11 pp</title>
+<path d="M257.03 192.39C249.6 198.14 193.34 203.89 193.34 209.65C193.34 215.8 193.34 221.96 193.34 228.11" fill="none" stroke="#c65b58" stroke-width="2.43" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,235.4 189.94,227.31 196.74,227.31" fill="#c65b58"/>
+</g>
+<g class="edge" data-source="enter payment" data-target="payment failed">
+<title>enter payment → payment failed
+Probability of the step: −0.6 pp</title>
+<path d="M170.37 324.65C158.16 333.45 65.7 342.25 65.7 351.05C65.7 357.59 65.7 364.14 65.7 370.68" fill="none" stroke="#cccfd3" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="65.7,376.8 62.85,370 68.56,370" fill="#cccfd3"/>
+</g>
+<g class="edge" data-source="enter payment" data-target="purchase">
+<title>enter payment → purchase
+Probability of the step: +0.6 pp</title>
+<path d="M193.34 324.65C193.34 339.68 193.34 354.71 193.34 369.74" fill="none" stroke="#d4cecd" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,376.8 190.05,368.96 196.63,368.96" fill="#d4cecd"/>
+</g>
+<g class="edge" data-source="start checkout" data-target="enter payment">
+<title>start checkout → enter payment
+Probability of the step: 0 pp</title>
+<path d="M193.34 261.65C193.34 271.47 193.34 281.29 193.34 291.11" fill="none" stroke="#949494" stroke-width="2.43" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,298.4 189.94,290.31 196.74,290.31" fill="#949494"/>
+</g>
+<g class="edge" data-source="view product" data-target="add to cart">
+<title>view product → add to cart
+Probability of the step: −0.2 pp</title>
+<path d="M323.18 126.25C317.09 130.96 271 135.68 271 140.39C271 146.32 271 152.25 271 158.18" fill="none" stroke="#949494" stroke-opacity="0.3" stroke-width="2.89" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="271,166.14 267.29,157.3 274.72,157.3" fill="#949494" fill-opacity="0.3"/>
+</g>
+<g class="edge" data-source="view product" data-target="view product">
+<title>view product → view product
+Probability of the step: 0 pp</title>
+<path d="M393.05 106.12C402.95 104.33 411.05 107.55 411.05 113.12C411.05 116.36 408.34 118.8 404.12 119.93" fill="none" stroke="#949494" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="393.05,120.12 405.1,114.39 405.58,124.71" fill="#949494" fill-opacity="0.3"/>
+</g>
+<g class="edge" data-source="visit" data-target="view product">
+<title>visit → view product
+Probability of the step: 0 pp</title>
+<path d="M334.63 63.25C334.63 72.18 334.63 81.11 334.63 90.04" fill="none" stroke="#949494" stroke-opacity="0.3" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334.63,100 329.98,88.94 339.28,88.94" fill="#949494" fill-opacity="0.3"/>
+</g>
+<g class="edge terminal" data-source="add to cart" data-target="">
+<path d="M271 192.39C271 266.28 271 340.16 271 414.05C271 421.42 244.82 428.79 236.31 436.16" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="233.67,440.6 234.75,434.47 238.8,437.07" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="payment failed" data-target="">
+<path d="M65.7 403.05C65.7 406.71 65.7 410.38 65.7 414.05C65.7 422.08 200.61 430.11 224.18 438.14" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="227.67,441.95 221.88,439.67 225.25,436.21" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="purchase" data-target="">
+<path d="M193.34 403.05C193.34 406.71 193.34 410.38 193.34 414.05C193.34 421.42 219.52 428.79 228.03 436.16" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="230.67,440.6 225.54,437.07 229.6,434.47" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="view product" data-target="">
+<path d="M334.63 126.25C334.63 222.18 334.63 318.12 334.63 414.05C334.63 421.93 255.96 429.82 239.62 437.71" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="236.67,441.95 238.32,435.94 242.11,438.92" fill="#b8b8b8"/>
+</g>
+<g class="node start" transform="translate(334.63 7.5)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#1f9d66"/>
+</g>
+<g class="node activity" data-activity="add to cart" transform="translate(271 179.26)">
+<title>add to cart
+Probability of the step: –</title>
+<rect x="-50.62" y="-13.12" width="101.25" height="26.25" rx="8" fill="#ffffff" fill-opacity="0.3" stroke="#b2b2b2" stroke-opacity="0.3" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919" fill-opacity="0.3">add to cart</text>
+</g>
+<g class="node activity" data-activity="enter payment" transform="translate(193.34 311.52)">
+<title>enter payment
+Probability of the step: –</title>
+<rect x="-64.66" y="-13.12" width="129.33" height="26.25" rx="8" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="4.62" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">enter payment</text>
+</g>
+<g class="node activity" data-activity="payment failed" transform="translate(65.7 389.92)">
+<title>payment failed
+Probability of the step: –</title>
+<rect x="-65.7" y="-13.12" width="131.41" height="26.25" rx="8" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="4.62" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">payment failed</text>
+</g>
+<g class="node activity" data-activity="purchase" transform="translate(193.34 389.92)">
+<title>purchase
+Probability of the step: –</title>
+<rect x="-43.93" y="-13.12" width="87.86" height="26.25" rx="8" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="4.62" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">purchase</text>
+</g>
+<g class="node activity" data-activity="start checkout" transform="translate(193.34 248.52)">
+<title>start checkout
+Probability of the step: –</title>
+<rect x="-63.69" y="-13.12" width="127.38" height="26.25" rx="8" fill="#ffffff" stroke="#b2b2b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="4.62" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">start checkout</text>
+</g>
+<g class="node activity" data-activity="view product" transform="translate(334.63 113.12)">
+<title>view product
+Probability of the step: –</title>
+<rect x="-58.42" y="-13.12" width="116.85" height="26.25" rx="8" fill="#ffffff" fill-opacity="0.3" stroke="#b2b2b2" stroke-opacity="0.3" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919" fill-opacity="0.3">view product</text>
+</g>
+<g class="node activity" data-activity="visit" transform="translate(334.63 50.12)">
+<title>visit
+Probability of the step: –</title>
+<rect x="-26" y="-13.12" width="52" height="26.25" rx="8" fill="#ffffff" fill-opacity="0.3" stroke="#b2b2b2" stroke-opacity="0.3" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919" fill-opacity="0.3">visit</text>
+</g>
+<g class="node end" transform="translate(232.17 447.95)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#d4555a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#d4555a"/>
+</g>
+<g class="edge-label">
+<rect x="169.16" y="209.65" width="48.36" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="220.93" font-size="11" text-anchor="middle" fill="#666666">+11 pp</text>
+</g>
+<g class="edge-label">
+<rect x="38.61" y="351.05" width="54.19" height="14.75" rx="3" fill="#ffffff"/>
+<text x="65.7" y="362.33" font-size="11" text-anchor="middle" fill="#666666">−0.6 pp</text>
+</g>
+<g class="edge-label">
+<rect x="167.12" y="351.05" width="52.43" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="362.33" font-size="11" text-anchor="middle" fill="#666666">+0.6 pp</text>
+</g>
+<g class="edge-label">
+<rect x="177.3" y="272.65" width="32.08" height="14.75" rx="3" fill="#ffffff"/>
+<text x="193.34" y="283.93" font-size="11" text-anchor="middle" fill="#666666">0 pp</text>
+</g>
+<g class="edge-label">
+<rect x="243.91" y="140.39" width="54.19" height="14.75" rx="3" fill="#ffffff" fill-opacity="0.45"/>
+<text x="271" y="151.67" font-size="11" text-anchor="middle" fill="#666666" fill-opacity="0.45">−0.2 pp</text>
+</g>
+<g class="edge-label">
+<rect x="415.05" y="105.75" width="32.08" height="14.75" rx="3" fill="#ffffff" fill-opacity="0.45"/>
+<text x="431.09" y="117.03" font-size="11" text-anchor="middle" fill="#666666" fill-opacity="0.45">0 pp</text>
+</g>
+<g class="edge-label">
+<rect x="318.59" y="74.25" width="32.08" height="14.75" rx="3" fill="#ffffff" fill-opacity="0.45"/>
+<text x="334.63" y="85.53" font-size="11" text-anchor="middle" fill="#666666" fill-opacity="0.45">0 pp</text>
+</g>
+</g>
+<g transform="translate(18 493.45)">
+<g class="legend" transform="translate(17.56 0)">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Probability of the step (treatment − control)</text>
+<rect x="0" y="17.75" width="150" height="8" rx="4" fill="#1b64be"/>
+<rect x="4.69" y="17.75" width="141.31" height="8" fill="#2871c9"/>
+<rect x="7.03" y="17.75" width="138.97" height="8" fill="#2d76cd"/>
+<rect x="9.38" y="17.75" width="136.62" height="8" fill="#337bd2"/>
+<rect x="11.72" y="17.75" width="134.28" height="8" fill="#3881d6"/>
+<rect x="14.06" y="17.75" width="131.94" height="8" fill="#3c86db"/>
+<rect x="16.41" y="17.75" width="129.59" height="8" fill="#418bdf"/>
+<rect x="18.75" y="17.75" width="127.25" height="8" fill="#4691e3"/>
+<rect x="21.09" y="17.75" width="124.91" height="8" fill="#4b96e8"/>
+<rect x="23.44" y="17.75" width="122.56" height="8" fill="#509bec"/>
+<rect x="25.78" y="17.75" width="120.22" height="8" fill="#5aa1ee"/>
+<rect x="28.12" y="17.75" width="117.88" height="8" fill="#64a6ef"/>
+<rect x="30.47" y="17.75" width="115.53" height="8" fill="#6dacf1"/>
+<rect x="32.81" y="17.75" width="113.19" height="8" fill="#77b1f2"/>
+<rect x="35.16" y="17.75" width="110.84" height="8" fill="#80b6f3"/>
+<rect x="37.5" y="17.75" width="108.5" height="8" fill="#8abcf4"/>
+<rect x="39.84" y="17.75" width="106.16" height="8" fill="#93c1f5"/>
+<rect x="42.19" y="17.75" width="103.81" height="8" fill="#9cc6f6"/>
+<rect x="44.53" y="17.75" width="101.47" height="8" fill="#a5cbf7"/>
+<rect x="46.88" y="17.75" width="99.12" height="8" fill="#aed1f7"/>
+<rect x="49.22" y="17.75" width="96.78" height="8" fill="#b7d5f8"/>
+<rect x="51.56" y="17.75" width="94.44" height="8" fill="#bcd8f7"/>
+<rect x="53.91" y="17.75" width="92.09" height="8" fill="#c2daf6"/>
+<rect x="56.25" y="17.75" width="89.75" height="8" fill="#c7ddf6"/>
+<rect x="58.59" y="17.75" width="87.41" height="8" fill="#ccdff5"/>
+<rect x="60.94" y="17.75" width="85.06" height="8" fill="#d2e2f4"/>
+<rect x="63.28" y="17.75" width="82.72" height="8" fill="#d7e4f3"/>
+<rect x="65.62" y="17.75" width="80.38" height="8" fill="#dce7f2"/>
+<rect x="67.97" y="17.75" width="78.03" height="8" fill="#e2e9f1"/>
+<rect x="70.31" y="17.75" width="75.69" height="8" fill="#e7ebf0"/>
+<rect x="72.66" y="17.75" width="73.34" height="8" fill="#eceef0"/>
+<rect x="75" y="17.75" width="71" height="8" fill="#f0eded"/>
+<rect x="77.34" y="17.75" width="68.66" height="8" fill="#f1e9e8"/>
+<rect x="79.69" y="17.75" width="66.31" height="8" fill="#f2e5e4"/>
+<rect x="82.03" y="17.75" width="63.97" height="8" fill="#f3e1df"/>
+<rect x="84.38" y="17.75" width="61.62" height="8" fill="#f4dddb"/>
+<rect x="86.72" y="17.75" width="59.28" height="8" fill="#f5d9d7"/>
+<rect x="89.06" y="17.75" width="56.94" height="8" fill="#f6d5d2"/>
+<rect x="91.41" y="17.75" width="54.59" height="8" fill="#f7d1ce"/>
+<rect x="93.75" y="17.75" width="52.25" height="8" fill="#f8cdc9"/>
+<rect x="96.09" y="17.75" width="49.91" height="8" fill="#f8c9c5"/>
+<rect x="98.44" y="17.75" width="47.56" height="8" fill="#f9c5c1"/>
+<rect x="100.78" y="17.75" width="45.22" height="8" fill="#f8beba"/>
+<rect x="103.12" y="17.75" width="42.88" height="8" fill="#f8b7b2"/>
+<rect x="105.47" y="17.75" width="40.53" height="8" fill="#f7afaa"/>
+<rect x="107.81" y="17.75" width="38.19" height="8" fill="#f6a8a3"/>
+<rect x="110.16" y="17.75" width="35.84" height="8" fill="#f5a19b"/>
+<rect x="112.5" y="17.75" width="33.5" height="8" fill="#f49994"/>
+<rect x="114.84" y="17.75" width="31.16" height="8" fill="#f2928c"/>
+<rect x="117.19" y="17.75" width="28.81" height="8" fill="#f18a85"/>
+<rect x="119.53" y="17.75" width="26.47" height="8" fill="#ef827e"/>
+<rect x="121.88" y="17.75" width="24.12" height="8" fill="#ed7b76"/>
+<rect x="124.22" y="17.75" width="21.78" height="8" fill="#eb736f"/>
+<rect x="126.56" y="17.75" width="19.44" height="8" fill="#e76d69"/>
+<rect x="128.91" y="17.75" width="17.09" height="8" fill="#e36764"/>
+<rect x="131.25" y="17.75" width="14.75" height="8" fill="#df615e"/>
+<rect x="133.59" y="17.75" width="12.41" height="8" fill="#db5b58"/>
+<rect x="135.94" y="17.75" width="10.06" height="8" fill="#d75553"/>
+<rect x="138.28" y="17.75" width="7.72" height="8" fill="#d34e4d"/>
+<rect x="140.62" y="17.75" width="5.38" height="8" fill="#cf4847"/>
+<rect x="142.97" y="17.75" width="3.03" height="8" fill="#cb4141"/>
+<rect x="145.31" y="17.75" width="0.69" height="8" fill="#c63a3c"/>
+<path d="M146 17.75C148.21 17.75 150 19.54 150 21.75L150 21.75C150 23.96 148.21 25.75 146 25.75Z" fill="#c02f33"/>
+<rect x="0" y="17.75" width="150" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">−15 pp</text>
+<path d="M75 27.75L75 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="75" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0 pp</text>
+<path d="M146 27.75L146 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="146" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">+15 pp</text>
+</g>
+</g>
+<g transform="translate(317.55 493.45)">
+<g>
+<rect x="0.5" y="0.5" width="26" height="13" rx="4" fill="#e89d97" fill-opacity="0.3"/>
+<text x="34" y="10.9" font-size="11" fill="#191919">faded: not significant</text>
+</g>
+</g>
+</svg>

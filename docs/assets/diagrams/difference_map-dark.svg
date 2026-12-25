@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505.24" height="639.45" viewBox="0 0 505.24 639.45" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Difference map: 7 activities, 7 edges">
+<rect width="505.24" height="639.45" fill="#191919"/>
+<g transform="translate(18 18)">
+<g class="edge terminal" data-source="" data-target="visit">
+<path d="M334.63 15C334.63 20.61 334.63 26.22 334.63 31.83" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334.63,37 332.22,31.26 337.04,31.26" fill="#4f4f4f"/>
+</g>
+<g class="edge" data-source="add to cart" data-target="start checkout">
+<title>add to cart → start checkout
+Share of cases: +3.5 pp</title>
+<path d="M257.03 233.64C249.6 239.39 193.34 245.14 193.34 250.9C193.34 257.05 193.34 263.21 193.34 269.36" fill="none" stroke="#ef9795" stroke-width="2.43" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,276.65 189.94,268.56 196.74,268.56" fill="#ef9795"/>
+</g>
+<g class="edge" data-source="enter payment" data-target="payment failed">
+<title>enter payment → payment failed
+Share of cases: +0.6 pp</title>
+<path d="M170.37 393.4C158.16 402.2 65.7 411 65.7 419.8C65.7 426.34 65.7 432.89 65.7 439.43" fill="none" stroke="#6a4d4b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="65.7,445.55 62.85,438.75 68.56,438.75" fill="#6a4d4b"/>
+</g>
+<g class="edge" data-source="enter payment" data-target="purchase">
+<title>enter payment → purchase
+Share of cases: +2.9 pp</title>
+<path d="M193.34 393.4C193.34 408.43 193.34 423.46 193.34 438.49" fill="none" stroke="#e67b79" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,445.55 190.05,437.71 196.63,437.71" fill="#e67b79"/>
+</g>
+<g class="edge" data-source="start checkout" data-target="enter payment">
+<title>start checkout → enter payment
+Share of cases: +3.5 pp</title>
+<path d="M193.34 316.65C193.34 326.47 193.34 336.29 193.34 346.11" fill="none" stroke="#ef9795" stroke-width="2.43" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="193.34,353.4 189.94,345.31 196.74,345.31" fill="#ef9795"/>
+</g>
+<g class="edge" data-source="view product" data-target="add to cart">
+<title>view product → add to cart
+Share of cases: −0.4 pp</title>
+<path d="M323.18 153.75C317.09 158.46 271 163.18 271 167.89C271 173.82 271 179.75 271 185.68" fill="none" stroke="#475364" stroke-opacity="0.3" stroke-width="2.89" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="271,193.64 267.29,184.8 274.72,184.8" fill="#475364" fill-opacity="0.3"/>
+</g>
+<g class="edge" data-source="view product" data-target="view product">
+<title>view product → view product
+Share of cases: −0.1 pp</title>
+<path d="M393.05 126.75C402.95 124.95 411.05 128.17 411.05 133.75C411.05 136.98 408.34 139.42 404.12 140.55" fill="none" stroke="#707070" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="393.05,140.75 405.1,135.02 405.58,145.34" fill="#707070" fill-opacity="0.3"/>
+</g>
+<g class="edge" data-source="visit" data-target="view product">
+<title>visit → view product
+Share of cases: 0 pp</title>
+<path d="M334.63 77C334.63 85.93 334.63 94.86 334.63 103.79" fill="none" stroke="#707070" stroke-opacity="0.3" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334.63,113.75 329.98,102.69 339.28,102.69" fill="#707070" fill-opacity="0.3"/>
+</g>
+<g class="edge terminal" data-source="add to cart" data-target="">
+<path d="M271 233.64C271 321.28 271 408.91 271 496.55C271 503.92 244.82 511.29 236.31 518.66" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="233.67,523.1 234.75,516.97 238.8,519.57" fill="#4f4f4f"/>
+</g>
+<g class="edge terminal" data-source="payment failed" data-target="">
+<path d="M65.7 485.55C65.7 489.21 65.7 492.88 65.7 496.55C65.7 504.58 200.61 512.61 224.18 520.64" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="227.67,524.45 221.88,522.17 225.25,518.71" fill="#4f4f4f"/>
+</g>
+<g class="edge terminal" data-source="purchase" data-target="">
+<path d="M193.34 485.55C193.34 489.21 193.34 492.88 193.34 496.55C193.34 503.92 219.52 511.29 228.03 518.66" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="230.67,523.1 225.54,519.57 229.6,516.97" fill="#4f4f4f"/>
+</g>
+<g class="edge terminal" data-source="view product" data-target="">
+<path d="M334.63 153.75C334.63 268.02 334.63 382.28 334.63 496.55C334.63 504.43 255.96 512.32 239.62 520.21" fill="none" stroke="#4f4f4f" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="236.67,524.45 238.32,518.44 242.11,521.42" fill="#4f4f4f"/>
+</g>
+<g class="node start" transform="translate(334.63 7.5)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#3fb983"/>
+</g>
+<g class="node activity" data-activity="add to cart" transform="translate(271 213.64)">
+<title>add to cart
+Share of cases: −0.4 pp</title>
+<rect x="-50.62" y="-20" width="101.25" height="40" rx="8" fill="#334053" fill-opacity="0.3" stroke="#66707f" stroke-opacity="0.3" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef" fill-opacity="0.3">add to cart</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#bcc0c6" fill-opacity="0.3">−0.4 pp</text>
+</g>
+<g class="node activity" data-activity="enter payment" transform="translate(193.34 373.4)">
+<title>enter payment
+Share of cases: +3.5 pp</title>
+<rect x="-64.66" y="-20" width="129.33" height="40" rx="8" fill="#ed8b89" stroke="#f0aaa7" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">enter payment</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#483332">+3.5 pp</text>
+</g>
+<g class="node activity" data-activity="payment failed" transform="translate(65.7 465.55)">
+<title>payment failed
+Share of cases: +0.6 pp</title>
+<rect x="-65.7" y="-20" width="131.41" height="40" rx="8" fill="#593938" stroke="#846b6a" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">payment failed</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#c8bebd">+0.6 pp</text>
+</g>
+<g class="node activity" data-activity="purchase" transform="translate(193.34 465.55)">
+<title>purchase
+Share of cases: +2.9 pp</title>
+<rect x="-43.93" y="-20" width="87.86" height="40" rx="8" fill="#e26a69" stroke="#ea9490" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">purchase</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#462d2c">+2.9 pp</text>
+</g>
+<g class="node activity" data-activity="start checkout" transform="translate(193.34 296.65)">
+<title>start checkout
+Share of cases: +3.5 pp</title>
+<rect x="-63.69" y="-20" width="127.38" height="40" rx="8" fill="#ed8b89" stroke="#f0aaa7" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">start checkout</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#483332">+3.5 pp</text>
+</g>
+<g class="node activity" data-activity="view product" transform="translate(334.63 133.75)">
+<title>view product
+Share of cases: 0 pp</title>
+<rect x="-58.42" y="-20" width="116.85" height="40" rx="8" fill="#383838" fill-opacity="0.3" stroke="#6a6a6a" stroke-opacity="0.3" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef" fill-opacity="0.3">view product</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#bdbdbd" fill-opacity="0.3">0 pp</text>
+</g>
+<g class="node activity" data-activity="visit" transform="translate(334.63 57)">
+<title>visit
+Share of cases: 0 pp</title>
+<rect x="-26" y="-20" width="52" height="40" rx="8" fill="#383838" fill-opacity="0.3" stroke="#6a6a6a" stroke-opacity="0.3" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef" fill-opacity="0.3">visit</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#bdbdbd" fill-opacity="0.3">0 pp</text>
+</g>
+<g class="node end" transform="translate(232.17 530.45)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#e8787a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#e8787a"/>
+</g>
+<g class="edge-label">
+<rect x="167.12" y="250.9" width="52.43" height="14.75" rx="3" fill="#191919"/>
+<text x="193.34" y="262.18" font-size="11" text-anchor="middle" fill="#9c9c9c">+3.5 pp</text>
+</g>
+<g class="edge-label">
+<rect x="39.49" y="419.8" width="52.43" height="14.75" rx="3" fill="#191919"/>
+<text x="65.7" y="431.08" font-size="11" text-anchor="middle" fill="#9c9c9c">+0.6 pp</text>
+</g>
+<g class="edge-label">
+<rect x="167.12" y="419.8" width="52.43" height="14.75" rx="3" fill="#191919"/>
+<text x="193.34" y="431.08" font-size="11" text-anchor="middle" fill="#9c9c9c">+2.9 pp</text>
+</g>
+<g class="edge-label">
+<rect x="167.12" y="327.65" width="52.43" height="14.75" rx="3" fill="#191919"/>
+<text x="193.34" y="338.93" font-size="11" text-anchor="middle" fill="#9c9c9c">+3.5 pp</text>
+</g>
+<g class="edge-label">
+<rect x="243.91" y="167.89" width="54.19" height="14.75" rx="3" fill="#191919" fill-opacity="0.45"/>
+<text x="271" y="179.17" font-size="11" text-anchor="middle" fill="#9c9c9c" fill-opacity="0.45">−0.4 pp</text>
+</g>
+<g class="edge-label">
+<rect x="415.05" y="126.38" width="54.19" height="14.75" rx="3" fill="#191919" fill-opacity="0.45"/>
+<text x="442.15" y="137.66" font-size="11" text-anchor="middle" fill="#9c9c9c" fill-opacity="0.45">−0.1 pp</text>
+</g>
+<g class="edge-label">
+<rect x="318.59" y="88" width="32.08" height="14.75" rx="3" fill="#191919" fill-opacity="0.45"/>
+<text x="334.63" y="99.28" font-size="11" text-anchor="middle" fill="#9c9c9c" fill-opacity="0.45">0 pp</text>
+</g>
+</g>
+<g transform="translate(18 575.95)">
+<g class="legend" transform="translate(19.59 0)">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#9c9c9c">Share of cases (treatment − control)</text>
+<rect x="0" y="17.75" width="150" height="8" rx="4" fill="#84b9f3"/>
+<rect x="4.69" y="17.75" width="141.31" height="8" fill="#73aff2"/>
+<rect x="7.03" y="17.75" width="138.97" height="8" fill="#6cabf1"/>
+<rect x="9.38" y="17.75" width="136.62" height="8" fill="#64a6f1"/>
+<rect x="11.72" y="17.75" width="134.28" height="8" fill="#5da2f0"/>
+<rect x="14.06" y="17.75" width="131.94" height="8" fill="#569ef0"/>
+<rect x="16.41" y="17.75" width="129.59" height="8" fill="#4e9aef"/>
+<rect x="18.75" y="17.75" width="127.25" height="8" fill="#4695ef"/>
+<rect x="21.09" y="17.75" width="124.91" height="8" fill="#3e91ee"/>
+<rect x="23.44" y="17.75" width="122.56" height="8" fill="#358ded"/>
+<rect x="25.78" y="17.75" width="120.22" height="8" fill="#3187e5"/>
+<rect x="28.12" y="17.75" width="117.88" height="8" fill="#3081db"/>
+<rect x="30.47" y="17.75" width="115.53" height="8" fill="#2e7bd2"/>
+<rect x="32.81" y="17.75" width="113.19" height="8" fill="#2c75c8"/>
+<rect x="35.16" y="17.75" width="110.84" height="8" fill="#2a70bf"/>
+<rect x="37.5" y="17.75" width="108.5" height="8" fill="#286ab6"/>
+<rect x="39.84" y="17.75" width="106.16" height="8" fill="#2664ac"/>
+<rect x="42.19" y="17.75" width="103.81" height="8" fill="#245fa3"/>
+<rect x="44.53" y="17.75" width="101.47" height="8" fill="#22599a"/>
+<rect x="46.88" y="17.75" width="99.12" height="8" fill="#215491"/>
+<rect x="49.22" y="17.75" width="96.78" height="8" fill="#204f89"/>
+<rect x="51.56" y="17.75" width="94.44" height="8" fill="#234d81"/>
+<rect x="53.91" y="17.75" width="92.09" height="8" fill="#274b79"/>
+<rect x="56.25" y="17.75" width="89.75" height="8" fill="#2a4971"/>
+<rect x="58.59" y="17.75" width="87.41" height="8" fill="#2c476a"/>
+<rect x="60.94" y="17.75" width="85.06" height="8" fill="#2f4562"/>
+<rect x="63.28" y="17.75" width="82.72" height="8" fill="#31435a"/>
+<rect x="65.62" y="17.75" width="80.38" height="8" fill="#334153"/>
+<rect x="67.97" y="17.75" width="78.03" height="8" fill="#343e4b"/>
+<rect x="70.31" y="17.75" width="75.69" height="8" fill="#363c43"/>
+<rect x="72.66" y="17.75" width="73.34" height="8" fill="#37393c"/>
+<rect x="75" y="17.75" width="71" height="8" fill="#3c3838"/>
+<rect x="77.34" y="17.75" width="68.66" height="8" fill="#423838"/>
+<rect x="79.69" y="17.75" width="66.31" height="8" fill="#493938"/>
+<rect x="82.03" y="17.75" width="63.97" height="8" fill="#503938"/>
+<rect x="84.38" y="17.75" width="61.62" height="8" fill="#563938"/>
+<rect x="86.72" y="17.75" width="59.28" height="8" fill="#5d3837"/>
+<rect x="89.06" y="17.75" width="56.94" height="8" fill="#633837"/>
+<rect x="91.41" y="17.75" width="54.59" height="8" fill="#693837"/>
+<rect x="93.75" y="17.75" width="52.25" height="8" fill="#6f3737"/>
+<rect x="96.09" y="17.75" width="49.91" height="8" fill="#763636"/>
+<rect x="98.44" y="17.75" width="47.56" height="8" fill="#7c3536"/>
+<rect x="100.78" y="17.75" width="45.22" height="8" fill="#843839"/>
+<rect x="103.12" y="17.75" width="42.88" height="8" fill="#8d3b3c"/>
+<rect x="105.47" y="17.75" width="40.53" height="8" fill="#953f40"/>
+<rect x="107.81" y="17.75" width="38.19" height="8" fill="#9e4243"/>
+<rect x="110.16" y="17.75" width="35.84" height="8" fill="#a74546"/>
+<rect x="112.5" y="17.75" width="33.5" height="8" fill="#b0494a"/>
+<rect x="114.84" y="17.75" width="31.16" height="8" fill="#b94c4d"/>
+<rect x="117.19" y="17.75" width="28.81" height="8" fill="#c25051"/>
+<rect x="119.53" y="17.75" width="26.47" height="8" fill="#cb5354"/>
+<rect x="121.88" y="17.75" width="24.12" height="8" fill="#d45758"/>
+<rect x="124.22" y="17.75" width="21.78" height="8" fill="#dc5b5c"/>
+<rect x="126.56" y="17.75" width="19.44" height="8" fill="#df6363"/>
+<rect x="128.91" y="17.75" width="17.09" height="8" fill="#e26a69"/>
+<rect x="131.25" y="17.75" width="14.75" height="8" fill="#e47170"/>
+<rect x="133.59" y="17.75" width="12.41" height="8" fill="#e77876"/>
+<rect x="135.94" y="17.75" width="10.06" height="8" fill="#e97f7d"/>
+<rect x="138.28" y="17.75" width="7.72" height="8" fill="#eb8583"/>
+<rect x="140.62" y="17.75" width="5.38" height="8" fill="#ee8c8a"/>
+<rect x="142.97" y="17.75" width="3.03" height="8" fill="#f09390"/>
+<rect x="145.31" y="17.75" width="0.69" height="8" fill="#f29997"/>
+<path d="M146 17.75C148.21 17.75 150 19.54 150 21.75L150 21.75C150 23.96 148.21 25.75 146 25.75Z" fill="#f5a3a1"/>
+<rect x="0" y="17.75" width="150" height="8" rx="4" fill="none" stroke="#5a5a5a" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#9c9c9c" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">−4.0 pp</text>
+<path d="M75 27.75L75 30.75" fill="none" stroke="#9c9c9c" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="75" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">0 pp</text>
+<path d="M146 27.75L146 30.75" fill="none" stroke="#9c9c9c" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="146" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">+4.0 pp</text>
+</g>
+</g>
+<g transform="translate(277.12 575.95)">
+<g>
+<rect x="0.5" y="0.5" width="26" height="13" rx="4" fill="#7e5a58" fill-opacity="0.3"/>
+<text x="34" y="10.9" font-size="11" fill="#efefef">faded: not significant</text>
+</g>
+</g>
+</svg>

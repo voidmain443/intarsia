@@ -1,0 +1,334 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="618.85" height="665.78" viewBox="0 0 618.85 665.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process map: 8 activities, 9 edges">
+<defs><filter id="intarsia-shadow-59a04cc4" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="0" dy="1" result="b"/><feFlood flood-color="#000000" flood-opacity="0.122"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="618.85" height="665.78" fill="#ffffff"/>
+<g transform="translate(132.94 18)">
+<g class="edge terminal" data-source="" data-target="open ticket">
+<title>Starts here: 1,000</title>
+<path d="M277.25 15C277.25 25.53 277.25 36.06 277.25 46.58" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.25,51.75 274.84,46.01 279.66,46.01" fill="#b8b8b8"/>
+</g>
+<g class="edge" data-source="assign agent" data-target="investigate">
+<title>assign agent → investigate
+Mean time between activities: 45m 13s</title>
+<path d="M277.25 168.5C277.25 177.24 277.25 185.99 277.25 194.73" fill="none" stroke="#aeb3b8" stroke-width="4.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.25,205.25 272.34,193.56 282.16,193.56" fill="#aeb3b8"/>
+</g>
+<g class="edge" data-source="customer responds" data-target="investigate">
+<title>customer responds → investigate
+Mean time between activities: 41m 7s</title>
+<path d="M77.95 395.78C76.37 389.49 64.44 383.19 64.44 376.9C64.44 341.82 64.44 306.73 64.44 271.65C64.44 263.56 194.64 255.47 231.52 247.39" fill="none" stroke="#c2c6c9" stroke-width="2.73" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="238.94,245.25 231.66,251.04 229.71,244.1" fill="#c2c6c9"/>
+</g>
+<g class="edge" data-source="escalate" data-target="investigate">
+<title>escalate → investigate
+Mean time between activities: 4h 27m</title>
+<path d="M138.59 297.4C136.42 293.73 120.03 290.07 120.03 286.4C120.03 281.48 120.03 276.57 120.03 271.65C120.03 263.66 213.97 255.66 242.48 247.67" fill="none" stroke="#aec3dd" stroke-width="2.18" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="248.95,245.25 242.84,250.91 240.63,244.85" fill="#aec3dd"/>
+</g>
+<g class="edge" data-source="investigate" data-target="escalate">
+<title>investigate → escalate
+Mean time between activities: 0s</title>
+<path d="M261.01 245.25C252.39 254.05 187.06 262.85 187.06 271.65C187.06 276.57 187.06 281.48 187.06 286.4C187.06 289.15 168.98 291.9 158.15 294.65" fill="none" stroke="#b3b3b3" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150.65,297.4 157.76,290.92 160.26,297.94" fill="#b3b3b3"/>
+</g>
+<g class="edge" data-source="investigate" data-target="reply to customer">
+<title>investigate → reply to customer
+Mean time between activities: 12m 23s</title>
+<path d="M277.25 245.25C277.25 258.94 277.25 272.64 277.25 286.33" fill="none" stroke="#b2b3b4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.25,297.4 272.08,285.1 282.42,285.1" fill="#b2b3b4"/>
+</g>
+<g class="edge" data-source="open ticket" data-target="assign agent">
+<title>open ticket → assign agent
+Mean time between activities: 37m 22s</title>
+<path d="M277.25 91.75C277.25 100.49 277.25 109.24 277.25 117.98" fill="none" stroke="#afb3b7" stroke-width="4.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.25,128.5 272.34,116.81 282.16,116.81" fill="#afb3b7"/>
+</g>
+<g class="edge" data-source="reply to customer" data-target="customer responds">
+<title>reply to customer → customer responds
+Mean time between activities: 9h 11m</title>
+<path d="M257.2 337.4C246.55 345.65 165.88 353.9 165.88 362.15C165.88 367.07 165.88 371.98 165.88 376.9C165.88 382.1 123.84 387.3 104.66 392.5" fill="none" stroke="#6eacee" stroke-width="3.64" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="96.21,395.78 104.16,388.28 107.13,396.21" fill="#6eacee"/>
+</g>
+<g class="edge" data-source="reply to customer" data-target="resolve ticket">
+<title>reply to customer → resolve ticket
+Mean time between activities: 0s</title>
+<path d="M277.25 337.4C277.25 353.66 277.25 369.92 277.25 386.18" fill="none" stroke="#b3b3b3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.25,395.78 272.77,385.12 281.73,385.12" fill="#b3b3b3"/>
+</g>
+<g class="edge" data-source="resolve ticket" data-target="close ticket">
+<title>resolve ticket → close ticket
+Mean time between activities: 2d</title>
+<path d="M277.25 435.78C277.25 444.52 277.25 453.27 277.25 462.01" fill="none" stroke="#0e3d7e" stroke-width="4.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.25,472.53 272.34,460.84 282.16,460.84" fill="#0e3d7e"/>
+</g>
+<g class="edge terminal" data-source="close ticket" data-target="">
+<title>Ends here: 1,000</title>
+<path d="M277.25 512.53C277.25 523.06 277.25 533.59 277.25 544.11" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.25,549.28 274.84,543.54 279.66,543.54" fill="#b8b8b8"/>
+</g>
+<g class="node start" transform="translate(277.25 7.5)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#1f9d66"/>
+</g>
+<g class="node activity" data-activity="assign agent" transform="translate(277.25 148.5)">
+<title>assign agent
+Mean service time: 0s</title>
+<rect x="-57.45" y="-20" width="114.9" height="40" rx="8" fill="#f1f7fe" stroke="#aeb2b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">assign agent</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#565759">0s</text>
+</g>
+<g class="node activity" data-activity="close ticket" transform="translate(277.25 492.53)">
+<title>close ticket
+Mean service time: 0s</title>
+<rect x="-52.51" y="-20" width="105.02" height="40" rx="8" fill="#f1f7fe" stroke="#aeb2b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">close ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#565759">0s</text>
+</g>
+<g class="node activity" data-activity="customer responds" transform="translate(80.92 415.78)">
+<title>customer responds
+Mean service time: 0s</title>
+<rect x="-80.92" y="-20" width="161.83" height="40" rx="8" fill="#f1f7fe" stroke="#aeb2b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">customer responds</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#565759">0s</text>
+</g>
+<g class="node activity" data-activity="escalate" transform="translate(142.66 317.4)">
+<title>escalate
+Mean service time: 0s</title>
+<rect x="-40.88" y="-20" width="81.75" height="40" rx="8" fill="#f1f7fe" stroke="#aeb2b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">escalate</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#565759">0s</text>
+</g>
+<g class="node activity" data-activity="investigate" transform="translate(277.25 225.25)">
+<title>investigate
+Mean service time: 21m 26s</title>
+<rect x="-51.6" y="-20" width="103.2" height="40" rx="8" fill="#9dc8f7" stroke="#7592b2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">investigate</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#3f4b57">21m 26s</text>
+</g>
+<g class="node activity" data-activity="open ticket" transform="translate(277.25 71.75)">
+<title>open ticket
+Mean service time: 0s</title>
+<rect x="-51.8" y="-20" width="103.59" height="40" rx="8" fill="#f1f7fe" stroke="#aeb2b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">open ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#565759">0s</text>
+</g>
+<g class="node activity" data-activity="reply to customer" transform="translate(277.25 317.4)">
+<title>reply to customer
+Mean service time: 5m 58s</title>
+<rect x="-75.72" y="-20" width="151.43" height="40" rx="8" fill="#dcecfe" stroke="#9faab6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">reply to customer</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#505459">5m 58s</text>
+</g>
+<g class="node activity" data-activity="resolve ticket" transform="translate(277.25 415.78)">
+<title>resolve ticket
+Mean service time: 0s</title>
+<rect x="-60.57" y="-20" width="121.14" height="40" rx="8" fill="#f1f7fe" stroke="#aeb2b6" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">resolve ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#565759">0s</text>
+</g>
+<g class="node end" transform="translate(277.25 556.78)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#d4555a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#d4555a"/>
+</g>
+<g class="edge-label">
+<rect x="257.63" y="26" width="39.23" height="14.75" rx="3" fill="#ffffff"/>
+<text x="277.25" y="37.28" font-size="11" text-anchor="middle" fill="#8a8a8a">1,000</text>
+</g>
+<g class="edge-label">
+<rect x="249.38" y="179.5" width="55.73" height="14.75" rx="3" fill="#ffffff"/>
+<text x="277.25" y="190.78" font-size="11" text-anchor="middle" fill="#666666">45m 13s</text>
+</g>
+<g class="edge-label">
+<rect x="40.1" y="310.02" width="48.69" height="14.75" rx="3" fill="#ffffff"/>
+<text x="64.44" y="321.3" font-size="11" text-anchor="middle" fill="#666666">41m 7s</text>
+</g>
+<g class="edge-label">
+<rect x="95.08" y="271.65" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="120.03" y="282.93" font-size="11" text-anchor="middle" fill="#666666">4h 27m</text>
+</g>
+<g class="edge-label">
+<rect x="177.12" y="271.65" width="19.87" height="14.75" rx="3" fill="#ffffff"/>
+<text x="187.06" y="282.93" font-size="11" text-anchor="middle" fill="#666666">0s</text>
+</g>
+<g class="edge-label">
+<rect x="249.38" y="271.65" width="55.73" height="14.75" rx="3" fill="#ffffff"/>
+<text x="277.25" y="282.93" font-size="11" text-anchor="middle" fill="#666666">12m 23s</text>
+</g>
+<g class="edge-label">
+<rect x="249.38" y="102.75" width="55.73" height="14.75" rx="3" fill="#ffffff"/>
+<text x="277.25" y="114.03" font-size="11" text-anchor="middle" fill="#666666">37m 22s</text>
+</g>
+<g class="edge-label">
+<rect x="140.93" y="362.15" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="165.88" y="373.43" font-size="11" text-anchor="middle" fill="#666666">9h 11m</text>
+</g>
+<g class="edge-label">
+<rect x="267.31" y="362.15" width="19.87" height="14.75" rx="3" fill="#ffffff"/>
+<text x="277.25" y="373.43" font-size="11" text-anchor="middle" fill="#666666">0s</text>
+</g>
+<g class="edge-label">
+<rect x="266.71" y="446.78" width="21.08" height="14.75" rx="3" fill="#ffffff"/>
+<text x="277.25" y="458.06" font-size="11" text-anchor="middle" fill="#666666">2d</text>
+</g>
+<g class="edge-label">
+<rect x="257.63" y="523.53" width="39.23" height="14.75" rx="3" fill="#ffffff"/>
+<text x="277.25" y="534.81" font-size="11" text-anchor="middle" fill="#8a8a8a">1,000</text>
+</g>
+</g>
+<g transform="translate(18 602.28)">
+<g class="legend" transform="translate(2.43 0)">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Mean service time (activities)</text>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="#f1f7fe"/>
+<rect x="4.06" y="17.75" width="121.94" height="8" fill="#eef5fe"/>
+<rect x="6.09" y="17.75" width="119.91" height="8" fill="#edf5fe"/>
+<rect x="8.12" y="17.75" width="117.88" height="8" fill="#ecf4fe"/>
+<rect x="10.16" y="17.75" width="115.84" height="8" fill="#ebf4fe"/>
+<rect x="12.19" y="17.75" width="113.81" height="8" fill="#e9f3fe"/>
+<rect x="14.22" y="17.75" width="111.78" height="8" fill="#e8f2fe"/>
+<rect x="16.25" y="17.75" width="109.75" height="8" fill="#e7f2fe"/>
+<rect x="18.28" y="17.75" width="107.72" height="8" fill="#e6f1fe"/>
+<rect x="20.31" y="17.75" width="105.69" height="8" fill="#e5f0fe"/>
+<rect x="22.34" y="17.75" width="103.66" height="8" fill="#e4f0fe"/>
+<rect x="24.38" y="17.75" width="101.62" height="8" fill="#e3effe"/>
+<rect x="26.41" y="17.75" width="99.59" height="8" fill="#e1effe"/>
+<rect x="28.44" y="17.75" width="97.56" height="8" fill="#e0eefe"/>
+<rect x="30.47" y="17.75" width="95.53" height="8" fill="#dfedfe"/>
+<rect x="32.5" y="17.75" width="93.5" height="8" fill="#deedfe"/>
+<rect x="34.53" y="17.75" width="91.47" height="8" fill="#ddecfe"/>
+<rect x="36.56" y="17.75" width="89.44" height="8" fill="#dcebfe"/>
+<rect x="38.59" y="17.75" width="87.41" height="8" fill="#daebfe"/>
+<rect x="40.62" y="17.75" width="85.38" height="8" fill="#d9eafd"/>
+<rect x="42.66" y="17.75" width="83.34" height="8" fill="#d8eafd"/>
+<rect x="44.69" y="17.75" width="81.31" height="8" fill="#d7e9fd"/>
+<rect x="46.72" y="17.75" width="79.28" height="8" fill="#d6e8fd"/>
+<rect x="48.75" y="17.75" width="77.25" height="8" fill="#d5e8fd"/>
+<rect x="50.78" y="17.75" width="75.22" height="8" fill="#d4e7fd"/>
+<rect x="52.81" y="17.75" width="73.19" height="8" fill="#d2e6fd"/>
+<rect x="54.84" y="17.75" width="71.16" height="8" fill="#d1e6fd"/>
+<rect x="56.88" y="17.75" width="69.12" height="8" fill="#d0e5fd"/>
+<rect x="58.91" y="17.75" width="67.09" height="8" fill="#cfe5fd"/>
+<rect x="60.94" y="17.75" width="65.06" height="8" fill="#cee4fd"/>
+<rect x="62.97" y="17.75" width="63.03" height="8" fill="#cde3fd"/>
+<rect x="65" y="17.75" width="61" height="8" fill="#cbe3fd"/>
+<rect x="67.03" y="17.75" width="58.97" height="8" fill="#cae2fd"/>
+<rect x="69.06" y="17.75" width="56.94" height="8" fill="#c8e1fd"/>
+<rect x="71.09" y="17.75" width="54.91" height="8" fill="#c7e0fc"/>
+<rect x="73.12" y="17.75" width="52.88" height="8" fill="#c5dffc"/>
+<rect x="75.16" y="17.75" width="50.84" height="8" fill="#c4defc"/>
+<rect x="77.19" y="17.75" width="48.81" height="8" fill="#c2defc"/>
+<rect x="79.22" y="17.75" width="46.78" height="8" fill="#c1ddfc"/>
+<rect x="81.25" y="17.75" width="44.75" height="8" fill="#c0dcfc"/>
+<rect x="83.28" y="17.75" width="42.72" height="8" fill="#bedbfb"/>
+<rect x="85.31" y="17.75" width="40.69" height="8" fill="#bddafb"/>
+<rect x="87.34" y="17.75" width="38.66" height="8" fill="#bbd9fb"/>
+<rect x="89.38" y="17.75" width="36.62" height="8" fill="#bad8fb"/>
+<rect x="91.41" y="17.75" width="34.59" height="8" fill="#b8d8fb"/>
+<rect x="93.44" y="17.75" width="32.56" height="8" fill="#b7d7fa"/>
+<rect x="95.47" y="17.75" width="30.53" height="8" fill="#b5d6fa"/>
+<rect x="97.5" y="17.75" width="28.5" height="8" fill="#b4d5fa"/>
+<rect x="99.53" y="17.75" width="26.47" height="8" fill="#b2d4fa"/>
+<rect x="101.56" y="17.75" width="24.44" height="8" fill="#b1d3fa"/>
+<rect x="103.59" y="17.75" width="22.41" height="8" fill="#afd3fa"/>
+<rect x="105.62" y="17.75" width="20.38" height="8" fill="#aed2f9"/>
+<rect x="107.66" y="17.75" width="18.34" height="8" fill="#acd1f9"/>
+<rect x="109.69" y="17.75" width="16.31" height="8" fill="#abd0f9"/>
+<rect x="111.72" y="17.75" width="14.28" height="8" fill="#aacff9"/>
+<rect x="113.75" y="17.75" width="12.25" height="8" fill="#a8cef9"/>
+<rect x="115.78" y="17.75" width="10.22" height="8" fill="#a7cef8"/>
+<rect x="117.81" y="17.75" width="8.19" height="8" fill="#a5cdf8"/>
+<rect x="119.84" y="17.75" width="6.16" height="8" fill="#a4ccf8"/>
+<rect x="121.88" y="17.75" width="4.12" height="8" fill="#a2cbf8"/>
+<rect x="123.91" y="17.75" width="2.09" height="8" fill="#a1caf8"/>
+<rect x="125.94" y="17.75" width="0.06" height="8" fill="#9fc9f7"/>
+<path d="M126 17.75C128.21 17.75 130 19.54 130 21.75L130 21.75C130 23.96 128.21 25.75 126 25.75Z" fill="#9dc8f7"/>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0s</text>
+<path d="M101.06 27.75L101.06 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="101.06" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">16m 40s</text>
+</g>
+</g>
+<g transform="translate(217.5 602.28)">
+<g class="legend" transform="translate(2.43 0)">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Mean time between activities (arrows)</text>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="#b3b3b3"/>
+<rect x="4.06" y="17.75" width="121.94" height="8" fill="#a6b2c0"/>
+<rect x="6.09" y="17.75" width="119.91" height="8" fill="#a1b2c5"/>
+<rect x="8.12" y="17.75" width="117.88" height="8" fill="#9bb1ca"/>
+<rect x="10.16" y="17.75" width="115.84" height="8" fill="#96b1cf"/>
+<rect x="12.19" y="17.75" width="113.81" height="8" fill="#90b0d4"/>
+<rect x="14.22" y="17.75" width="111.78" height="8" fill="#8bafd8"/>
+<rect x="16.25" y="17.75" width="109.75" height="8" fill="#85afdd"/>
+<rect x="18.28" y="17.75" width="107.72" height="8" fill="#7faee2"/>
+<rect x="20.31" y="17.75" width="105.69" height="8" fill="#79ade6"/>
+<rect x="22.34" y="17.75" width="103.66" height="8" fill="#73aceb"/>
+<rect x="24.38" y="17.75" width="101.62" height="8" fill="#6cabf0"/>
+<rect x="26.41" y="17.75" width="99.59" height="8" fill="#67a9f1"/>
+<rect x="28.44" y="17.75" width="97.56" height="8" fill="#63a7f1"/>
+<rect x="30.47" y="17.75" width="95.53" height="8" fill="#5fa5f0"/>
+<rect x="32.5" y="17.75" width="93.5" height="8" fill="#5ba2f0"/>
+<rect x="34.53" y="17.75" width="91.47" height="8" fill="#57a0f0"/>
+<rect x="36.56" y="17.75" width="89.44" height="8" fill="#539def"/>
+<rect x="38.59" y="17.75" width="87.41" height="8" fill="#4f9bef"/>
+<rect x="40.62" y="17.75" width="85.38" height="8" fill="#4b99ef"/>
+<rect x="42.66" y="17.75" width="83.34" height="8" fill="#4696ee"/>
+<rect x="44.69" y="17.75" width="81.31" height="8" fill="#4294ee"/>
+<rect x="46.72" y="17.75" width="79.28" height="8" fill="#3d91ee"/>
+<rect x="48.75" y="17.75" width="77.25" height="8" fill="#388fed"/>
+<rect x="50.78" y="17.75" width="75.22" height="8" fill="#348ced"/>
+<rect x="52.81" y="17.75" width="73.19" height="8" fill="#328aeb"/>
+<rect x="54.84" y="17.75" width="71.16" height="8" fill="#3188e8"/>
+<rect x="56.88" y="17.75" width="69.12" height="8" fill="#2f86e6"/>
+<rect x="58.91" y="17.75" width="67.09" height="8" fill="#2e83e3"/>
+<rect x="60.94" y="17.75" width="65.06" height="8" fill="#2d81e1"/>
+<rect x="62.97" y="17.75" width="63.03" height="8" fill="#2c7fde"/>
+<rect x="65" y="17.75" width="61" height="8" fill="#2a7ddc"/>
+<rect x="67.03" y="17.75" width="58.97" height="8" fill="#297bd9"/>
+<rect x="69.06" y="17.75" width="56.94" height="8" fill="#2878d7"/>
+<rect x="71.09" y="17.75" width="54.91" height="8" fill="#2776d4"/>
+<rect x="73.12" y="17.75" width="52.88" height="8" fill="#2574d2"/>
+<rect x="75.16" y="17.75" width="50.84" height="8" fill="#2472cf"/>
+<rect x="77.19" y="17.75" width="48.81" height="8" fill="#2370cd"/>
+<rect x="79.22" y="17.75" width="46.78" height="8" fill="#226eca"/>
+<rect x="81.25" y="17.75" width="44.75" height="8" fill="#216cc8"/>
+<rect x="83.28" y="17.75" width="42.72" height="8" fill="#206ac5"/>
+<rect x="85.31" y="17.75" width="40.69" height="8" fill="#1f68c2"/>
+<rect x="87.34" y="17.75" width="38.66" height="8" fill="#1e66c0"/>
+<rect x="89.38" y="17.75" width="36.62" height="8" fill="#1d64bd"/>
+<rect x="91.41" y="17.75" width="34.59" height="8" fill="#1c62bb"/>
+<rect x="93.44" y="17.75" width="32.56" height="8" fill="#1b60b8"/>
+<rect x="95.47" y="17.75" width="30.53" height="8" fill="#1a5eb5"/>
+<rect x="97.5" y="17.75" width="28.5" height="8" fill="#195cb3"/>
+<rect x="99.53" y="17.75" width="26.47" height="8" fill="#195ab0"/>
+<rect x="101.56" y="17.75" width="24.44" height="8" fill="#1858ae"/>
+<rect x="103.59" y="17.75" width="22.41" height="8" fill="#1756ab"/>
+<rect x="105.62" y="17.75" width="20.38" height="8" fill="#1654a7"/>
+<rect x="107.66" y="17.75" width="18.34" height="8" fill="#1552a4"/>
+<rect x="109.69" y="17.75" width="16.31" height="8" fill="#1550a0"/>
+<rect x="111.72" y="17.75" width="14.28" height="8" fill="#144e9c"/>
+<rect x="113.75" y="17.75" width="12.25" height="8" fill="#134c99"/>
+<rect x="115.78" y="17.75" width="10.22" height="8" fill="#134a95"/>
+<rect x="117.81" y="17.75" width="8.19" height="8" fill="#124891"/>
+<rect x="119.84" y="17.75" width="6.16" height="8" fill="#11468e"/>
+<rect x="121.88" y="17.75" width="4.12" height="8" fill="#10448a"/>
+<rect x="123.91" y="17.75" width="2.09" height="8" fill="#104287"/>
+<rect x="125.94" y="17.75" width="0.06" height="8" fill="#0f4083"/>
+<path d="M126 17.75C128.21 17.75 130 19.54 130 21.75L130 21.75C130 23.96 128.21 25.75 126 25.75Z" fill="#0e3d7e"/>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0s</text>
+<path d="M75.23 27.75L75.23 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="75.23" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">1d 4h</text>
+</g>
+</g>
+<g transform="translate(467.5 602.28)">
+<g>
+<text x="0" y="10.78" font-size="11" fill="#666666">Frequency (arrows)</text>
+<path d="M0 26.62L28 26.62" fill="none" stroke="#949494" stroke-width="3.56" stroke-linejoin="round"/>
+<text x="34" y="30.53" font-size="11" fill="#666666">500</text>
+<path d="M67.12 26.62L95.12 26.62" fill="none" stroke="#949494" stroke-width="4.63" stroke-linejoin="round"/>
+<text x="101.12" y="30.53" font-size="11" fill="#666666">1,000</text>
+</g>
+</g>
+</svg>

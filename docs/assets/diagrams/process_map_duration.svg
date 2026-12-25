@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296.18" height="331.38" viewBox="0 0 1296.18 331.38" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process map: 8 activities, 15 edges">
+<defs><filter id="intarsia-shadow-59a04cc4" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/><feOffset dx="0" dy="1" result="b"/><feFlood flood-color="#000000" flood-opacity="0.122"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1296.18" height="331.38" fill="#ffffff"/>
+<g transform="translate(18 18)">
+<g class="edge terminal" data-source="" data-target="register request">
+<title>Starts here: 6</title>
+<path d="M15 209.88C33.96 209.88 52.92 209.88 71.87 209.88" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="77.04,209.88 71.3,212.29 71.3,207.46" fill="#b8b8b8"/>
+</g>
+<g class="edge" data-source="check ticket" data-target="decide">
+<title>check ticket → decide
+Median time between activities: 19h 50m</title>
+<path d="M440.16 79.62C572.08 79.62 704 79.62 835.92 79.62" fill="none" stroke="#539def" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="846.99,79.62 834.69,84.79 834.69,74.46" fill="#539def"/>
+</g>
+<g class="edge" data-source="check ticket" data-target="examine casually">
+<title>check ticket → examine casually
+Median time between activities: 19h 10m</title>
+<path d="M440.16 88.62C446.98 95.67 453.81 149 460.63 149C488.28 149 515.93 149 543.57 149C548.54 149 553.52 178.2 558.49 178.2C558.73 178.2 558.97 178.2 559.21 178.2" fill="none" stroke="#559ff0" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="568.95,178.2 558.11,182.7 558.15,173.61" fill="#559ff0"/>
+</g>
+<g class="edge" data-source="check ticket" data-target="examine thoroughly">
+<title>check ticket → examine thoroughly
+Median time between activities: 1d 3h</title>
+<path d="M440.16 82.62C446.98 84.2 453.81 96.12 460.63 96.12C488.28 96.12 515.93 96.12 543.57 96.12C546.73 96.12 549.89 101.79 553.05 106.4" fill="none" stroke="#358ded" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="558.49,112 549.9,108.16 555.22,103.18" fill="#358ded"/>
+</g>
+<g class="edge" data-source="decide" data-target="pay compensation">
+<title>decide → pay compensation
+Median time between activities: 4h 35m</title>
+<path d="M915.74 82.59C916.31 82.59 916.88 82.59 917.45 82.59C922.97 82.59 928.48 96.12 934 96.12C962.07 96.12 990.14 96.12 1018.2 96.12" fill="none" stroke="#9cb1c9" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1027.94,96.12 1017.12,100.67 1017.12,91.58" fill="#9cb1c9"/>
+</g>
+<g class="edge" data-source="decide" data-target="reinitiate request">
+<title>decide → reinitiate request
+Median time between activities: 2h 30m</title>
+<path d="M915.74 72.16C916.31 72.16 916.88 72.16 917.45 72.16C922.97 72.16 928.48 38.12 934 38.12C962.94 38.12 991.87 38.12 1020.8 38.12" fill="none" stroke="#a7b2bf" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1030.54,38.12 1019.72,42.67 1019.72,33.58" fill="#a7b2bf"/>
+</g>
+<g class="edge" data-source="decide" data-target="reject request">
+<title>decide → reject request
+Median time between activities: 16h 50m</title>
+<path d="M915.74 91.62C916.31 91.62 916.88 91.62 917.45 91.62C922.97 91.62 928.48 154.12 934 154.12C967.1 154.12 1000.19 154.12 1033.28 154.12" fill="none" stroke="#5ea4f0" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1043.02,154.12 1032.2,158.67 1032.2,149.58" fill="#5ea4f0"/>
+</g>
+<g class="edge" data-source="examine casually" data-target="check ticket">
+<title>examine casually → check ticket
+Median time between activities: 1h 40m</title>
+<path d="M568.95 186.2C565.47 186.2 561.98 186.2 558.49 186.2C553.52 186.2 548.54 171.75 543.57 171.75C515.93 171.75 488.28 171.75 460.63 171.75C454.81 171.75 448.99 120.21 443.16 99.28" fill="none" stroke="#bfc6cc" stroke-width="3.07" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="440.16,91.62 446.99,98.81 439.81,101.53" fill="#bfc6cc"/>
+</g>
+<g class="edge" data-source="examine casually" data-target="decide">
+<title>examine casually → decide
+Median time between activities: 6h 35m</title>
+<path d="M716.74 188.25C751.55 188.25 786.35 188.25 821.15 188.25C827.8 188.25 834.44 122.3 841.09 99.37" fill="none" stroke="#92b0d2" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="846.99,91.62 844.5,103.09 837.06,97.87" fill="#92b0d2"/>
+</g>
+<g class="edge" data-source="examine thoroughly" data-target="check ticket">
+<title>examine thoroughly → check ticket
+Median time between activities: 11h 52m</title>
+<path d="M558.49 120C525.87 120 493.25 120 460.63 120C455.34 120 450.05 101.74 444.76 91.67" fill="none" stroke="#98c2f0" stroke-width="2.65" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="440.16,85.62 448.01,90.34 442.29,94.53" fill="#98c2f0"/>
+</g>
+<g class="edge" data-source="examine thoroughly" data-target="decide">
+<title>examine thoroughly → decide
+Median time between activities: 19h 45m</title>
+<path d="M727.21 124.13C730.88 125.7 734.54 137.62 738.21 137.62C765.86 137.62 793.5 137.62 821.15 137.62C827.7 137.62 834.24 103.19 840.79 90.37" fill="none" stroke="#539def" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="846.99,85.62 842.72,94.01 838.02,88.44" fill="#539def"/>
+</g>
+<g class="edge" data-source="register request" data-target="check ticket">
+<title>register request → check ticket
+Median time between activities: 2h 26m</title>
+<path d="M217.16 197.88C225.96 184.08 234.76 79.62 243.56 79.62C269.56 79.62 295.56 79.62 321.56 79.62" fill="none" stroke="#a7b2bf" stroke-width="3.53" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="330.46,79.62 320.57,83.78 320.57,75.47" fill="#a7b2bf"/>
+</g>
+<g class="edge" data-source="register request" data-target="examine casually">
+<title>register request → examine casually
+Median time between activities: 1h 25m</title>
+<path d="M217.16 209.88C325.96 209.88 434.77 209.88 543.57 209.88C548.54 209.88 553.52 194.2 558.49 194.2C558.73 194.2 558.97 194.2 559.21 194.2" fill="none" stroke="#acb3ba" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="568.95,194.2 558.14,198.77 558.12,189.68" fill="#acb3ba"/>
+</g>
+<g class="edge" data-source="register request" data-target="examine thoroughly">
+<title>register request → examine thoroughly
+Median time between activities: 2h 40m</title>
+<path d="M217.16 203.88C225.96 201.92 234.76 187.12 243.56 187.12C343.56 187.12 443.57 187.12 543.57 187.12C547.63 187.12 551.68 154.74 555.74 139.31" fill="none" stroke="#a6b2c0" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="558.49,132 558.94,141.4 552.1,138.9" fill="#a6b2c0"/>
+</g>
+<g class="edge" data-source="reinitiate request" data-target="check ticket">
+<title>reinitiate request → check ticket
+Median time between activities: 2h 28m</title>
+<path d="M1030.54 26.12C1029.68 26.12 1028.81 26.12 1027.94 26.12C1024.28 26.12 1020.61 7.38 1016.94 7.38C831.51 7.38 646.07 7.38 460.63 7.38C454.93 7.38 449.24 44.48 443.54 60.82" fill="none" stroke="#bcc5cf" stroke-width="2.65" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="440.16,67.62 440.62,58.48 447.01,61.55" fill="#bcc5cf"/>
+</g>
+<g class="edge" data-source="reinitiate request" data-target="examine thoroughly">
+<title>reinitiate request → examine thoroughly
+Median time between activities: 2d 20h</title>
+<path d="M1030.54 32.12C1029.68 32.12 1028.81 32.12 1027.94 32.12C1024.28 32.12 1020.61 22.75 1016.94 22.75C959.72 22.75 902.51 22.75 845.29 22.75C837.24 22.75 829.2 103.81 821.15 103.81C793.5 103.81 765.86 103.81 738.21 103.81C736.04 103.81 733.86 107.63 731.69 111.05" fill="none" stroke="#496c9f" stroke-width="2.09" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="727.21,116.13 729.69,108.35 734.5,112.46" fill="#496c9f"/>
+</g>
+<g class="edge terminal" data-source="pay compensation" data-target="">
+<title>Ends here: 3</title>
+<path d="M1183.14 96.12C1200.16 96.12 1217.17 96.12 1234.18 96.12C1236.89 96.12 1239.6 106.31 1242.31 111.62" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1246.4,114.78 1240.47,112.89 1243.59,109.22" fill="#b8b8b8"/>
+</g>
+<g class="edge terminal" data-source="reject request" data-target="">
+<title>Ends here: 3</title>
+<path d="M1168.06 154.12C1190.1 154.12 1212.14 154.12 1234.18 154.12C1237.08 154.12 1239.98 134.92 1242.88 126.87" fill="none" stroke="#b8b8b8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1246.68,123.38 1244.39,129.16 1240.94,125.79" fill="#b8b8b8"/>
+</g>
+<g class="node start" transform="translate(7.5 209.88)">
+<title>Start</title>
+<circle cx="0" cy="0" r="6" fill="#1f9d66"/>
+</g>
+<g class="node activity" data-activity="check ticket" transform="translate(385.31 79.62)">
+<title>check ticket
+Frequency: 9</title>
+<rect x="-54.85" y="-20" width="109.7" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">check ticket</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">9</text>
+</g>
+<g class="node activity" data-activity="decide" transform="translate(881.37 79.62)">
+<title>decide
+Frequency: 9</title>
+<rect x="-34.38" y="-20" width="68.75" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">decide</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">9</text>
+</g>
+<g class="node activity" data-activity="examine casually" transform="translate(642.85 188.25)">
+<title>examine casually
+Frequency: 6</title>
+<rect x="-73.9" y="-20" width="147.79" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">examine casually</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">6</text>
+</g>
+<g class="node activity" data-activity="examine thoroughly" transform="translate(642.85 120)">
+<title>examine thoroughly
+Frequency: 3</title>
+<rect x="-84.36" y="-20" width="168.72" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">examine thoroughly</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">3</text>
+</g>
+<g class="node activity" data-activity="pay compensation" transform="translate(1105.54 96.12)">
+<title>pay compensation
+Frequency: 3</title>
+<rect x="-77.6" y="-20" width="155.2" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">pay compensation</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">3</text>
+</g>
+<g class="node activity" data-activity="register request" transform="translate(147.1 209.88)">
+<title>register request
+Frequency: 6</title>
+<rect x="-70.06" y="-20" width="140.12" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">register request</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">6</text>
+</g>
+<g class="node activity" data-activity="reinitiate request" transform="translate(1105.54 38.12)">
+<title>reinitiate request
+Frequency: 3</title>
+<rect x="-75" y="-20" width="150" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">reinitiate request</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">3</text>
+</g>
+<g class="node activity" data-activity="reject request" transform="translate(1105.54 154.12)">
+<title>reject request
+Frequency: 3</title>
+<rect x="-62.52" y="-20" width="125.04" height="40" rx="8" fill="#ffffff" stroke="#c2c2c2" stroke-linejoin="round" filter="url(#intarsia-shadow-59a04cc4)"/>
+<text x="0" y="-2.26" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">reject request</text>
+<text x="0" y="12.03" font-size="11" text-anchor="middle" fill="#595959">3</text>
+</g>
+<g class="node end" transform="translate(1252.68 118.88)">
+<title>End</title>
+<circle cx="0" cy="0" r="6.75" fill="none" stroke="#d4555a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#d4555a"/>
+</g>
+<g class="edge-label">
+<rect x="39" y="202.5" width="14.04" height="14.75" rx="3" fill="#ffffff"/>
+<text x="46.02" y="213.78" font-size="11" text-anchor="middle" fill="#8a8a8a">6</text>
+</g>
+<g class="edge-label">
+<rect x="614.38" y="72.25" width="56.94" height="14.75" rx="3" fill="#ffffff"/>
+<text x="642.85" y="83.53" font-size="11" text-anchor="middle" fill="#666666">19h 50m</text>
+</g>
+<g class="edge-label">
+<rect x="473.63" y="141.62" width="56.94" height="14.75" rx="3" fill="#ffffff"/>
+<text x="502.1" y="152.91" font-size="11" text-anchor="middle" fill="#666666">19h 10m</text>
+</g>
+<g class="edge-label">
+<rect x="482.54" y="88.75" width="39.12" height="14.75" rx="3" fill="#ffffff"/>
+<text x="502.1" y="100.03" font-size="11" text-anchor="middle" fill="#666666">1d 3h</text>
+</g>
+<g class="edge-label">
+<rect x="950.52" y="88.75" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="975.47" y="100.03" font-size="11" text-anchor="middle" fill="#666666">4h 35m</text>
+</g>
+<g class="edge-label">
+<rect x="950.52" y="30.75" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="975.47" y="42.03" font-size="11" text-anchor="middle" fill="#666666">2h 30m</text>
+</g>
+<g class="edge-label">
+<rect x="947" y="146.75" width="56.94" height="14.75" rx="3" fill="#ffffff"/>
+<text x="975.47" y="158.03" font-size="11" text-anchor="middle" fill="#666666">16h 50m</text>
+</g>
+<g class="edge-label">
+<rect x="477.15" y="164.38" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="502.1" y="175.66" font-size="11" text-anchor="middle" fill="#666666">1h 40m</text>
+</g>
+<g class="edge-label">
+<rect x="754.73" y="180.88" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="779.68" y="192.16" font-size="11" text-anchor="middle" fill="#666666">6h 35m</text>
+</g>
+<g class="edge-label">
+<rect x="473.63" y="112.62" width="56.94" height="14.75" rx="3" fill="#ffffff"/>
+<text x="502.1" y="123.91" font-size="11" text-anchor="middle" fill="#666666">11h 52m</text>
+</g>
+<g class="edge-label">
+<rect x="751.21" y="130.25" width="56.94" height="14.75" rx="3" fill="#ffffff"/>
+<text x="779.68" y="141.53" font-size="11" text-anchor="middle" fill="#666666">19h 45m</text>
+</g>
+<g class="edge-label">
+<rect x="256.56" y="72.25" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="281.51" y="83.53" font-size="11" text-anchor="middle" fill="#666666">2h 26m</text>
+</g>
+<g class="edge-label">
+<rect x="360.36" y="202.5" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="385.31" y="213.78" font-size="11" text-anchor="middle" fill="#666666">1h 25m</text>
+</g>
+<g class="edge-label">
+<rect x="360.36" y="179.75" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="385.31" y="191.03" font-size="11" text-anchor="middle" fill="#666666">2h 40m</text>
+</g>
+<g class="edge-label">
+<rect x="754.73" y="0" width="49.9" height="14.75" rx="3" fill="#ffffff"/>
+<text x="779.68" y="11.28" font-size="11" text-anchor="middle" fill="#666666">2h 28m</text>
+</g>
+<g class="edge-label">
+<rect x="858.29" y="15.38" width="46.16" height="14.75" rx="3" fill="#ffffff"/>
+<text x="881.37" y="26.66" font-size="11" text-anchor="middle" fill="#666666">2d 20h</text>
+</g>
+<g class="edge-label">
+<rect x="1207.14" y="88.75" width="14.04" height="14.75" rx="3" fill="#ffffff"/>
+<text x="1214.16" y="100.03" font-size="11" text-anchor="middle" fill="#8a8a8a">3</text>
+</g>
+<g class="edge-label">
+<rect x="1207.14" y="146.75" width="14.04" height="14.75" rx="3" fill="#ffffff"/>
+<text x="1214.16" y="158.03" font-size="11" text-anchor="middle" fill="#8a8a8a">3</text>
+</g>
+</g>
+<g transform="translate(18 267.88)">
+<g class="legend" transform="translate(2.43 0)">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Median time between activities (arrows)</text>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="#b3b3b3"/>
+<rect x="4.06" y="17.75" width="121.94" height="8" fill="#a6b2c0"/>
+<rect x="6.09" y="17.75" width="119.91" height="8" fill="#a1b2c5"/>
+<rect x="8.12" y="17.75" width="117.88" height="8" fill="#9bb1ca"/>
+<rect x="10.16" y="17.75" width="115.84" height="8" fill="#96b1cf"/>
+<rect x="12.19" y="17.75" width="113.81" height="8" fill="#90b0d4"/>
+<rect x="14.22" y="17.75" width="111.78" height="8" fill="#8bafd8"/>
+<rect x="16.25" y="17.75" width="109.75" height="8" fill="#85afdd"/>
+<rect x="18.28" y="17.75" width="107.72" height="8" fill="#7faee2"/>
+<rect x="20.31" y="17.75" width="105.69" height="8" fill="#79ade6"/>
+<rect x="22.34" y="17.75" width="103.66" height="8" fill="#73aceb"/>
+<rect x="24.38" y="17.75" width="101.62" height="8" fill="#6cabf0"/>
+<rect x="26.41" y="17.75" width="99.59" height="8" fill="#67a9f1"/>
+<rect x="28.44" y="17.75" width="97.56" height="8" fill="#63a7f1"/>
+<rect x="30.47" y="17.75" width="95.53" height="8" fill="#5fa5f0"/>
+<rect x="32.5" y="17.75" width="93.5" height="8" fill="#5ba2f0"/>
+<rect x="34.53" y="17.75" width="91.47" height="8" fill="#57a0f0"/>
+<rect x="36.56" y="17.75" width="89.44" height="8" fill="#539def"/>
+<rect x="38.59" y="17.75" width="87.41" height="8" fill="#4f9bef"/>
+<rect x="40.62" y="17.75" width="85.38" height="8" fill="#4b99ef"/>
+<rect x="42.66" y="17.75" width="83.34" height="8" fill="#4696ee"/>
+<rect x="44.69" y="17.75" width="81.31" height="8" fill="#4294ee"/>
+<rect x="46.72" y="17.75" width="79.28" height="8" fill="#3d91ee"/>
+<rect x="48.75" y="17.75" width="77.25" height="8" fill="#388fed"/>
+<rect x="50.78" y="17.75" width="75.22" height="8" fill="#348ced"/>
+<rect x="52.81" y="17.75" width="73.19" height="8" fill="#328aeb"/>
+<rect x="54.84" y="17.75" width="71.16" height="8" fill="#3188e8"/>
+<rect x="56.88" y="17.75" width="69.12" height="8" fill="#2f86e6"/>
+<rect x="58.91" y="17.75" width="67.09" height="8" fill="#2e83e3"/>
+<rect x="60.94" y="17.75" width="65.06" height="8" fill="#2d81e1"/>
+<rect x="62.97" y="17.75" width="63.03" height="8" fill="#2c7fde"/>
+<rect x="65" y="17.75" width="61" height="8" fill="#2a7ddc"/>
+<rect x="67.03" y="17.75" width="58.97" height="8" fill="#297bd9"/>
+<rect x="69.06" y="17.75" width="56.94" height="8" fill="#2878d7"/>
+<rect x="71.09" y="17.75" width="54.91" height="8" fill="#2776d4"/>
+<rect x="73.12" y="17.75" width="52.88" height="8" fill="#2574d2"/>
+<rect x="75.16" y="17.75" width="50.84" height="8" fill="#2472cf"/>
+<rect x="77.19" y="17.75" width="48.81" height="8" fill="#2370cd"/>
+<rect x="79.22" y="17.75" width="46.78" height="8" fill="#226eca"/>
+<rect x="81.25" y="17.75" width="44.75" height="8" fill="#216cc8"/>
+<rect x="83.28" y="17.75" width="42.72" height="8" fill="#206ac5"/>
+<rect x="85.31" y="17.75" width="40.69" height="8" fill="#1f68c2"/>
+<rect x="87.34" y="17.75" width="38.66" height="8" fill="#1e66c0"/>
+<rect x="89.38" y="17.75" width="36.62" height="8" fill="#1d64bd"/>
+<rect x="91.41" y="17.75" width="34.59" height="8" fill="#1c62bb"/>
+<rect x="93.44" y="17.75" width="32.56" height="8" fill="#1b60b8"/>
+<rect x="95.47" y="17.75" width="30.53" height="8" fill="#1a5eb5"/>
+<rect x="97.5" y="17.75" width="28.5" height="8" fill="#195cb3"/>
+<rect x="99.53" y="17.75" width="26.47" height="8" fill="#195ab0"/>
+<rect x="101.56" y="17.75" width="24.44" height="8" fill="#1858ae"/>
+<rect x="103.59" y="17.75" width="22.41" height="8" fill="#1756ab"/>
+<rect x="105.62" y="17.75" width="20.38" height="8" fill="#1654a7"/>
+<rect x="107.66" y="17.75" width="18.34" height="8" fill="#1552a4"/>
+<rect x="109.69" y="17.75" width="16.31" height="8" fill="#1550a0"/>
+<rect x="111.72" y="17.75" width="14.28" height="8" fill="#144e9c"/>
+<rect x="113.75" y="17.75" width="12.25" height="8" fill="#134c99"/>
+<rect x="115.78" y="17.75" width="10.22" height="8" fill="#134a95"/>
+<rect x="117.81" y="17.75" width="8.19" height="8" fill="#124891"/>
+<rect x="119.84" y="17.75" width="6.16" height="8" fill="#11468e"/>
+<rect x="121.88" y="17.75" width="4.12" height="8" fill="#10448a"/>
+<rect x="123.91" y="17.75" width="2.09" height="8" fill="#104287"/>
+<rect x="125.94" y="17.75" width="0.06" height="8" fill="#0f4083"/>
+<path d="M126 17.75C128.21 17.75 130 19.54 130 21.75L130 21.75C130 23.96 128.21 25.75 126 25.75Z" fill="#0e3d7e"/>
+<rect x="0" y="17.75" width="130" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0s</text>
+<path d="M52.91 27.75L52.91 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="52.91" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">1d 4h</text>
+<path d="M105.82 27.75L105.82 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="105.82" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">2d 8h</text>
+</g>
+</g>
+<g transform="translate(278.23 267.88)">
+<g>
+<text x="0" y="10.78" font-size="11" fill="#666666">Frequency (arrows)</text>
+<path d="M0 26.62L28 26.62" fill="none" stroke="#949494" stroke-width="2.79" stroke-linejoin="round"/>
+<text x="34" y="30.53" font-size="11" fill="#666666">1</text>
+<path d="M53.04 26.62L81.04 26.62" fill="none" stroke="#949494" stroke-width="5" stroke-linejoin="round"/>
+<text x="87.04" y="30.53" font-size="11" fill="#666666">5</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,167 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call: # release.yml runs the same checks before it publishes
+
+# A new push to a pull request cancels the run it replaces. Runs on main always finish, so
+# every commit there keeps its own result.
+concurrency:
+  group: ${{ github.workflow }}-ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUNBUFFERED: "1"
+  # One BLAS thread per process. `pytest -n auto` starts one worker per core, and OpenBLAS
+  # (in the NumPy and SciPy wheels) starts one thread per core in every worker. They compete
+  # for the cores, which can make the suite several times slower and push
+  # tests/integration/test_scale.py over its time budgets. It costs a test suite nothing.
+  OPENBLAS_NUM_THREADS: "1"
+  UV_PYTHON_DOWNLOADS: automatic
+
+jobs:
+  lint:
+    name: lint and types
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      # --locked fails if uv.lock does not match pyproject.toml.
+      - run: uv sync --locked --all-extras
+      - run: uv run --no-sync ruff check --output-format=github .
+      - run: uv run --no-sync ruff format --check .
+      - run: uv run --no-sync mypy
+
+  test:
+    name: test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          enable-cache: true
+      - run: uv sync --locked --all-extras
+      # Collects tests/ (slow tests included) and the doctests of src/intarsia.
+      - run: uv run --no-sync pytest -q -n auto
+
+  minimal:
+    name: test (NumPy only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.11"
+          enable-cache: true
+      # Outside the project environment, so that the dev group is not installed.
+      - run: uv venv --python 3.11 "$RUNNER_TEMP/minimal"
+      - run: >-
+          uv pip install --python "$RUNNER_TEMP/minimal"
+          -e . "pytest>=8" "pytest-xdist>=3.6" "hypothesis>=6.100"
+      - name: No optional package may be present
+        run: |
+          "$RUNNER_TEMP/minimal/bin/python" - <<'PY'
+          from importlib.util import find_spec
+
+          optional = ("pandas", "polars", "pyarrow", "duckdb", "matplotlib", "scipy")
+          present = [name for name in optional if find_spec(name)]
+          assert not present, f"not a minimal environment: {present}"
+          PY
+      # Whatever needs an optional package must skip.
+      - run: '"$RUNNER_TEMP/minimal/bin/pytest" -q -n auto'
+
+  oldest:
+    name: test (oldest dependencies)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.11"
+          enable-cache: true
+      - run: uv venv --python 3.11 "$RUNNER_TEMP/oldest"
+      # `uv pip` leaves uv.lock alone; `uv run --resolution ...` would rewrite it.
+      # lowest-direct also applies to the test tools named here, hence their lower bounds:
+      # SciPy is the test oracle, and before 1.16 it is less accurate than the tests expect.
+      - run: >-
+          uv pip install --python "$RUNNER_TEMP/oldest" --resolution lowest-direct
+          --constraint .github/constraints-oldest.txt
+          -e ".[all]" "pytest>=8.4" "pytest-xdist>=3.6" "hypothesis>=6.150" "scipy>=1.16"
+      - run: uv pip list --python "$RUNNER_TEMP/oldest"
+      # The whole suite, as in the other test jobs: the doctests of src/intarsia and the
+      # documentation pages are included, because their expected output reads the same under
+      # NumPy 1.26 and NumPy 2. If an example fails only here, it probably shows a NumPy
+      # scalar, which NumPy 2 prints as `np.int64(3)` and NumPy 1.26 as `3`. Change the
+      # example so that it prints a plain value (`int(...)`, `float(...)`, `str(...)`,
+      # `.tolist()`); do not leave it out here.
+      - run: '"$RUNNER_TEMP/oldest/bin/pytest" -q -n auto'
+
+  docs:
+    name: documentation site
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      # Protects against pages that Sphinx cannot render properly: a malformed table or list
+      # in a docstring, a broken cross-reference, a page missing from the navigation. The
+      # tests run the examples but never render the text around them, so they miss these.
+      # This is the command of CONTRIBUTING.md plus --locked; -W turns warnings into errors.
+      # A broken site also holds back a release, on purpose: release.yml calls this workflow,
+      # and the docstrings that would be shipped are the source of the API reference.
+      - run: >-
+          uv run --locked --isolated --group docs
+          sphinx-build -W --keep-going docs build/docs
+
+  build:
+    name: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      # Builds the sdist, then the wheel from the sdist.
+      - run: uv build
+      - run: uvx twine check --strict dist/*
+      - name: Install the wheel and use it
+        run: >-
+          uv run --isolated --no-project --with dist/*.whl
+          python -I -c "import intarsia as ia;
+          log = ia.EventLog.from_text('abcd*3, acbd*2, aed');
+          print(log | ia.discover.inductive());
+          assert ia.plot.process_map(log).to_svg().startswith('<svg')"

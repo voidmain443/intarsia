@@ -1,0 +1,182 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "intarsia"
+dynamic = ["version"]
+description = "Composable process mining for Python: any event data in, beautiful process models and experiments out"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "intarsia contributors" }]
+keywords = [
+    "process mining",
+    "event log",
+    "process discovery",
+    "conformance checking",
+    "simulation",
+    "directly-follows graph",
+    "petri net",
+    "process tree",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]
+pandas = ["pandas>=2.0"]
+polars = ["polars>=1.30"]
+arrow = ["pyarrow>=16"]
+duckdb = ["duckdb>=1.5"]
+all = [
+    "matplotlib>=3.8",
+    "pandas>=2.0",
+    "polars>=1.30",
+    "pyarrow>=16",
+    "duckdb>=1.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3.6",
+    "hypothesis>=6.100",
+    "ruff>=0.8",
+    "mypy>=1.13",
+    "pandas>=2.0",
+    "pandas-stubs>=2.0",
+    "polars>=1.30",
+    "pyarrow>=16",
+    "duckdb>=1.5",
+    "matplotlib>=3.8",
+    # Test oracle only: never import scipy from src/.
+    "scipy>=1.16",
+]
+# The documentation site: see "Building the documentation" in CONTRIBUTING.md.
+docs = [
+    "sphinx>=8.2",
+    "myst-parser>=4.0",
+    "pydata-sphinx-theme>=0.16",
+    "sphinx-design>=0.6",
+    "sphinx-copybutton>=0.5.2",
+]
+
+# --------------------------------------------------------------------------- build
+
+[tool.hatch.version]
+path = "src/intarsia/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/intarsia"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/benchmarks",
+    "/docs",
+    "/examples",
+    "/conftest.py",
+    "/README.md",
+    "/README.ko.md",
+    "/CHANGELOG.md",
+    "/CONTRIBUTING.md",
+    "/LICENSE",
+]
+# Rendered pictures are several megabytes and can be regenerated from docs/*.py.
+exclude = ["/docs/assets"]
+
+# --------------------------------------------------------------------------- ruff
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # bugbear
+    "C4",  # comprehensions
+    "SIM", # simplify
+    "PIE", # misc. lints
+    "PT",  # pytest style
+    "NPY", # numpy-specific rules
+    "RUF", # ruff-specific rules
+]
+ignore = [
+    "RUF001", # ambiguous unicode in strings: we print "·", "→", "×" on purpose
+    "RUF002", # ... and use them in docstrings
+    "RUF003", # ... and in comments
+    "SIM108", # ternaries are not always clearer
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = [
+    "B018", # bare expressions are how tests trigger errors
+    "E501", # long literals (expected values, regexes) read better unwrapped
+    "RUF043", # match= patterns are regexes on purpose; raw-string pedantry adds noise
+]
+"benchmarks/**" = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["intarsia"]
+
+[tool.ruff.format]
+docstring-code-format = true
+
+# --------------------------------------------------------------------------- mypy
+
+[tool.mypy]
+files = ["src/intarsia"]
+python_version = "3.11"
+strict = true
+# Not enabled on purpose: warn_unreachable and redundant-expr. Public functions validate
+# their arguments at runtime (users may not run a type checker), and those checks are
+# "unreachable" by definition for a caller that respects the annotations.
+enable_error_code = ["ignore-without-code", "truthy-bool"]
+
+[[tool.mypy.overrides]]
+module = ["pyarrow.*", "duckdb.*", "scipy.*"]
+ignore_missing_imports = true
+
+# --------------------------------------------------------------------------- pytest
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests", "src/intarsia"]
+addopts = [
+    "--strict-markers",
+    "--strict-config",
+    "--import-mode=importlib",
+    "--doctest-modules",
+    "-ra",
+]
+doctest_optionflags = ["NORMALIZE_WHITESPACE", "ELLIPSIS"]
+markers = ["slow: slow tests (deselect with -m 'not slow')"]
+xfail_strict = true
+filterwarnings = [
+    # Warnings are errors. Add exceptions below only for a specific third-party
+    # warning, with the module and message pinned as narrowly as possible.
+    "error",
+]

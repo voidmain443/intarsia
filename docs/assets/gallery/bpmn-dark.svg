@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1796.7" height="204.5" viewBox="0 0 1796.7 204.5" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="BPMN diagram: 9 tasks, 6 gateways, 19 flows">
+<rect width="1796.7" height="204.5" fill="#191919"/>
+<g transform="translate(18 18)">
+<g class="flow" data-id="flow1" data-source="start" data-target="task1">
+<path d="M30 90.5L69.25 90.5" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="76,90.5 68.5,93.65 68.5,87.35" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow2" data-source="task1" data-target="task2">
+<path d="M182.42 90.5L221.67 90.5" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="228.42,90.5 220.92,93.65 220.92,87.35" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow3" data-source="task2" data-target="gateway1">
+<path d="M333.67 90.5L372.92 90.5" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="379.67,90.5 372.17,93.65 372.17,87.35" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow4" data-source="gateway1" data-target="gateway3">
+<path d="M398.67 71.5L398.67 63C398.67 59.69 401.36 57 404.67 57L489.5 57" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="496.25,57 488.75,60.15 488.75,53.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow5" data-source="gateway1" data-target="task9">
+<path d="M398.67 109.5L398.67 140.5C398.67 143.81 401.36 146.5 404.67 146.5L456.92 146.5" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="463.67,146.5 456.17,149.65 456.17,143.35" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow6" data-source="gateway2" data-target="end">
+<path d="M1684.7 90.5L1723.95 90.5" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1730.7,90.5 1723.2,93.65 1723.2,87.35" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow7" data-source="gateway3" data-target="task3">
+<path d="M515.25 38L515.25 28C515.25 24.69 517.94 22 521.25 22L613.5 22" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="620.25,22 612.75,25.15 612.75,18.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow8" data-source="gateway3" data-target="task5">
+<path d="M515.25 76L515.25 86C515.25 89.31 517.94 92 521.25 92L606.09 92" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="612.84,92 605.34,95.15 605.34,88.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow9" data-source="gateway4" data-target="task6">
+<path d="M946.71 57L985.96 57" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="992.71,57 985.21,60.15 985.21,53.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow10" data-source="task3" data-target="task4">
+<path d="M712.63 22L759.29 22" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="766.04,22 758.54,25.15 758.54,18.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow11" data-source="task4" data-target="gateway4">
+<path d="M862.71 22L921.71 22C925.02 22 927.71 24.69 927.71 28L927.71 31.25" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="927.71,38 924.56,30.5 930.86,30.5" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow12" data-source="task5" data-target="gateway4">
+<path d="M720.04 92L921.71 92C925.02 92 927.71 89.31 927.71 86L927.71 82.75" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="927.71,76 930.86,83.5 924.56,83.5" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow13" data-source="task6" data-target="gateway5">
+<path d="M1084.31 57L1123.56 57" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1130.31,57 1122.81,60.15 1122.81,53.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow14" data-source="gateway5" data-target="gateway6">
+<path d="M1168.31 57L1185.31 57C1188.62 57 1191.31 54.31 1191.31 51L1191.31 42C1191.31 38.69 1194 36 1197.31 36L1352.03 36C1355.34 36 1358.03 38.69 1358.03 42L1358.03 51C1358.03 54.31 1360.72 57 1364.03 57L1374.28 57" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1381.03,57 1373.53,60.15 1373.53,53.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow15" data-source="gateway5" data-target="task7">
+<path d="M1149.31 76L1149.31 86C1149.31 89.31 1152 92 1155.31 92L1207.56 92" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1214.31,92 1206.81,95.15 1206.81,88.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow16" data-source="gateway6" data-target="task8">
+<path d="M1419.03 57L1458.28 57" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1465.03,57 1457.53,60.15 1457.53,53.85" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow17" data-source="task7" data-target="gateway6">
+<path d="M1335.03 92L1394.03 92C1397.34 92 1400.03 89.31 1400.03 86L1400.03 82.75" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1400.03,76 1403.18,83.5 1396.88,83.5" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow18" data-source="task8" data-target="gateway2">
+<path d="M1600.7 57L1659.7 57C1663.01 57 1665.7 59.69 1665.7 63L1665.7 64.75" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1665.7,71.5 1662.55,64 1668.85,64" fill="#8d8d8d"/>
+</g>
+<g class="flow" data-id="flow19" data-source="task9" data-target="gateway2">
+<path d="M566.84 146.5L1659.7 146.5C1663.01 146.5 1665.7 143.81 1665.7 140.5L1665.7 116.25" fill="none" stroke="#8d8d8d" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="1665.7,109.5 1668.85,117 1662.55,117" fill="#8d8d8d"/>
+</g>
+<g class="bpmn-start" data-id="start" transform="translate(15 90.5)">
+<title>Start event</title>
+<circle cx="0" cy="0" r="14.2" fill="#1f2722" stroke="#3fb983" stroke-width="1.6"/>
+</g>
+<g class="bpmn-task" data-id="task1" transform="translate(129.21 90.5)">
+<title>Task create order</title>
+<rect x="-53.21" y="-22" width="106.42" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">create order</text>
+</g>
+<g class="bpmn-task" data-id="task2" transform="translate(281.05 90.5)">
+<title>Task check credit</title>
+<rect x="-52.62" y="-22" width="105.25" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">check credit</text>
+</g>
+<g class="bpmn-exclusive" data-id="gateway1" transform="translate(398.67 90.5)">
+<title>Exclusive gateway</title>
+<polygon points="0,-19 19,0 0,19 -19,0" fill="#191919" stroke="#b3b3b3" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M-5.6 -5.6L5.6 5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M-5.6 5.6L5.6 -5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+</g>
+<g class="bpmn-exclusive" data-id="gateway2" transform="translate(1665.7 90.5)">
+<title>Exclusive gateway</title>
+<polygon points="0,-19 19,0 0,19 -19,0" fill="#191919" stroke="#b3b3b3" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M-5.6 -5.6L5.6 5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M-5.6 5.6L5.6 -5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+</g>
+<g class="bpmn-parallel" data-id="gateway3" transform="translate(515.25 57)">
+<title>Parallel gateway</title>
+<polygon points="0,-19 19,0 0,19 -19,0" fill="#191919" stroke="#b3b3b3" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M-8.2 0L8.2 0" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M0 -8.2L0 8.2" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+</g>
+<g class="bpmn-parallel" data-id="gateway4" transform="translate(927.71 57)">
+<title>Parallel gateway</title>
+<polygon points="0,-19 19,0 0,19 -19,0" fill="#191919" stroke="#b3b3b3" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M-8.2 0L8.2 0" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M0 -8.2L0 8.2" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+</g>
+<g class="bpmn-task" data-id="task3" transform="translate(666.44 22)">
+<title>Task pick items</title>
+<rect x="-46.19" y="-22" width="92.38" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">pick items</text>
+</g>
+<g class="bpmn-task" data-id="task4" transform="translate(814.38 22)">
+<title>Task pack items</title>
+<rect x="-48.34" y="-22" width="96.67" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">pack items</text>
+</g>
+<g class="bpmn-task" data-id="task5" transform="translate(666.44 92)">
+<title>Task send invoice</title>
+<rect x="-53.6" y="-22" width="107.2" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">send invoice</text>
+</g>
+<g class="bpmn-task" data-id="task6" transform="translate(1038.51 57)">
+<title>Task ship order</title>
+<rect x="-45.8" y="-22" width="91.6" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">ship order</text>
+</g>
+<g class="bpmn-exclusive" data-id="gateway5" transform="translate(1149.31 57)">
+<title>Exclusive gateway</title>
+<polygon points="0,-19 19,0 0,19 -19,0" fill="#191919" stroke="#b3b3b3" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M-5.6 -5.6L5.6 5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M-5.6 5.6L5.6 -5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+</g>
+<g class="bpmn-exclusive" data-id="gateway6" transform="translate(1400.03 57)">
+<title>Exclusive gateway</title>
+<polygon points="0,-19 19,0 0,19 -19,0" fill="#191919" stroke="#b3b3b3" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M-5.6 -5.6L5.6 5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M-5.6 5.6L5.6 -5.6" fill="none" stroke="#efefef" stroke-width="2.6" stroke-linejoin="round"/>
+</g>
+<g class="bpmn-task" data-id="task7" transform="translate(1274.67 92)">
+<title>Task send reminder</title>
+<rect x="-60.36" y="-22" width="120.72" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">send reminder</text>
+</g>
+<g class="bpmn-task" data-id="task8" transform="translate(1532.87 57)">
+<title>Task receive payment</title>
+<rect x="-67.84" y="-22" width="135.67" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">receive payment</text>
+</g>
+<g class="bpmn-task" data-id="task9" transform="translate(515.25 146.5)">
+<title>Task reject order</title>
+<rect x="-51.59" y="-22" width="103.17" height="44" rx="9" fill="#262626" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">reject order</text>
+</g>
+<g class="bpmn-end" data-id="end" transform="translate(1745.7 90.5)">
+<title>End event</title>
+<circle cx="0" cy="0" r="13.2" fill="#2b2222" stroke="#e8787a" stroke-width="3.6"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="597" height="152" viewBox="0 0 597 152" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Petri net: 8 places, 7 transitions">
+<rect width="597" height="152" fill="#191919"/>
+<g transform="translate(18 18)">
+<g class="arc" data-source="a" data-target="p1">
+<path d="M86 53C92.82 53 99.64 53 106.46 53" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="112,53 105.85,55.58 105.85,50.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="b" data-target="p5">
+<path d="M310 53C316.82 53 323.64 53 330.46 53" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="336,53 329.85,55.58 329.85,50.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="c" data-target="p6">
+<path d="M310 101C316.82 101 323.64 101 330.46 101" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="336,101 329.85,103.58 329.85,98.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="d" data-target="sink">
+<path d="M509 53C515.82 53 522.64 53 529.46 53" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="535,53 528.85,55.58 528.85,50.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="e" data-target="p2">
+<path d="M198 15C264.33 15 330.67 15 397 15C404.53 15 412.07 38.55 419.6 44.7" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="424.94,46.16 418.3,46.72 419.89,41.81" fill="#707070"/>
+</g>
+<g class="arc" data-source="p1" data-target="e">
+<path d="M136.06 46.16C136.7 46.16 137.35 46.16 138 46.16C145.13 46.16 152.25 31.63 159.38 24.89" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="164,21.84 160.4,27.45 157.47,23.2" fill="#707070"/>
+</g>
+<g class="arc" data-source="p1" data-target="tau1">
+<path d="M137.26 57.32C137.51 57.32 137.75 57.32 138 57.32C146.67 57.32 155.33 72.68 164 72.68C166.32 72.68 168.64 72.68 170.96 72.68" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="176.5,72.68 170.35,75.26 170.35,70.1" fill="#707070"/>
+</g>
+<g class="arc" data-source="p2" data-target="d">
+<path d="M449 53C455.82 53 462.64 53 469.46 53" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="475,53 468.85,55.58 468.85,50.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="p3" data-target="b">
+<path d="M250 53C256.82 53 263.64 53 270.46 53" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="276,53 269.85,55.58 269.85,50.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="p4" data-target="c">
+<path d="M250 101C256.82 101 263.64 101 270.46 101" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="276,101 269.85,103.58 269.85,98.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="p5" data-target="tau2">
+<path d="M361.26 57.32C361.51 57.32 361.75 57.32 362 57.32C368.97 57.32 375.95 66.11 382.92 70.47" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="388,72.68 381.33,72.49 383.47,67.78" fill="#707070"/>
+</g>
+<g class="arc" data-source="p6" data-target="tau2">
+<path d="M361.26 96.68C361.51 96.68 361.75 96.68 362 96.68C368.97 96.68 375.95 87.89 382.92 83.53" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="388,81.32 383.47,86.22 381.33,81.51" fill="#707070"/>
+</g>
+<g class="arc" data-source="source" data-target="a">
+<path d="M26 53C32.82 53 39.64 53 46.46 53" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="52,53 45.85,55.58 45.85,50.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="tau1" data-target="p3">
+<path d="M185.5 72.68C189.67 72.68 193.83 72.68 198 72.68C205.12 72.68 212.24 62.32 219.36 58.61" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="224.74,57.32 219.47,61.41 218.13,56.42" fill="#707070"/>
+</g>
+<g class="arc" data-source="tau1" data-target="p4">
+<path d="M185.5 81.32C189.67 81.32 193.83 81.32 198 81.32C205.12 81.32 212.24 91.68 219.36 95.39" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="224.74,96.68 218.13,97.58 219.47,92.59" fill="#707070"/>
+</g>
+<g class="arc" data-source="tau2" data-target="p2">
+<path d="M397 72.68C404.11 71.21 411.22 61.82 418.33 58.49" fill="none" stroke="#707070" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="423.74,57.32 418.37,61.28 417.15,56.25" fill="#707070"/>
+</g>
+<g class="place" data-name="p1" transform="translate(125 53)">
+<title>Place p1</title>
+<circle cx="0" cy="0" r="12.38" fill="#191919" stroke="#9c9c9c" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p2" transform="translate(436 53)">
+<title>Place p2</title>
+<circle cx="0" cy="0" r="12.38" fill="#191919" stroke="#9c9c9c" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p3" transform="translate(237 53)">
+<title>Place p3</title>
+<circle cx="0" cy="0" r="12.38" fill="#191919" stroke="#9c9c9c" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p4" transform="translate(237 101)">
+<title>Place p4</title>
+<circle cx="0" cy="0" r="12.38" fill="#191919" stroke="#9c9c9c" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p5" transform="translate(349 53)">
+<title>Place p5</title>
+<circle cx="0" cy="0" r="12.38" fill="#191919" stroke="#9c9c9c" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="p6" transform="translate(349 101)">
+<title>Place p6</title>
+<circle cx="0" cy="0" r="12.38" fill="#191919" stroke="#9c9c9c" stroke-width="1.25"/>
+</g>
+<g class="place" data-name="sink" transform="translate(548 53)">
+<title>Place sink</title>
+<circle cx="0" cy="0" r="12.25" fill="#191919" stroke="#e8787a" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="9" fill="#191919" stroke="#e8787a"/>
+</g>
+<g class="place" data-name="source" transform="translate(13 53)">
+<title>Place source</title>
+<circle cx="0" cy="0" r="12" fill="#191919" stroke="#3fb983" stroke-width="2"/>
+<circle cx="0" cy="0" r="2.6" fill="#efefef"/>
+</g>
+<g class="transition visible" data-name="a" transform="translate(69 53)">
+<title>Transition a</title>
+<rect x="-17" y="-15" width="34" height="30" rx="5" fill="#262626" stroke="#606060" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">a</text>
+</g>
+<g class="transition visible" data-name="b" transform="translate(293 53)">
+<title>Transition b</title>
+<rect x="-17" y="-15" width="34" height="30" rx="5" fill="#262626" stroke="#606060" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">b</text>
+</g>
+<g class="transition visible" data-name="c" transform="translate(293 101)">
+<title>Transition c</title>
+<rect x="-17" y="-15" width="34" height="30" rx="5" fill="#262626" stroke="#606060" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">c</text>
+</g>
+<g class="transition visible" data-name="d" transform="translate(492 53)">
+<title>Transition d</title>
+<rect x="-17" y="-15" width="34" height="30" rx="5" fill="#262626" stroke="#606060" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">d</text>
+</g>
+<g class="transition visible" data-name="e" transform="translate(181 15)">
+<title>Transition e</title>
+<rect x="-17" y="-15" width="34" height="30" rx="5" fill="#262626" stroke="#606060" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">e</text>
+</g>
+<g class="transition silent" data-name="tau1" transform="translate(181 77)">
+<title>Transition silent</title>
+<rect x="-4.5" y="-15" width="9" height="30" rx="2" fill="#b0b0b0"/>
+</g>
+<g class="transition silent" data-name="tau2" transform="translate(392.5 77)">
+<title>Transition silent</title>
+<rect x="-4.5" y="-15" width="9" height="30" rx="2" fill="#b0b0b0"/>
+</g>
+</g>
+</svg>

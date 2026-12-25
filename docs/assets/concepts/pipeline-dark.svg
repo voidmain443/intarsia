@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="517.65" height="362.45" viewBox="0 0 517.65 362.45" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Process tree: 14 nodes, 7 activities">
+<rect width="517.65" height="362.45" fill="#191919"/>
+<g transform="translate(18 18)">
+<g class="branch">
+<path d="M227.35 18.82C178.95 36.55 130.54 54.29 82.13 72.03" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M229.9 23.15C211.02 39.44 192.15 55.73 173.27 72.03" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M239.91 27.99C239.31 42.38 238.7 56.77 238.1 71.17" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M229.64 96.73C221.74 108.35 213.85 119.96 205.95 131.58" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M191.1 155.29C184.82 166.2 178.54 177.12 172.27 188.03" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M205.06 155.29C212.51 168.24 219.96 181.2 227.41 194.15" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M245.38 96.73C253.28 108.35 261.17 119.96 269.07 131.58" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M272.9 156.56C269.12 169.09 265.33 181.62 261.55 194.15" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M280.99 156.56C284.12 166.95 287.26 177.35 290.4 187.75" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M284.87 211.37C271.8 225.34 258.72 239.31 245.65 253.28" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M304.01 211.37C314.55 222.63 325.09 233.89 335.63 245.15" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M250.91 23.36C268.95 39.58 286.99 55.81 305.03 72.03" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="branch">
+<path d="M253.65 18.82C302.05 36.55 350.46 54.29 398.87 72.03" fill="none" stroke="#626262" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="operator" transform="translate(240.5 14)">
+<title>Sequence</title>
+<circle cx="0" cy="0" r="13.4" fill="#222222" stroke="#919191" stroke-width="1.2"/>
+<path d="M-6.5 0L5.65 0" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M1.96 2.12L5.65 0L1.96 -2.12" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="leaf" data-activity="open ticket" transform="translate(46.31 85.15)">
+<title>open ticket</title>
+<rect x="-46.31" y="-13.12" width="92.62" height="26.25" rx="6" fill="#262626" stroke="#5c5c5c" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">open ticket</text>
+</g>
+<g class="leaf" data-activity="assign agent" transform="translate(158.06 85.15)">
+<title>assign agent</title>
+<rect x="-51.45" y="-13.12" width="102.89" height="26.25" rx="6" fill="#262626" stroke="#5c5c5c" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">assign agent</text>
+</g>
+<g class="operator" transform="translate(237.51 85.15)">
+<title>Parallel</title>
+<circle cx="0" cy="0" r="13.4" fill="#222222" stroke="#919191" stroke-width="1.2"/>
+<path d="M-6 0L6 0" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -6L0 6" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="operator" transform="translate(198.08 143.15)">
+<title>Loop</title>
+<circle cx="0" cy="0" r="13.4" fill="#222222" stroke="#919191" stroke-width="1.2"/>
+<path d="M5.4 0C5.4 2.98 2.98 5.4 0 5.4C-2.98 5.4 -5.4 2.98 -5.4 0C-5.4 -2.74 -3.36 -5 -0.25 -5.35" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M-2.8 -1.72L-0.19 -5.08L-4.4 -5.64" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="leaf" data-activity="investigate" transform="translate(164.72 201.15)">
+<title>investigate</title>
+<rect x="-45.73" y="-13.12" width="91.45" height="26.25" rx="6" fill="#262626" stroke="#5c5c5c" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">investigate</text>
+</g>
+<g class="tau" transform="translate(231.44 201.15)">
+<title>Silent step</title>
+<rect x="-7" y="-7" width="14" height="14" rx="3" fill="#313131" stroke="#575757" stroke-linejoin="round"/>
+<text x="0" y="3.55" font-size="10" font-style="italic" text-anchor="middle" fill="#9c9c9c">τ</text>
+</g>
+<g class="operator" transform="translate(276.94 143.15)">
+<title>Exclusive choice</title>
+<circle cx="0" cy="0" r="13.4" fill="#222222" stroke="#919191" stroke-width="1.2"/>
+<path d="M-4.6 -4.6L4.6 4.6" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-4.6 4.6L4.6 -4.6" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="tau" transform="translate(259.44 201.15)">
+<title>Silent step</title>
+<rect x="-7" y="-7" width="14" height="14" rx="3" fill="#313131" stroke="#575757" stroke-linejoin="round"/>
+<text x="0" y="3.55" font-size="10" font-style="italic" text-anchor="middle" fill="#9c9c9c">τ</text>
+</g>
+<g class="operator" transform="translate(294.44 201.15)">
+<title>Loop</title>
+<circle cx="0" cy="0" r="13.4" fill="#222222" stroke="#919191" stroke-width="1.2"/>
+<path d="M5.4 0C5.4 2.98 2.98 5.4 0 5.4C-2.98 5.4 -5.4 2.98 -5.4 0C-5.4 -2.74 -3.36 -5 -0.25 -5.35" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M-2.8 -1.72L-0.19 -5.08L-4.4 -5.64" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="leaf" data-activity="reply to customer" transform="translate(233.36 266.4)">
+<title>reply to customer</title>
+<rect x="-68.15" y="-13.12" width="136.3" height="26.25" rx="6" fill="#262626" stroke="#5c5c5c" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">reply to customer</text>
+</g>
+<g class="leaf" data-activity="customer responds" transform="translate(355.52 266.4)">
+<title>customer responds</title>
+<rect x="-40" y="-21.25" width="80.01" height="42.5" rx="6" fill="#262626" stroke="#5c5c5c" stroke-linejoin="round"/>
+<text font-size="13" text-anchor="middle" fill="#efefef"><tspan x="0" y="-3.51">customer</tspan><tspan x="0" y="12.74">responds</tspan></text>
+</g>
+<g class="leaf" data-activity="resolve ticket" transform="translate(319.62 85.15)">
+<title>resolve ticket</title>
+<rect x="-54.11" y="-13.12" width="108.22" height="26.25" rx="6" fill="#262626" stroke="#5c5c5c" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">resolve ticket</text>
+</g>
+<g class="leaf" data-activity="close ticket" transform="translate(434.69 85.15)">
+<title>close ticket</title>
+<rect x="-46.96" y="-13.12" width="93.92" height="26.25" rx="6" fill="#262626" stroke="#5c5c5c" stroke-linejoin="round"/>
+<text x="0" y="4.62" font-size="13" text-anchor="middle" fill="#efefef">close ticket</text>
+</g>
+</g>
+<g transform="translate(18 325.65)">
+<g>
+<g transform="translate(10 10)">
+<circle cx="0" cy="0" r="9.4" fill="#222222" stroke="#919191"/>
+<g>
+<path d="M-6.5 0L5.65 0" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M1.96 2.12L5.65 0L1.96 -2.12" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="25" y="13.9" font-size="11" fill="#9c9c9c">sequence</text>
+<g transform="translate(104.46 10)">
+<circle cx="0" cy="0" r="9.4" fill="#222222" stroke="#919191"/>
+<g>
+<path d="M-4.6 -4.6L4.6 4.6" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-4.6 4.6L4.6 -4.6" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="119.46" y="13.9" font-size="11" fill="#9c9c9c">exclusive choice</text>
+<g transform="translate(237.86 10)">
+<circle cx="0" cy="0" r="9.4" fill="#222222" stroke="#919191"/>
+<g>
+<path d="M-6 0L6 0" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -6L0 6" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="252.86" y="13.9" font-size="11" fill="#9c9c9c">parallel</text>
+<g transform="translate(320.99 10)">
+<circle cx="0" cy="0" r="9.4" fill="#222222" stroke="#919191"/>
+<g>
+<path d="M5.4 0C5.4 2.98 2.98 5.4 0 5.4C-2.98 5.4 -5.4 2.98 -5.4 0C-5.4 -2.74 -3.36 -5 -0.25 -5.35" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M-2.8 -1.72L-0.19 -5.08L-4.4 -5.64" fill="none" stroke="#efefef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="335.99" y="13.9" font-size="11" fill="#9c9c9c">loop</text>
+</g>
+</g>
+</svg>

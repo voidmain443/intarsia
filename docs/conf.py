@@ -1,0 +1,196 @@
+"""Sphinx configuration. Build the site from the repository root with::
+
+uv run --isolated --group docs sphinx-build -W --keep-going docs build/docs
+"""
+
+from __future__ import annotations
+
+import importlib
+import inspect
+import re
+import types
+from pathlib import Path
+from typing import Any
+
+from docutils import nodes
+from docutils.statemachine import StringList
+from sphinx.application import Sphinx
+from sphinx.ext.autosummary import Autosummary
+from sphinx.transforms import SphinxTransform
+
+import intarsia as ia
+
+HERE = Path(__file__).parent
+
+project = "intarsia"
+author = "intarsia contributors"
+project_copyright = "intarsia contributors"
+version = release = ia.__version__
+
+extensions = [
+    "myst_parser",
+    "sphinx.ext.autodoc",
+    "sphinx.ext.autosummary",
+    "sphinx.ext.napoleon",
+    "sphinx_copybutton",
+    "sphinx_design",
+]
+exclude_patterns = ["assets"]
+nitpicky = False
+
+# ---- Markdown
+
+myst_enable_extensions = ["colon_fence", "deflist"]
+myst_heading_anchors = 3
+suppress_warnings = ["myst.strikethrough"]
+copybutton_prompt_text = r">>> |\.\.\. |\$ "
+copybutton_prompt_is_regexp = True
+
+# ---- API reference
+
+autosummary_generate = False
+autodoc_default_options = {
+    "members": True,
+    "undoc-members": True,
+    "show-inheritance": False,
+}
+autodoc_member_order = "bysource"
+autodoc_typehints = "none"  # the signatures repeat what the parameter lists say
+autodoc_preserve_defaults = True
+napoleon_google_docstring = False
+napoleon_use_rtype = False
+napoleon_use_ivar = True  # attributes are part of the class description, not objects
+
+# ---- HTML
+
+html_theme = "pydata_sphinx_theme"
+html_title = "intarsia"
+html_static_path = ["_static"]
+html_css_files = ["custom.css"]
+html_show_sourcelink = False
+html_theme_options = {
+    "logo": {"text": "intarsia"},
+    "navbar_align": "left",
+    "header_links_before_dropdown": 6,
+    "show_toc_level": 2,
+    "navigation_with_keys": False,
+    "secondary_sidebar_items": ["page-toc"],
+    "footer_start": ["copyright"],
+    "footer_end": [],
+}
+# Pages without subpages have no use for the left column.
+html_sidebars: dict[str, list[str]] = {
+    page: []
+    for page in (
+        "index",
+        "getting-started",
+        "gallery",
+        "pm4py",
+        "algorithms",
+        "glossary",
+        "faq",
+        "changelog",
+        "contributing",
+        "dev/architecture",
+    )
+}
+
+
+def unwrap_pieces() -> None:
+    """Show pieces to autodoc as the plain functions they were written as.
+
+    A piece is a callable object; without this, autodoc would describe the object and not
+    the function with its signature and docstring.
+    """
+    names = [f"intarsia.{name}" for name in ia._SUBMODULES]
+    names += ["intarsia.plot.charts", "intarsia.conform.rules", "intarsia.experiment.stats"]
+    for name in names:
+        module = importlib.import_module(name)
+        for public in getattr(module, "__all__", ()):
+            function = getattr(getattr(module, public), "__wrapped__", None)
+            if isinstance(function, types.FunctionType):
+                setattr(module, public, function)
+
+
+def footnotes_as_list(
+    _app: Any, _what: str, _name: str, _obj: Any, _opt: Any, lines: list[str]
+) -> None:
+    """Turn the numbered references of a docstring into a list.
+
+    Inside a Markdown page docutils cannot connect ``[1]_`` with ``.. [1]``.
+    """
+    for i, line in enumerate(lines):
+        lines[i] = re.sub(r"\[(\d+)\]_", r"[\1]", re.sub(r"^\.\. \[(\d+)\]", r"-  [\1]", line))
+
+
+class PublicNames(Autosummary):
+    """``.. public-names:: intarsia.stats``: a table of everything the module exports."""
+
+    required_arguments = 1
+    has_content = False
+
+    def run(self) -> list[nodes.Node]:
+        module = importlib.import_module(self.arguments[0])
+        names = [
+            f"~{self.arguments[0]}.{name}"
+            for name in sorted(module.__all__, key=str.lower)
+            if not isinstance(getattr(module, name), types.ModuleType | str | int | tuple | dict)
+            and not self.belongs_to_core(getattr(module, name))
+        ]
+        self.content = StringList(names, source=self.arguments[0])
+        self.options["nosignatures"] = None
+        # Names are absolute, whatever module the page described last.
+        context = self.env.ref_context
+        outer = context.pop("py:module", None)
+        try:
+            return super().run()
+        finally:
+            if outer is not None:
+                context["py:module"] = outer
+
+    def belongs_to_core(self, value: object) -> bool:
+        """A class of ``intarsia.core`` that a subpackage exports again is described there only."""
+        home = getattr(value, "__module__", "") if isinstance(value, type) else ""
+        return home.startswith("intarsia.core") and self.arguments[0] != "intarsia.core"
+
+    def get_items(self, names: list[str]) -> list[tuple[str, str | None, str, str]]:
+        """Use the first paragraph where the first sentence was cut inside a literal."""
+        items = []
+        for name, signature, summary, real_name in super().get_items(names):
+            if summary.count("``") % 2:
+                module, _, attribute = real_name.rpartition(".")
+                text = inspect.getdoc(getattr(importlib.import_module(module), attribute)) or ""
+                summary = " ".join(text.split("\n\n")[0].split())
+            items.append((name, signature, summary, real_name))
+        return items
+
+
+class DarkPictures(SphinxTransform):
+    """Add ``name-dark.svg`` next to ``name.svg``; the theme shows the one that fits.
+
+    Pages refer to the light picture with plain Markdown, so they also read well outside
+    the site.
+    """
+
+    default_priority = 200
+
+    def apply(self, **_: Any) -> None:
+        page = Path(self.env.doc2path(self.env.docname))
+        for image in list(self.document.findall(nodes.image)):
+            light = Path(image["uri"])
+            dark = light.with_name(f"{light.stem}-dark{light.suffix}")
+            if not (page.parent / dark).is_file():
+                continue
+            twin = image.deepcopy()
+            image["classes"].append("only-light")
+            twin["uri"] = dark.as_posix()
+            twin["classes"].append("only-dark")
+            image.parent.insert(image.parent.index(image) + 1, twin)
+
+
+def setup(app: Sphinx) -> dict[str, Any]:
+    unwrap_pieces()
+    app.add_directive("public-names", PublicNames)
+    app.connect("autodoc-process-docstring", footnotes_as_list, priority=900)
+    app.add_transform(DarkPictures)
+    return {"parallel_read_safe": True, "parallel_write_safe": True}

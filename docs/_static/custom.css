@@ -1,0 +1,45 @@
+/* Small adjustments on top of the PyData theme. */
+html[data-theme="light"] {
+  --pst-color-primary: #1d5fa8;
+  --pst-color-link: #1d5fa8;
+}
+html[data-theme="dark"] {
+  --pst-color-primary: #7ab3f0;
+  --pst-color-link: #7ab3f0;
+}
+/* Pictures are drawn for both themes; do not put them on a white card. */
+html[data-theme="dark"] .bd-content img:not(.only-dark, .dark-light) {
+  background-color: transparent;
+}
+.bd-article img {
+  display: block;
+  height: auto;
+  margin: 1rem auto;
+  max-width: 100%;
+}
+.bd-article .sd-card img {
+  margin: 0 auto;
+  max-height: 15rem;
+  object-fit: contain;
+}
+/* The output of an example follows its code closely. */
+div.highlight-output {
+  border-left: 3px solid var(--pst-color-border);
+  margin-top: -0.75rem;
+}
+div.highlight-output pre {
+  background-color: transparent;
+}
+/* Leave the width to the code: narrow side columns, and code that fits 88 characters. */
+.bd-main .bd-content .bd-article-container {
+  max-width: 58rem;
+}
+.bd-sidebar-primary {
+  flex: 0 0 16rem;
+}
+.bd-sidebar-secondary {
+  flex: 0 0 14rem;
+}
+.bd-article div.highlight pre {
+  font-size: 0.8rem;
+}

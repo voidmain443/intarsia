@@ -1,0 +1,438 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="651.35" height="1202.68" viewBox="0 0 651.35 1202.68" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Object-centric directly-follows graph">
+<rect width="651.35" height="1202.68" fill="#191919"/>
+<g transform="translate(18 18)">
+<g class="edge" data-object-type="item">
+<title>item: 247 start with place order</title>
+<path d="M64.7 22.75C64.7 35.27 64.7 47.79 64.7 60.31" fill="none" stroke="#338ced" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="64.7,70.64 59.88,59.16 69.52,59.16" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: create package → send package, 247 times</title>
+<path d="M501.1 655.68C503.07 663.88 517.96 672.08 517.96 680.28C517.96 685.53 517.96 690.78 517.96 696.03C517.96 700.14 512.45 704.26 507.69 708.38" fill="none" stroke="#338ced" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="501.1,716.33 504.91,704.48 512.23,710.76" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: pick item → create package, 247 times</title>
+<path d="M417.62 542.2C417.62 559.45 417.62 576.7 417.62 593.95C417.62 598.68 454.64 603.41 473.33 608.14" fill="none" stroke="#338ced" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="483.04,611.68 470.61,612.41 473.81,603.32" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: send package → package delivered, 247 times</title>
+<path d="M497.4 760.33C497.4 819.26 497.4 878.18 497.4 937.1" fill="none" stroke="#338ced" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="497.4,947.43 492.58,935.95 502.22,935.95" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: 247 end with package delivered</title>
+<path d="M505.17 991.43C509.29 996.43 540.55 1001.43 540.55 1006.43C540.55 1013.24 540.55 1020.04 540.55 1026.85" fill="none" stroke="#338ced" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="540.55,1037.18 535.73,1025.7 545.38,1025.7" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: place order → pick item, 216 times</title>
+<path d="M108.76 114.64C144.79 126.64 417.62 138.64 417.62 150.64C417.62 263.17 417.62 375.71 417.62 488.24" fill="none" stroke="#338ced" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="417.62,498.2 412.97,487.13 422.27,487.13" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="package">
+<title>package: 144 start with create package</title>
+<path d="M577.17 530.58C577.17 551.7 577.17 572.83 577.17 593.95C577.17 598.8 538.37 603.64 520.16 608.48" fill="none" stroke="#00a888" stroke-width="3.59" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="511.76,611.68 519.68,604.29 522.58,612.16" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="package">
+<title>package: create package → send package, 144 times</title>
+<path d="M480.95 655.68C472.21 663.88 406.01 672.08 406.01 680.28C406.01 685.53 406.01 690.78 406.01 696.03C406.01 701.69 452.33 707.35 472.6 713.01" fill="none" stroke="#00a888" stroke-width="3.59" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="480.95,716.33 470.12,716.66 473.13,708.83" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="package">
+<title>package: 144 end with package delivered</title>
+<path d="M489.63 991.43C485.5 996.43 454.24 1001.43 454.24 1006.43C454.24 1013.68 454.24 1020.94 454.24 1028.19" fill="none" stroke="#00a888" stroke-width="3.59" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="454.24,1037.18 450.05,1027.19 458.43,1027.19" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="package">
+<title>package: send package → package delivered, 123 times</title>
+<path d="M461.88 760.33C443 772.33 300.07 784.33 300.07 796.33C300.07 834.7 300.07 873.06 300.07 911.43C300.07 922.34 418.21 933.25 453.86 944.16" fill="none" stroke="#00a888" stroke-width="3.37" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="461.88,947.43 451.44,947.64 454.43,940.13" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: pick item → pick item, 114 times</title>
+<path d="M463.87 513.2C473.77 511.4 481.87 514.62 481.87 520.2C481.87 524.05 478.02 526.78 472.38 527.51" fill="none" stroke="#e76624" stroke-width="3.27" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="463.87,527.2 473.4,523.39 473.26,531.33" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: 100 start with place order</title>
+<path d="M141.83 22.75C141.83 33 141.83 43.25 141.83 53.5C141.83 58.22 103.72 62.94 86.29 67.66" fill="none" stroke="#e76624" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="78.58,70.64 85.83,63.81 88.54,71.03" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: pick item → send invoice, 100 times</title>
+<path d="M381.36 542.2C356.28 554.2 166.35 566.2 166.35 578.2C166.35 586.61 166.35 595.01 166.35 603.42" fill="none" stroke="#e76624" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="166.35,611.68 162.49,602.5 170.2,602.5" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: place order → confirm order, 100 times</title>
+<path d="M64.7 114.64C64.7 134.13 64.7 153.63 64.7 173.12" fill="none" stroke="#e76624" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="64.7,181.39 60.84,172.21 68.56,172.21" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: 93 end with pay order</title>
+<path d="M166.35 880.68C166.35 904.09 166.35 927.51 166.35 950.92" fill="none" stroke="#e76624" stroke-width="3.01" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="166.35,959.05 162.55,950.01 170.14,950.01" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: confirm order → pick item, 88 times</title>
+<path d="M64.7 225.39C64.7 304.33 64.7 383.27 64.7 462.2C64.7 473.57 315.64 484.93 373.55 496.3" fill="none" stroke="#e76624" stroke-width="2.95" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="381.36,498.2 371.8,499.78 373.54,492.48" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: send invoice → pay order, 74 times</title>
+<path d="M166.35 655.68C166.35 713.43 166.35 771.17 166.35 828.92" fill="none" stroke="#e76624" stroke-width="2.76" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="166.35,836.68 162.73,828.06 169.97,828.06" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: item out of stock → reorder item, 31 times</title>
+<path d="M239.56 320.56C255.66 332.56 377.54 344.56 377.54 356.56C377.54 361.81 377.54 367.06 377.54 372.31C377.54 376.29 355.57 380.28 344.35 384.27" fill="none" stroke="#338ced" stroke-width="2.01" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="338.42,387.31 343.67,381.24 346.43,386.81" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: place order → item out of stock, 31 times</title>
+<path d="M89.7 114.64C102.98 126.64 203.56 138.64 203.56 150.64C203.56 190.39 203.56 230.14 203.56 269.89" fill="none" stroke="#338ced" stroke-width="2.01" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="203.56,276.56 200.46,269.15 206.67,269.15" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="item">
+<title>item: reorder item → pick item, 31 times</title>
+<path d="M350.42 431.31C355.57 436.35 394.58 441.4 394.58 446.45C394.58 451.7 394.58 456.95 394.58 462.2C394.58 472.1 404.78 481.99 409.48 491.88" fill="none" stroke="#338ced" stroke-width="2.01" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="411.58,498.2 406.21,492.23 412.09,490.19" fill="#338ced"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: reorder item → pick item, 30 times</title>
+<path d="M326.42 431.31C326.42 441.6 326.42 451.9 326.42 462.2C326.42 472.8 376.72 483.39 394.38 493.98" fill="none" stroke="#e76624" stroke-width="1.99" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="399.49,498.2 391.81,496.02 395.67,491.19" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="package">
+<title>package: failed delivery → package delivered, 21 times</title>
+<path d="M398.73 880.68C398.73 890.93 398.73 901.18 398.73 911.43C398.73 922.15 455.73 932.86 474.64 943.58" fill="none" stroke="#00a888" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="479.64,947.43 472.26,945.59 475.79,940.88" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="package">
+<title>package: send package → failed delivery, 21 times</title>
+<path d="M479.64 760.33C470.2 772.33 398.73 784.33 398.73 796.33C398.73 807.68 398.73 819.03 398.73 830.37" fill="none" stroke="#00a888" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="398.73,836.68 395.79,829.67 401.68,829.67" fill="#00a888"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: send invoice → payment reminder, 20 times</title>
+<path d="M186.27 655.68C196.86 663.88 277.03 672.08 277.03 680.28C277.03 690.21 277.03 700.14 277.03 710.07" fill="none" stroke="#e76624" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="277.03,716.33 274.1,709.37 279.95,709.37" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: payment reminder → pay order, 19 times</title>
+<path d="M277.03 760.33C277.03 777.58 277.03 794.83 277.03 812.08C277.03 819.4 213.16 826.72 191.91 834.04" fill="none" stroke="#e76624" stroke-width="1.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="186.27,836.68 191.36,831.17 193.77,836.46" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: pick item → item out of stock, 18 times</title>
+<path d="M387.41 498.2C365.96 486.2 203.56 474.2 203.56 462.2C203.56 417.05 203.56 371.89 203.56 326.74" fill="none" stroke="#e76624" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="203.56,320.56 206.45,327.43 200.68,327.43" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: item out of stock → reorder item, 16 times</title>
+<path d="M227.56 320.56C239.1 332.56 326.42 344.56 326.42 356.56C326.42 364.77 326.42 372.99 326.42 381.21" fill="none" stroke="#e76624" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="326.42,387.31 323.58,380.53 329.26,380.53" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: item out of stock → pick item, 15 times</title>
+<path d="M215.56 320.56C218.14 332.56 237.64 344.56 237.64 356.56C237.64 391.77 237.64 426.99 237.64 462.2C237.64 473.36 356.65 484.52 387.95 495.68" fill="none" stroke="#e76624" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="393.45,498.2 386.16,498.03 388.47,492.88" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: pick item → reorder item, 15 times</title>
+<path d="M405.53 498.2C400.28 486.2 360.5 474.2 360.5 462.2C360.5 456.95 360.5 451.7 360.5 446.45C360.5 442.69 349.67 438.93 343.08 435.16" fill="none" stroke="#e76624" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="338.42,431.31 345.44,433.29 341.91,437.7" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: confirm order → item out of stock, 12 times</title>
+<path d="M81.24 225.39C90.03 232.2 156.57 239 156.57 245.81C156.57 251.06 156.57 256.31 156.57 261.56C156.57 265.57 176.49 269.58 186.46 273.6" fill="none" stroke="#e76624" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="191.56,276.56 184.5,275.76 187.19,270.95" fill="#e76624"/>
+</g>
+<g class="edge" data-object-type="order">
+<title>order: 6 end with send invoice</title>
+<path d="M154.33 655.68C147.95 663.88 99.6 672.08 99.6 680.28C99.6 757.33 99.6 834.38 99.6 911.43C99.6 923.43 154.33 935.43 154.33 947.43C154.33 949.46 154.33 951.49 154.33 953.52" fill="none" stroke="#e76624" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="154.33,959.05 151.75,952.9 156.92,952.9" fill="#e76624"/>
+</g>
+<g>
+<rect x="51.64" y="38.75" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="64.7" y="49.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">247</text>
+</g>
+<g>
+<rect x="504.9" y="681.28" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="517.96" y="692.06" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">247</text>
+</g>
+<g>
+<rect x="368" y="357.56" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="377.54" y="368.34" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">31</text>
+</g>
+<g>
+<rect x="404.56" y="579.2" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="417.62" y="589.98" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">247</text>
+</g>
+<g>
+<rect x="194.02" y="196.51" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="203.56" y="207.29" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">31</text>
+</g>
+<g>
+<rect x="404.56" y="291.68" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="417.62" y="302.46" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">216</text>
+</g>
+<g>
+<rect x="385.04" y="447.45" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="394.58" y="458.23" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">31</text>
+</g>
+<g>
+<rect x="484.34" y="851.8" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="497.4" y="862.58" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">247</text>
+</g>
+<g>
+<rect x="527.5" y="1007.43" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="540.55" y="1018.21" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#96bff1">247</text>
+</g>
+<g>
+<rect x="128.77" y="38.75" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="141.83" y="49.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">100</text>
+</g>
+<g>
+<rect x="147.03" y="246.81" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="156.57" y="257.59" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">12</text>
+</g>
+<g>
+<rect x="55.16" y="357.56" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="64.7" y="368.34" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">88</text>
+</g>
+<g>
+<rect x="228.1" y="402.43" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="237.64" y="413.21" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">15</text>
+</g>
+<g>
+<rect x="316.88" y="357.56" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="326.42" y="368.34" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">16</text>
+</g>
+<g>
+<rect x="267.49" y="797.33" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="277.03" y="808.11" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">19</text>
+</g>
+<g>
+<rect x="194.02" y="402.43" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="203.56" y="413.21" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">18</text>
+</g>
+<g>
+<rect x="487.37" y="513.33" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="500.43" y="524.11" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">114</text>
+</g>
+<g>
+<rect x="350.96" y="447.45" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="360.5" y="458.23" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">15</text>
+</g>
+<g>
+<rect x="153.29" y="579.2" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="166.35" y="589.98" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">100</text>
+</g>
+<g>
+<rect x="51.64" y="151.64" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="64.7" y="162.42" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">100</text>
+</g>
+<g>
+<rect x="316.88" y="447.45" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="326.42" y="458.23" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">30</text>
+</g>
+<g>
+<rect x="156.81" y="731.46" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="166.35" y="742.24" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">74</text>
+</g>
+<g>
+<rect x="267.49" y="681.28" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="277.03" y="692.06" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">20</text>
+</g>
+<g>
+<rect x="156.81" y="896.68" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="166.35" y="907.46" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">93</text>
+</g>
+<g>
+<rect x="93.58" y="797.33" width="12.04" height="13.75" rx="3" fill="#191919"/>
+<text x="99.6" y="808.11" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#f1ae92">6</text>
+</g>
+<g>
+<rect x="564.12" y="579.2" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="577.17" y="589.98" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">144</text>
+</g>
+<g>
+<rect x="392.95" y="681.28" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="406.01" y="692.06" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">144</text>
+</g>
+<g>
+<rect x="389.19" y="896.68" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="398.73" y="907.46" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">21</text>
+</g>
+<g>
+<rect x="389.19" y="797.33" width="19.08" height="13.75" rx="3" fill="#191919"/>
+<text x="398.73" y="808.11" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">21</text>
+</g>
+<g>
+<rect x="287.01" y="851.8" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="300.07" y="862.58" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">123</text>
+</g>
+<g>
+<rect x="441.18" y="1007.43" width="26.12" height="13.75" rx="3" fill="#191919"/>
+<text x="454.24" y="1018.21" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#95ccba">144</text>
+</g>
+<g class="activity" data-activity="confirm order" transform="translate(64.7 203.39)">
+<title>confirm order: 100 events
+order: 100 objects</title>
+<rect x="-62.7" y="-22" width="125.4" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">confirm order</text>
+<circle cx="-14.06" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="6.75" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">100</text>
+</g>
+<g class="activity" data-activity="create package" transform="translate(497.4 633.68)">
+<title>create package: 144 events
+item: 247 objects
+package: 144 objects</title>
+<rect x="-68.75" y="-22" width="137.49" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">create package</text>
+<circle cx="-18.81" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-9.31" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">144</text>
+</g>
+<g class="activity" data-activity="failed delivery" transform="translate(398.73 858.68)">
+<title>failed delivery: 26 events
+package: 21 objects</title>
+<rect x="-65.1" y="-22" width="130.21" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">failed delivery</text>
+<circle cx="-10.54" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="6.75" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">26</text>
+</g>
+<g class="activity" data-activity="item out of stock" transform="translate(203.56 298.56)">
+<title>item out of stock: 31 events
+item: 31 objects
+order: 30 objects</title>
+<rect x="-74.98" y="-22" width="149.97" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">item out of stock</text>
+<circle cx="-15.29" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-5.79" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">31</text>
+</g>
+<g class="activity" data-activity="package delivered" transform="translate(497.4 969.43)">
+<title>package delivered: 144 events
+item: 247 objects
+package: 144 objects</title>
+<rect x="-79.92" y="-22" width="159.85" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">package delivered</text>
+<circle cx="-18.81" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-9.31" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">144</text>
+</g>
+<g class="activity" data-activity="pay order" transform="translate(166.35 858.68)">
+<title>pay order: 93 events
+order: 93 objects</title>
+<rect x="-47.75" y="-22" width="95.5" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">pay order</text>
+<circle cx="-10.54" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="6.75" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">93</text>
+</g>
+<g class="activity" data-activity="payment reminder" transform="translate(277.03 738.33)">
+<title>payment reminder: 20 events
+order: 20 objects</title>
+<rect x="-80.64" y="-22" width="161.28" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">payment reminder</text>
+<circle cx="-10.54" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="6.75" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">20</text>
+</g>
+<g class="activity" data-activity="pick item" transform="translate(417.62 520.2)">
+<title>pick item: 247 events
+item: 247 objects
+order: 100 objects</title>
+<rect x="-46.26" y="-22" width="92.51" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">pick item</text>
+<circle cx="-18.81" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-9.31" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">247</text>
+</g>
+<g class="activity" data-activity="place order" transform="translate(64.7 92.64)">
+<title>place order: 100 events
+item: 247 objects
+order: 100 objects</title>
+<rect x="-54.05" y="-22" width="108.11" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">place order</text>
+<circle cx="-18.81" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-9.31" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">100</text>
+</g>
+<g class="activity" data-activity="reorder item" transform="translate(326.42 409.31)">
+<title>reorder item: 31 events
+item: 31 objects
+order: 30 objects</title>
+<rect x="-58.73" y="-22" width="117.47" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">reorder item</text>
+<circle cx="-15.29" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-5.79" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">31</text>
+</g>
+<g class="activity" data-activity="send invoice" transform="translate(166.35 633.68)">
+<title>send invoice: 100 events
+order: 100 objects</title>
+<rect x="-58.28" y="-22" width="116.56" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">send invoice</text>
+<circle cx="-14.06" cy="8.12" r="3.25" fill="#e76624"/>
+<text x="6.75" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">100</text>
+</g>
+<g class="activity" data-activity="send package" transform="translate(497.4 738.33)">
+<title>send package: 144 events
+item: 247 objects
+package: 144 objects</title>
+<rect x="-62.9" y="-22" width="125.79" height="44" rx="8" fill="#262626" stroke="#4d4d4d" stroke-linejoin="round"/>
+<text x="0" y="-2.26" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#efefef">send package</text>
+<circle cx="-18.81" cy="8.12" r="3.25" fill="#338ced"/>
+<circle cx="-9.31" cy="8.12" r="3.25" fill="#00a888"/>
+<text x="11.5" y="12.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#9c9c9c">144</text>
+</g>
+<g class="start" data-object-type="item" transform="translate(64.7 12.38)">
+<title>start of item</title>
+<rect x="-24.13" y="-10.38" width="48.27" height="20.75" rx="10.38" fill="#338ced" stroke="#338ced" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#191919">item</text>
+</g>
+<g class="end" data-object-type="item" transform="translate(540.55 1047.55)">
+<title>end of item</title>
+<rect x="-24.13" y="-10.38" width="48.27" height="20.75" rx="10.38" fill="#191919" stroke="#338ced" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#efefef">item</text>
+</g>
+<g class="start" data-object-type="order" transform="translate(141.83 12.38)">
+<title>start of order</title>
+<rect x="-27" y="-10.38" width="53.99" height="20.75" rx="10.38" fill="#e76624" stroke="#e76624" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#191919">order</text>
+</g>
+<g class="end" data-object-type="order" transform="translate(166.35 969.43)">
+<title>end of order</title>
+<rect x="-27" y="-10.38" width="53.99" height="20.75" rx="10.38" fill="#191919" stroke="#e76624" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#efefef">order</text>
+</g>
+<g class="start" data-object-type="package" transform="translate(577.17 520.2)">
+<title>start of package</title>
+<rect x="-36.18" y="-10.38" width="72.36" height="20.75" rx="10.38" fill="#00a888" stroke="#00a888" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#191919">package</text>
+</g>
+<g class="end" data-object-type="package" transform="translate(454.24 1047.55)">
+<title>end of package</title>
+<rect x="-36.18" y="-10.38" width="72.36" height="20.75" rx="10.38" fill="#191919" stroke="#00a888" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="0" y="3.9" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#efefef">package</text>
+</g>
+</g>
+<g transform="translate(18 1093.93)">
+<g>
+<g class="legend">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#9c9c9c">Object types</text>
+<circle cx="4" cy="26.62" r="4" fill="#338ced"/>
+<text x="14" y="30.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#efefef">item (247)</text>
+<circle cx="4" cy="44.38" r="4" fill="#e76624"/>
+<text x="14" y="48.28" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#efefef">order (100)</text>
+<circle cx="4" cy="62.12" r="4" fill="#00a888"/>
+<text x="14" y="66.03" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#efefef">package (144)</text>
+</g>
+<text x="0" y="87.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#9c9c9c">Numbers in boxes: events. On arrows: how often objects take that step.</text>
+</g>
+</g>
+</svg>

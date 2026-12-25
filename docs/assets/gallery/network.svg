@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="599.92" height="441.96" viewBox="0 0 599.92 441.96" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="Network: 7 nodes, 15 edges">
+<rect width="599.92" height="441.96" fill="#ffffff"/>
+<g transform="translate(18 18)">
+<g transform="translate(0.18 0)">
+<g class="edge" data-source="Hana" data-target="Teo">
+<title>Hana → Teo
+Handovers: 1</title>
+<path d="M214.18 98.07C235.29 74.55 262.09 56.96 294.6 45.31" fill="none" stroke="#909090" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="301.61,42.92 294.95,48.86 292.71,42.32" fill="#909090"/>
+</g>
+<g class="edge" data-source="Mina" data-target="Sora">
+<title>Mina → Sora
+Handovers: 1</title>
+<path d="M243.26 253.98C280.15 231.2 317.03 208.42 353.92 185.64" fill="none" stroke="#909090" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="360.22,181.75 355.04,189.01 351.41,183.13" fill="#909090"/>
+</g>
+<g class="edge" data-source="Mina" data-target="Teo">
+<title>Mina → Teo
+Handovers: 1</title>
+<path d="M236.7 248.59C260.37 185.38 284.05 122.17 307.72 58.96" fill="none" stroke="#909090" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="310.32,52.03 310.67,60.94 304.2,58.52" fill="#909090"/>
+</g>
+<g class="edge" data-source="Sora" data-target="Teo">
+<title>Sora → Teo
+Handovers: 1</title>
+<path d="M373.46 151.6C366.91 117.47 352.14 85.44 329.14 55.52" fill="none" stroke="#909090" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="324.55,49.71 332.35,54.03 326.92,58.31" fill="#909090"/>
+</g>
+<g class="edge" data-source="Teo" data-target="Hana">
+<title>Teo → Hana
+Handovers: 1</title>
+<path d="M305.72 49.25C282.5 75.13 256.21 93.5 226.85 104.36" fill="none" stroke="#909090" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="219.85,106.79 226.48,100.82 228.76,107.34" fill="#909090"/>
+</g>
+<g class="edge" data-source="Yuri" data-target="Jun">
+<title>Yuri → Jun
+Handovers: 1</title>
+<path d="M541.15 311.54C488.19 305.25 435.24 298.96 382.28 292.66" fill="none" stroke="#909090" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="374.93,291.79 383.51,289.33 382.69,296.19" fill="#909090"/>
+</g>
+<g class="edge" data-source="Yuri" data-target="Sora">
+<title>Yuri → Sora
+Handovers: 1</title>
+<path d="M543.59 305.75C495.24 266.65 446.89 227.56 398.54 188.47" fill="none" stroke="#909090" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="392.79,183.81 401.35,186.3 397.01,191.67" fill="#909090"/>
+</g>
+<g class="edge" data-source="Hana" data-target="Sora">
+<title>Hana → Sora
+Handovers: 2</title>
+<path d="M218.24 122.8C259.13 145.93 302.72 160.87 349.01 167.64" fill="none" stroke="#7c7c7c" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="357.39,168.77 347.55,171.41 348.62,163.6" fill="#7c7c7c"/>
+</g>
+<g class="edge" data-source="Mina" data-target="Jun">
+<title>Mina → Jun
+Handovers: 2</title>
+<path d="M244.88 263.83C273.94 270.51 302.99 277.19 332.04 283.87" fill="none" stroke="#7c7c7c" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="340.27,285.77 330.24,287.5 332.01,279.82" fill="#7c7c7c"/>
+</g>
+<g class="edge" data-source="Teo" data-target="Sora">
+<title>Teo → Sora
+Handovers: 2</title>
+<path d="M318.14 52.69C325.22 89.59 338.99 121.71 359.43 149.04" fill="none" stroke="#7c7c7c" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="364.63,155.71 355.76,150.71 361.99,145.87" fill="#7c7c7c"/>
+</g>
+<g class="edge" data-source="Jun" data-target="Hana">
+<title>Jun → Hana
+Handovers: 3</title>
+<path d="M345.76 276.53C303.92 229.31 262.07 182.08 220.23 134.86" fill="none" stroke="#6d6d6d" stroke-width="3.77" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="214.09,127.93 224.14,132.76 217.68,138.49" fill="#6d6d6d"/>
+</g>
+<g class="edge" data-source="Jun" data-target="Sora">
+<title>Jun → Sora
+Handovers: 3</title>
+<path d="M365.31 273.95C377.3 249.92 382.45 225.36 380.78 200.27" fill="none" stroke="#6d6d6d" stroke-width="3.77" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="379.86,191.06 385.14,200.89 376.55,201.71" fill="#6d6d6d"/>
+</g>
+<g class="edge" data-source="Sora" data-target="Jun">
+<title>Sora → Jun
+Handovers: 3</title>
+<path d="M368.31 189.13C356.88 212.03 352.17 236.67 354.17 263.05" fill="none" stroke="#6d6d6d" stroke-width="3.77" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="355.13,272.25 349.8,262.46 358.39,261.59" fill="#6d6d6d"/>
+</g>
+<g class="edge" data-source="Sora" data-target="Hana">
+<title>Sora → Hana
+Handovers: 5</title>
+<path d="M359.83 161.39C319.54 138.61 276.64 123.77 231.11 116.86" fill="none" stroke="#565656" stroke-width="4.63" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="220.68,115.42 232.94,112.17 231.59,121.91" fill="#565656"/>
+</g>
+<g class="edge" data-source="Hana" data-target="Dami">
+<title>Hana → Dami
+Handovers: 6</title>
+<path d="M183.15 103.62C134.47 77.9 85.79 52.18 37.12 26.45" fill="none" stroke="#4c4c4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="27.33,21.28 40.62,22.46 35.79,31.6" fill="#4c4c4c"/>
+</g>
+<g class="node" data-name="Hana" transform="translate(200.83 112.96)">
+<title>Hana
+Handovers: 18</title>
+<circle cx="0" cy="0" r="19.5" fill="#9dc8f7" stroke="#6b85a1"/>
+</g>
+<g class="node" data-name="Dami" transform="translate(14.51 14.51)">
+<title>Dami
+Handovers: 6</title>
+<circle cx="0" cy="0" r="14.01" fill="#c5dffc" stroke="#8393a4"/>
+</g>
+<g class="node" data-name="Sora" transform="translate(377.23 171.24)">
+<title>Sora
+Handovers: 18</title>
+<circle cx="0" cy="0" r="19.5" fill="#9dc8f7" stroke="#6b85a1"/>
+</g>
+<g class="node" data-name="Jun" transform="translate(357.44 289.71)">
+<title>Jun
+Handovers: 12</title>
+<circle cx="0" cy="0" r="17.11" fill="#aed2f9" stroke="#758ba2"/>
+</g>
+<g class="node" data-name="Mina" transform="translate(232.09 260.88)">
+<title>Mina
+Handovers: 4</title>
+<circle cx="0" cy="0" r="12.63" fill="#cee4fd" stroke="#8896a5"/>
+</g>
+<g class="node" data-name="Teo" transform="translate(315.41 38.45)">
+<title>Teo
+Handovers: 6</title>
+<circle cx="0" cy="0" r="14.01" fill="#c5dffc" stroke="#8393a4"/>
+</g>
+<g class="node" data-name="Yuri" transform="translate(552.4 312.87)">
+<title>Yuri
+Handovers: 2</title>
+<circle cx="0" cy="0" r="10.83" fill="#d8eafd" stroke="#8e99a5"/>
+</g>
+<text x="200.83" y="146.24" font-size="11" text-anchor="middle" fill="#191919" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Hana</text>
+<text x="14.51" y="42.29" font-size="11" text-anchor="middle" fill="#191919" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Dami</text>
+<text x="377.23" y="204.52" font-size="11" text-anchor="middle" fill="#191919" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Sora</text>
+<text x="357.44" y="320.61" font-size="11" text-anchor="middle" fill="#191919" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Jun</text>
+<text x="232.09" y="287.29" font-size="11" text-anchor="middle" fill="#191919" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Mina</text>
+<text x="315.41" y="66.23" font-size="11" text-anchor="middle" fill="#191919" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Teo</text>
+<text x="552.4" y="337.49" font-size="11" text-anchor="middle" fill="#191919" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Yuri</text>
+</g>
+</g>
+<g transform="translate(18 378.46)">
+<g class="legend">
+<text x="0" y="10.78" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" fill="#666666">Handovers (nodes)</text>
+<rect x="0" y="17.75" width="120" height="8" rx="4" fill="#f1f7fe"/>
+<rect x="5.62" y="17.75" width="110.38" height="8" fill="#edf5fe"/>
+<rect x="7.5" y="17.75" width="108.5" height="8" fill="#ecf4fe"/>
+<rect x="9.38" y="17.75" width="106.62" height="8" fill="#ebf4fe"/>
+<rect x="11.25" y="17.75" width="104.75" height="8" fill="#e9f3fe"/>
+<rect x="13.12" y="17.75" width="102.88" height="8" fill="#e8f2fe"/>
+<rect x="15" y="17.75" width="101" height="8" fill="#e7f2fe"/>
+<rect x="16.88" y="17.75" width="99.12" height="8" fill="#e6f1fe"/>
+<rect x="18.75" y="17.75" width="97.25" height="8" fill="#e5f0fe"/>
+<rect x="20.62" y="17.75" width="95.38" height="8" fill="#e4f0fe"/>
+<rect x="22.5" y="17.75" width="93.5" height="8" fill="#e3effe"/>
+<rect x="24.38" y="17.75" width="91.62" height="8" fill="#e1effe"/>
+<rect x="26.25" y="17.75" width="89.75" height="8" fill="#e0eefe"/>
+<rect x="28.12" y="17.75" width="87.88" height="8" fill="#dfedfe"/>
+<rect x="30" y="17.75" width="86" height="8" fill="#deedfe"/>
+<rect x="31.88" y="17.75" width="84.12" height="8" fill="#ddecfe"/>
+<rect x="33.75" y="17.75" width="82.25" height="8" fill="#dcebfe"/>
+<rect x="35.62" y="17.75" width="80.38" height="8" fill="#daebfe"/>
+<rect x="37.5" y="17.75" width="78.5" height="8" fill="#d9eafd"/>
+<rect x="39.38" y="17.75" width="76.62" height="8" fill="#d8eafd"/>
+<rect x="41.25" y="17.75" width="74.75" height="8" fill="#d7e9fd"/>
+<rect x="43.12" y="17.75" width="72.88" height="8" fill="#d6e8fd"/>
+<rect x="45" y="17.75" width="71" height="8" fill="#d5e8fd"/>
+<rect x="46.88" y="17.75" width="69.12" height="8" fill="#d4e7fd"/>
+<rect x="48.75" y="17.75" width="67.25" height="8" fill="#d2e6fd"/>
+<rect x="50.62" y="17.75" width="65.38" height="8" fill="#d1e6fd"/>
+<rect x="52.5" y="17.75" width="63.5" height="8" fill="#d0e5fd"/>
+<rect x="54.38" y="17.75" width="61.62" height="8" fill="#cfe5fd"/>
+<rect x="56.25" y="17.75" width="59.75" height="8" fill="#cee4fd"/>
+<rect x="58.12" y="17.75" width="57.88" height="8" fill="#cde3fd"/>
+<rect x="60" y="17.75" width="56" height="8" fill="#cbe3fd"/>
+<rect x="61.88" y="17.75" width="54.12" height="8" fill="#cae2fd"/>
+<rect x="63.75" y="17.75" width="52.25" height="8" fill="#c8e1fd"/>
+<rect x="65.62" y="17.75" width="50.38" height="8" fill="#c7e0fc"/>
+<rect x="67.5" y="17.75" width="48.5" height="8" fill="#c5dffc"/>
+<rect x="69.38" y="17.75" width="46.62" height="8" fill="#c4defc"/>
+<rect x="71.25" y="17.75" width="44.75" height="8" fill="#c2defc"/>
+<rect x="73.12" y="17.75" width="42.88" height="8" fill="#c1ddfc"/>
+<rect x="75" y="17.75" width="41" height="8" fill="#c0dcfc"/>
+<rect x="76.88" y="17.75" width="39.12" height="8" fill="#bedbfb"/>
+<rect x="78.75" y="17.75" width="37.25" height="8" fill="#bddafb"/>
+<rect x="80.62" y="17.75" width="35.38" height="8" fill="#bbd9fb"/>
+<rect x="82.5" y="17.75" width="33.5" height="8" fill="#bad8fb"/>
+<rect x="84.38" y="17.75" width="31.62" height="8" fill="#b8d8fb"/>
+<rect x="86.25" y="17.75" width="29.75" height="8" fill="#b7d7fa"/>
+<rect x="88.12" y="17.75" width="27.88" height="8" fill="#b5d6fa"/>
+<rect x="90" y="17.75" width="26" height="8" fill="#b4d5fa"/>
+<rect x="91.88" y="17.75" width="24.12" height="8" fill="#b2d4fa"/>
+<rect x="93.75" y="17.75" width="22.25" height="8" fill="#b1d3fa"/>
+<rect x="95.62" y="17.75" width="20.38" height="8" fill="#afd3fa"/>
+<rect x="97.5" y="17.75" width="18.5" height="8" fill="#aed2f9"/>
+<rect x="99.38" y="17.75" width="16.62" height="8" fill="#acd1f9"/>
+<rect x="101.25" y="17.75" width="14.75" height="8" fill="#abd0f9"/>
+<rect x="103.12" y="17.75" width="12.88" height="8" fill="#aacff9"/>
+<rect x="105" y="17.75" width="11" height="8" fill="#a8cef9"/>
+<rect x="106.88" y="17.75" width="9.12" height="8" fill="#a7cef8"/>
+<rect x="108.75" y="17.75" width="7.25" height="8" fill="#a5cdf8"/>
+<rect x="110.62" y="17.75" width="5.38" height="8" fill="#a4ccf8"/>
+<rect x="112.5" y="17.75" width="3.5" height="8" fill="#a2cbf8"/>
+<rect x="114.38" y="17.75" width="1.62" height="8" fill="#a1caf8"/>
+<path d="M116 17.75C118.21 17.75 120 19.54 120 21.75L120 21.75C120 23.96 118.21 25.75 116 25.75Z" fill="#9dc8f7"/>
+<rect x="0" y="17.75" width="120" height="8" rx="4" fill="none" stroke="#c2c2c2" stroke-width="0.75" stroke-linejoin="round"/>
+<path d="M4 27.75L4 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="4" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<path d="M89.44 27.75L89.44 30.75" fill="none" stroke="#666666" stroke-width="0.75" stroke-linejoin="round"/>
+<text x="89.44" y="42.53" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" font-size="11" text-anchor="middle" fill="#666666">10</text>
+</g>
+</g>
+<g transform="translate(166 378.46)">
+<g>
+<text x="0" y="10.78" font-size="11" fill="#666666">Handovers (edges)</text>
+<path d="M0 26.62L28 26.62" fill="none" stroke="#949494" stroke-width="2.51" stroke-linejoin="round"/>
+<text x="34" y="30.53" font-size="11" fill="#666666">1</text>
+<path d="M53.04 26.62L81.04 26.62" fill="none" stroke="#949494" stroke-width="4.63" stroke-linejoin="round"/>
+<text x="87.04" y="30.53" font-size="11" fill="#666666">5</text>
+</g>
+</g>
+</svg>
