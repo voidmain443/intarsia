@@ -1,12 +1,11 @@
 [build-system]
-requires = ["hatchling>=1.26"]
+requires = ["hatchling>=1.26", "hatch-fancy-pypi-readme>=24.1"]
 build-backend = "hatchling.build"
 
 [project]
 name = "intarsia"
-dynamic = ["version"]
+dynamic = ["version", "readme"]
 description = "Composable process mining for Python: any event data in, beautiful process models and experiments out"
-readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
@@ -52,6 +51,13 @@ all = [
     "duckdb>=1.5",
 ]
 
+[project.urls]
+Homepage = "https://voidmain443.github.io/intarsia/"
+Documentation = "https://voidmain443.github.io/intarsia/"
+Repository = "https://github.com/voidmain443/intarsia"
+Issues = "https://github.com/voidmain443/intarsia/issues"
+Changelog = "https://github.com/voidmain443/intarsia/blob/main/CHANGELOG.md"
+
 [dependency-groups]
 dev = [
     "pytest>=8",
@@ -82,6 +88,24 @@ docs = [
 [tool.hatch.version]
 path = "src/intarsia/_version.py"
 
+# PyPI shows README.md without the repository around it, so relative targets become absolute
+# here: pictures go to the raw files, everything else to its page on GitHub. The README itself
+# keeps relative pictures, because docs/gallery.py draws them where the README shows them.
+# tests/check_dist.py checks the result in the built files.
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.fragments]]
+path = "README.md"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '\]\((docs/assets/[^)\s]+)\)'
+replacement = '](https://raw.githubusercontent.com/voidmain443/intarsia/main/\1)'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '\]\((?!https?://|mailto:|#)([^)\s]+)\)'
+replacement = '](https://github.com/voidmain443/intarsia/blob/main/\1)'
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/intarsia"]
 
@@ -97,6 +121,8 @@ include = [
     "/README.ko.md",
     "/CHANGELOG.md",
     "/CONTRIBUTING.md",
+    "/SECURITY.md",
+    "/CITATION.cff",
     "/LICENSE",
 ]
 # Rendered pictures are several megabytes and can be regenerated from docs/*.py.

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://voidmain443.github.io/intarsia/
+    about: Guides, how-to recipes, a FAQ and the API reference.
+  - name: Security problem
+    url: https://github.com/voidmain443/intarsia/security/advisories/new
+    about: Report it privately here, not in a public issue.

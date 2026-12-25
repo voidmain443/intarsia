@@ -87,6 +87,8 @@ def test_pictures_exist() -> None:
         targets = re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", text)
         targets += re.findall(r'(?:src|srcset)="([^"]+)"', text)
         for target in targets:
+            if target.startswith("https://"):  # a badge
+                continue
             assert (page.parent / target).is_file(), f"{page.relative_to(ROOT)}: {target}"
 
 
@@ -95,10 +97,58 @@ def test_every_subpackage_has_a_reference_page() -> None:
     assert documented == set(ia._SUBMODULES)
 
 
-def test_no_personal_data_and_no_invented_urls() -> None:
-    for page in PAGES:
+# The addresses of the project. Nothing else that carries its name is real.
+OWN_ADDRESS = re.compile(
+    r"https://github\.com/voidmain443/intarsia(?:\.git|[/#].*)?"
+    r"|https://voidmain443\.github\.io/intarsia/.*"
+    r"|https://pypi\.org/project/intarsia/.*"
+    r"|https://raw\.githubusercontent\.com/voidmain443/intarsia/main/.*"
+    r"|https://img\.shields\.io/pypi/(?:v|pyversions)/intarsia"
+)
+BADGE = re.compile(r"https://img\.shields\.io/(?:pypi/(?:v|pyversions)/intarsia|badge/[\w-]+)")
+
+
+def _invented(text: str) -> list[str]:
+    """Addresses that name the project or its account but are not one of its own, and
+    pictures of img.shields.io that are none of the badges."""
+    addresses = [a.rstrip(".,;:*_") for a in re.findall(r"""https?://[^\s<>()\[\]"'`]+""", text)]
+    return [
+        address
+        for address in addresses
+        if (re.search("intarsia|voidmain443", address, re.I) and not OWN_ADDRESS.fullmatch(address))
+        or ("img.shields.io" in address and not BADGE.fullmatch(address))
+    ]
+
+
+def _public_files() -> list[Path]:
+    """The pages, and what else GitHub and PyPI show (the source distribution lacks some)."""
+    names = ("CHANGELOG.md", "CITATION.cff", "CODE_OF_CONDUCT.md", "SECURITY.md", "pyproject.toml")
+    root = [ROOT / name for name in names if (ROOT / name).is_file()]
+    github = [p for p in (ROOT / ".github").rglob("*") if p.suffix in {".md", ".yml"}]
+    return sorted([*PAGES, *root, *github])
+
+
+def test_no_personal_data_and_only_real_addresses_of_the_project() -> None:
+    for page in _public_files():
         text = page.read_text(encoding="utf-8")
         assert not re.search(r"/(?:Users|home)/\w", text), page
         assert not re.search(r"[\w.]+@[\w-]+\.\w{2,}", text), page
-        assert not re.search(r"https?://\S*intarsia", text), page
-        assert "img.shields.io" not in text, page
+        assert _invented(text) == [], page
+
+
+@pytest.mark.parametrize(
+    "address",
+    [
+        "https://intarsia.dev",
+        "https://intarsia.readthedocs.io/en/latest/",
+        "http://github.com/voidmain443/intarsia",
+        "https://github.com/voidmain443/intarsia-extras",
+        "https://github.com/intarsia/intarsia",
+        "https://github.com/voidmain443",
+        "https://test.pypi.org/project/intarsia/",
+        "https://img.shields.io/pypi/dm/intarsia",
+        "https://img.shields.io/github/stars/example/example",
+    ],
+)
+def test_an_invented_address_is_found(address: str) -> None:
+    assert _invented(f"See [this]({address}).") == [address]

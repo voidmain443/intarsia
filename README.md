@@ -1,5 +1,11 @@
 # intarsia
 
+[![CI](https://github.com/voidmain443/intarsia/actions/workflows/ci.yml/badge.svg)](https://github.com/voidmain443/intarsia/actions/workflows/ci.yml)
+[![Documentation](https://img.shields.io/badge/docs-online-blue)](https://voidmain443.github.io/intarsia/)
+[![PyPI](https://img.shields.io/pypi/v/intarsia)](https://pypi.org/project/intarsia/)
+[![Python](https://img.shields.io/pypi/pyversions/intarsia)](https://pypi.org/project/intarsia/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **Process mining for Python in small pieces: any event data in, beautiful pictures and experiments
 out.**
 
@@ -7,6 +13,9 @@ out.**
 
 *Intarsia* is the craft of fitting small pieces of wood together into a picture. Process mining turns a
 table of events, such as orders, tickets or clicks, into a picture of how things really run.
+
+**Documentation:** [guides, tutorials and API reference](https://voidmain443.github.io/intarsia/) ·
+[gallery](https://voidmain443.github.io/intarsia/gallery.html) · [한국어](README.ko.md)
 
 ## Install
 
@@ -17,7 +26,7 @@ pip install "intarsia[all]"     # adds pandas, polars, pyarrow and duckdb as wel
 ```
 
 Python 3.11 or later. Process maps need neither Graphviz nor matplotlib.
-[Optional dependencies](docs/concepts/optional-dependencies.md) lists the oldest supported versions.
+[Optional dependencies](https://voidmain443.github.io/intarsia/concepts/optional-dependencies.html) lists the oldest supported versions.
 
 ## First example
 
@@ -161,7 +170,7 @@ ia.plot.variants_chart(shop_log, k=6, figsize=(9, 3))
 
 ![The most frequent paths of 20,000 visits to a shop](docs/assets/readme/variants.png)
 
-The [gallery](docs/gallery.md) shows all of them with their code.
+The [gallery](https://voidmain443.github.io/intarsia/gallery.html) shows all of them with their code.
 
 ## What is inside
 
@@ -183,8 +192,8 @@ The [gallery](docs/gallery.md) shows all of them with their code.
 
 ## Documentation
 
-Start with [Getting started](docs/getting-started.md) or with the tutorial on a
-[virtual A/B test](docs/tutorials/ab-test.md). `docs/` also has guides, how-to recipes, a glossary and
+Start with [Getting started](https://voidmain443.github.io/intarsia/getting-started.html) or with the tutorial on a
+[virtual A/B test](https://voidmain443.github.io/intarsia/tutorials/ab-test.html). The site also has guides, how-to recipes, a glossary and
 the API reference; [CONTRIBUTING.md](CONTRIBUTING.md) says how to build the site.
 한국어 안내는 [README.ko.md](README.ko.md)에 있습니다.
 
@@ -193,7 +202,7 @@ the API reference; [CONTRIBUTING.md](CONTRIBUTING.md) says how to build the site
 pm4py is the most complete open-source library of the field and has many algorithms that intarsia lacks.
 intarsia grew out of a different need: to try things quickly, on data of any shape, with pictures that can
 be shown as they are. It is written from scratch from the published papers, shares no code with pm4py
-and has the MIT license. [Coming from pm4py](docs/pm4py.md) translates task by task and names the
+and has the MIT license. [Coming from pm4py](https://voidmain443.github.io/intarsia/pm4py.html) translates task by task and names the
 differences.
 
 ## Status
@@ -216,4 +225,4 @@ first: contributions are written from the literature, never from GPL or AGPL cod
 ## License and literature
 
 MIT, see [LICENSE](LICENSE). Every algorithm follows a published paper;
-[Algorithms and references](docs/algorithms.md) lists them with the points where intarsia differs.
+[Algorithms and references](https://voidmain443.github.io/intarsia/algorithms.html) lists them with the points where intarsia differs.

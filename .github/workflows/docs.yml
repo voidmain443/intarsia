@@ -1,0 +1,54 @@
+# Publishes the documentation site to GitHub Pages: https://voidmain443.github.io/intarsia/
+#
+# Pull requests are not built here: the `docs` job of ci.yml builds the same site for them.
+name: Docs
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# One deployment at a time. A running one always finishes; of those that wait, the newest stays.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      # The command of the `docs` job in ci.yml.
+      - run: >-
+          uv run --locked --isolated --group docs
+          sphinx-build -W --keep-going docs build/docs
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/docs
+
+  deploy:
+    name: deploy
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write # proves to GitHub Pages where the deployment comes from
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

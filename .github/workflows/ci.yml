@@ -158,6 +158,8 @@ jobs:
       # Builds the sdist, then the wheel from the sdist.
       - run: uv build
       - run: uvx twine check --strict dist/*
+      # PyPI shows the README without the repository: no link or picture in it may be relative.
+      - run: uv run --no-project python tests/check_dist.py dist/*
       - name: Install the wheel and use it
         run: >-
           uv run --isolated --no-project --with dist/*.whl

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use intarsia in your work, please cite it as below."
+type: software
+title: "intarsia: composable process mining for Python"
+abstract: >-
+  intarsia is a Python library for process mining in small pieces. It turns event data from
+  dataframes, databases and files into event logs, discovers and draws process models, checks
+  conformance, simulates processes, and analyzes experiments such as A/B tests on event logs.
+authors:
+  - name: "The intarsia contributors"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/voidmain443/intarsia"
+url: "https://voidmain443.github.io/intarsia/"
+keywords:
+  - process mining
+  - event log
+  - process discovery
+  - conformance checking
+  - simulation
+  - directly-follows graph
+  - petri net
+  - process tree
+  - Python

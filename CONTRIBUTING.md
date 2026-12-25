@@ -16,9 +16,11 @@ If you have worked on the same algorithm in such a project, say so before you st
 
 ## Set up
 
-You need [uv](https://docs.astral.sh/uv/). In a clone of the repository:
+You need [uv](https://docs.astral.sh/uv/).
 
 ```sh
+git clone https://github.com/voidmain443/intarsia.git
+cd intarsia
 uv sync                 # creates .venv with everything the tests need
 uv run pytest -q        # the whole test suite
 ```
@@ -101,22 +103,31 @@ commit it.
 Write for a reader who is new to process mining: code first, the output right below, terms explained where
 they first appear, and no claim that you did not measure.
 
-## Before the first release
+## Release
 
-The project has no public address yet. These places need one, and nothing else should invent it:
+1. Set the version in `src/intarsia/_version.py` and in `CITATION.cff`; a test compares the two.
+2. In `CHANGELOG.md`, move what is under "Unreleased" below a heading with the version and the date.
+3. Merge into `main` and wait for the checks.
+4. Push the tag `vX.Y.Z`. `.github/workflows/release.yml` runs all checks again, builds the files and
+   publishes them to PyPI. It stops if the tag does not match the version of the package.
 
-- [ ] `README.md` and `README.ko.md`: pictures and links are relative. They work in the repository but not on
-      PyPI, which needs absolute addresses. Add the address of the documentation site and any badges here.
-- [ ] `pyproject.toml`: a `[project.urls]` table (documentation, source, issues, changelog).
-- [ ] `docs/conf.py`: `html_baseurl`, and the link to the repository in the header.
-- [ ] `CHANGELOG.md`: the links that compare two versions, and the release date of 0.1.0.
-- [ ] `CONTRIBUTING.md`: the address to clone, the issue tracker (under "Report a bug") and a contact for
-      security problems.
-- [ ] `.github/workflows/release.yml`: the one-time setup of trusted publishing, described at the top of the
-      file (the environments `pypi` and `testpypi`, and a trusted publisher on PyPI and on TestPyPI).
+For a dry run, start that workflow by hand: it publishes the current version to TestPyPI only.
+
+Publishing needs no password and no token, but a one-time setup. The environments `pypi` and `testpypi`
+exist in the repository. Still to be added by the owner, before the first release: a trusted publisher for
+the project `intarsia` on PyPI and on TestPyPI, with this repository, the workflow file `release.yml` and the
+matching environment.
+
+The documentation site needs no release: `.github/workflows/docs.yml` publishes it on every push to `main`.
 
 ## Report a bug
 
-Give the version (`ia.__version__`), the full error message and a log that shows the problem. A made-up one
+Open an issue in the [issue tracker](https://github.com/voidmain443/intarsia/issues). Give the version
+(`ia.__version__`), the full error message and a log that shows the problem. A made-up one
 is best, and usually one line is enough: `ia.EventLog.from_text("abcd*3, acbd")`. Do not attach real
 customer data; `ia.prep.pseudonymize` helps but does not make a log anonymous.
+
+Report a security problem [privately](https://github.com/voidmain443/intarsia/security/advisories/new), not in an
+issue. The [security policy](https://github.com/voidmain443/intarsia/blob/main/SECURITY.md) says what to include
+and what does not count as a vulnerability. The
+[code of conduct](https://github.com/voidmain443/intarsia/blob/main/CODE_OF_CONDUCT.md) applies everywhere in the project.

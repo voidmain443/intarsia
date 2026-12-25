@@ -1,0 +1,24 @@
+name: Feature request
+description: Something that intarsia should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to find out or show?
+      description: The question behind the feature. Describe data in words or make some up; never paste customer data.
+    validations:
+      required: true
+  - type: textarea
+    id: usage
+    attributes:
+      label: How would you like to write it?
+      description: A few lines of code as you wish they worked.
+      render: python
+  - type: textarea
+    id: literature
+    attributes:
+      label: Literature
+      description: >-
+        For an algorithm: the paper, textbook or standard that describes it. intarsia is written
+        from the literature, so please do not link to or paste GPL or AGPL source code.

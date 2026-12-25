@@ -1,11 +1,10 @@
 # Publishing uses PyPI trusted publishing: GitHub proves its identity with a short-lived
 # OIDC token, and no password or API token is stored anywhere.
 #
-# One-time setup, before the first release:
-#   1. In the GitHub repository settings, create the environments `pypi` and `testpypi`.
-#      Require a reviewer for `pypi`.
-#   2. On PyPI and on TestPyPI, add a (pending) trusted publisher for the project `intarsia`
-#      with this repository, the workflow file `release.yml` and the matching environment.
+# One-time setup: the environments `pypi` and `testpypi` exist in the repository. Still to be
+# done by the owner, before the first release: on PyPI and on TestPyPI, add a (pending) trusted
+# publisher for the project `intarsia` with this repository, the workflow file `release.yml` and
+# the matching environment.
 #
 # Release:  set the version in src/intarsia/_version.py, merge, then push the tag vX.Y.Z.
 # Dry run:  start this workflow by hand; it publishes the current version to TestPyPI only.

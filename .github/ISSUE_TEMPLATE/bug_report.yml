@@ -1,0 +1,51 @@
+name: Bug report
+description: Something fails, or a result is wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Issues are public. Never paste or attach customer data, not even pseudonymized: a log
+        that was made up shows the problem just as well.
+  - type: textarea
+    id: example
+    attributes:
+      label: Code that shows the problem
+      description: >-
+        Start from a log that is made up. One line is usually enough, such as
+        `ia.EventLog.from_text("abcd*3, acbd")`; the logs in `ia.datasets` work too.
+      render: python
+      placeholder: |
+        import intarsia as ia
+
+        log = ia.EventLog.from_text("abcd*3, acbd")
+        ...
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: The full error message with its traceback, or the result that you got.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: If a number is wrong, say how you know the right one.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of intarsia
+      description: What `ia.__version__` shows.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python version and operating system
+      description: Add the versions of pandas, polars, pyarrow, duckdb or matplotlib if one of them is involved.

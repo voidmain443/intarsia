@@ -1,5 +1,11 @@
 # intarsia
 
+[![CI](https://github.com/voidmain443/intarsia/actions/workflows/ci.yml/badge.svg)](https://github.com/voidmain443/intarsia/actions/workflows/ci.yml)
+[![문서](https://img.shields.io/badge/docs-online-blue)](https://voidmain443.github.io/intarsia/ko/index.html)
+[![PyPI](https://img.shields.io/pypi/v/intarsia)](https://pypi.org/project/intarsia/)
+[![Python](https://img.shields.io/pypi/pyversions/intarsia)](https://pypi.org/project/intarsia/)
+[![라이선스: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **어떤 이벤트 데이터든 받아서, 보기 좋은 프로세스 그림과 실험으로 이어 주는 파이썬 프로세스 마이닝 라이브러리.**
 
 ![요청 6건이 채널별 색으로 프로세스 맵 위를 지나가는 애니메이션](docs/assets/gallery/animation.svg)
@@ -7,6 +13,9 @@
 프로세스 마이닝은 주문, 상담, 클릭 같은 이벤트 기록에서 업무가 실제로 어떻게 흘러가는지를 그려 내는 분석입니다.
 intarsia는 그 분석을 작은 조각으로 나누었습니다. 조각은 하나만 써도 되고, 이어 붙여 파이프라인으로 만들어도 됩니다.
 이름은 작은 나뭇조각을 맞춰 그림을 만드는 공예 기법 인타르시아(intarsia)에서 따왔습니다.
+
+**문서:** [한국어 시작하기](https://voidmain443.github.io/intarsia/ko/getting-started.html) · [전체 문서(영어)](https://voidmain443.github.io/intarsia/) ·
+[갤러리](https://voidmain443.github.io/intarsia/gallery.html) · [English README](README.md)
 
 ## 설치
 
@@ -17,7 +26,7 @@ pip install "intarsia[all]"     # adds pandas, polars, pyarrow and duckdb as wel
 ```
 
 파이썬 3.11 이상이 필요합니다. 프로세스 맵은 Graphviz나 matplotlib 없이도 그려집니다. 지원하는 가장 낮은
-버전은 [Optional dependencies](docs/concepts/optional-dependencies.md)에 있습니다.
+버전은 [Optional dependencies](https://voidmain443.github.io/intarsia/concepts/optional-dependencies.html)에 있습니다.
 
 ## 첫 예제
 
@@ -163,7 +172,7 @@ ia.plot.variants_chart(shop_log, k=6, figsize=(9, 3))
 
 ![쇼핑몰 방문 20,000건에서 가장 흔한 경로](docs/assets/readme/variants.png)
 
-전체 그림과 코드는 [갤러리](docs/gallery.md)에 있습니다.
+전체 그림과 코드는 [갤러리](https://voidmain443.github.io/intarsia/gallery.html)에 있습니다.
 
 ## 구성
 
@@ -185,17 +194,17 @@ ia.plot.variants_chart(shop_log, k=6, figsize=(9, 3))
 
 ## 문서
 
-[한국어 시작하기](docs/ko/getting-started.md)부터 보시기를 권합니다. 튜토리얼 가운데
-[원시 표에서 프로세스 맵까지](docs/ko/raw-table-to-map.md)와 [가상 A/B 테스트](docs/ko/ab-test.md)도 한국어로
-볼 수 있습니다. 가이드, 예제 모음, API 문서는 영어로 `docs/`에 있고, 한국어 용어는
-[용어집](docs/glossary.md)에 정리했습니다.
+[한국어 시작하기](https://voidmain443.github.io/intarsia/ko/getting-started.html)부터 보시기를 권합니다. 튜토리얼 가운데
+[원시 표에서 프로세스 맵까지](https://voidmain443.github.io/intarsia/ko/raw-table-to-map.html)와 [가상 A/B 테스트](https://voidmain443.github.io/intarsia/ko/ab-test.html)도 한국어로
+볼 수 있습니다. 가이드, 예제 모음, API 문서는 [문서 사이트](https://voidmain443.github.io/intarsia/)에 영어로 있고, 한국어 용어는
+[용어집](https://voidmain443.github.io/intarsia/glossary.html)에 정리했습니다.
 
 ## pm4py와의 관계
 
 pm4py는 이 분야에서 가장 폭넓은 오픈소스 라이브러리이고, intarsia에 없는 알고리즘도 많습니다. intarsia는 다른
 필요에서 출발했습니다. 어떤 모양의 데이터로든 빨리 시험해 보고, 나온 그림을 바로 보여 줄 수 있어야 한다는
 것입니다. 코드는 공개된 논문을 바탕으로 처음부터 새로 작성했고, pm4py의 코드는 쓰지 않았습니다.
-라이선스는 MIT입니다. pm4py를 쓰던 분은 [Coming from pm4py](docs/pm4py.md)에서 함수 대응표와 차이점을 볼 수
+라이선스는 MIT입니다. pm4py를 쓰던 분은 [Coming from pm4py](https://voidmain443.github.io/intarsia/pm4py.html)에서 함수 대응표와 차이점을 볼 수
 있습니다.
 
 ## 현재 상태
@@ -218,4 +227,4 @@ pm4py는 이 분야에서 가장 폭넓은 오픈소스 라이브러리이고, i
 ## 라이선스와 참고 문헌
 
 MIT 라이선스입니다([LICENSE](LICENSE)). 알고리즘마다 따른 논문과 논문과 다르게 구현한 점은
-[Algorithms and references](docs/algorithms.md)에 정리했습니다.
+[Algorithms and references](https://voidmain443.github.io/intarsia/algorithms.html)에 정리했습니다.

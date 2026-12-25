@@ -493,9 +493,9 @@ def test_the_target_namespace_claims_no_domain_and_is_not_read(tmp_path: Path) -
     assert root.get("targetNamespace") == "urn:intarsia:bpmn"
     addresses = set(re.findall(r"https?://[^\"\s]+", text))
     assert addresses == {MODEL, DI, DC, OMGDI}  # the standard name spaces and nothing else
-    # files of earlier builds and of other tools, whatever they declare, read the same
+    # files of other tools, whatever they declare, read the same
     for foreign in (
-        "http://intarsia.dev/bpmn",
+        "http://example.com/bpmn",
         "http://bpmn.io/schema/bpmn",
         "http://www.signavio.com/bpmn20",
         "",
