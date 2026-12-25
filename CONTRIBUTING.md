@@ -106,12 +106,17 @@ they first appear, and no claim that you did not measure.
 ## Release
 
 1. Set the version in `src/intarsia/_version.py` and in `CITATION.cff`; a test compares the two.
-2. In `CHANGELOG.md`, move what is under "Unreleased" below a heading with the version and the date.
+2. In `CHANGELOG.md`, move what is under "Unreleased" below the heading `## X.Y.Z - YYYY-MM-DD`, with the
+   version and the date of the release. The section becomes the notes of the GitHub release, so drop
+   sentences such as "This will be version ...". `python tests/release_notes.py X.Y.Z` prints the notes.
 3. Merge into `main` and wait for the checks.
 4. Push the tag `vX.Y.Z`. `.github/workflows/release.yml` runs all checks again, builds the files and
-   publishes them to PyPI. It stops if the tag does not match the version of the package.
+   publishes them to PyPI. Then it creates the GitHub release with the same files and the notes from the
+   changelog. If the tag does not match the version of the package, or the changelog has no section for
+   the version, it stops before anything is published.
 
-For a dry run, start that workflow by hand: it publishes the current version to TestPyPI only.
+For a dry run, start that workflow by hand: it publishes the current version to TestPyPI only,
+without a GitHub release, and the changelog may still say "Unreleased".
 
 Publishing needs no password and no token, but a one-time setup. The environments `pypi` and `testpypi`
 exist in the repository. Still to be added by the owner, before the first release: a trusted publisher for

@@ -6,8 +6,12 @@
 # publisher for the project `intarsia` with this repository, the workflow file `release.yml` and
 # the matching environment.
 #
-# Release:  set the version in src/intarsia/_version.py, merge, then push the tag vX.Y.Z.
-# Dry run:  start this workflow by hand; it publishes the current version to TestPyPI only.
+# Release:  follow "Release" in CONTRIBUTING.md, then push the tag vX.Y.Z. The version goes to PyPI,
+#           and then a GitHub release is created with the built files. Its notes are the section
+#           "## X.Y.Z - YYYY-MM-DD" of CHANGELOG.md. A version on PyPI cannot be taken back, so
+#           the `build` job stops first if the tag is wrong or the section is missing.
+# Dry run:  start this workflow by hand; it publishes the current version to TestPyPI only, and
+#           needs no section in the changelog.
 name: Release
 
 on:
@@ -47,11 +51,23 @@ jobs:
             echo "::error::tag $GITHUB_REF_NAME does not match the built version:" dist/*.whl
             exit 1
           }
+      - name: The changelog must have a section for the version
+        if: github.event_name == 'push'
+        run: >-
+          uv run --no-project python tests/release_notes.py "${GITHUB_REF_NAME#v}"
+          > release-notes.md
       - run: uvx twine check --strict dist/*
       - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist/*
+          if-no-files-found: error
+      # Not part of `dist`: everything in there is sent to PyPI.
+      - uses: actions/upload-artifact@v7
+        if: github.event_name == 'push'
+        with:
+          name: release-notes
+          path: release-notes.md
           if-no-files-found: error
 
   testpypi:
@@ -88,3 +104,27 @@ jobs:
           name: dist
           path: dist
       - uses: pypa/gh-action-pypi-publish@release/v1
+
+  github-release:
+    name: create the GitHub release
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: pypi
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # create the release
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist
+      - uses: actions/download-artifact@v8
+        with:
+          name: release-notes
+      - name: Create the release with the built files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh release create "$GITHUB_REF_NAME" dist/*
+          --repo "$GITHUB_REPOSITORY" --verify-tag
+          --title "$GITHUB_REF_NAME" --notes-file release-notes.md
