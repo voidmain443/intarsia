@@ -9,8 +9,10 @@ import importlib
 import inspect
 import re
 import types
+from html import escape
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from docutils import nodes
 from docutils.statemachine import StringList
@@ -63,20 +65,56 @@ napoleon_use_ivar = True  # attributes are part of the class description, not ob
 
 # ---- HTML
 
+REPOSITORY = "https://github.com/voidmain443/intarsia"
+PYPI = "https://pypi.org/project/intarsia/"
+DESCRIPTION = (
+    "Process mining for Python in small pieces: any event data in, "
+    "beautiful pictures and experiments out."
+)
+
 html_theme = "pydata_sphinx_theme"
 html_title = "intarsia"
+html_baseurl = "https://voidmain443.github.io/intarsia/"
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
+html_favicon = "_static/favicon.svg"
 html_show_sourcelink = False
+html_copy_source = False  # the source of a page is one click away, in the repository
+templates_path = ["_templates"]
+html_context = {
+    # "Edit on GitHub" of the theme
+    "github_user": "voidmain443",
+    "github_repo": "intarsia",
+    "github_version": "main",
+    "doc_path": "docs",
+    # the footer
+    "repository_url": REPOSITORY,
+    "pypi_url": PYPI,
+}
 html_theme_options = {
-    "logo": {"text": "intarsia"},
+    "logo": {
+        "text": "intarsia",
+        "image_light": "_static/logo-mark.svg",
+        "image_dark": "_static/logo-mark-dark.svg",
+        "alt_text": "",  # the name stands next to the mark
+    },
+    "icon_links": [
+        {"name": "GitHub", "url": REPOSITORY, "icon": "fa-brands fa-github"},
+        {"name": "PyPI", "url": PYPI, "icon": "fa-solid fa-cube"},
+    ],
     "navbar_align": "left",
     "header_links_before_dropdown": 6,
     "show_toc_level": 2,
     "navigation_with_keys": False,
-    "secondary_sidebar_items": ["page-toc"],
-    "footer_start": ["copyright"],
-    "footer_end": [],
+    "use_edit_page_button": True,
+    # The first page and the 404 page use the full width; their edit link is in the footer.
+    "secondary_sidebar_items": {
+        "**": ["page-toc", "edit-this-page"],
+        "index": [],
+        "404": [],
+    },
+    "footer_start": ["copyright", "footer-about"],
+    "footer_end": ["footer-links"],
 }
 # Pages without subpages have no use for the left column.
 html_sidebars: dict[str, list[str]] = {
@@ -92,6 +130,7 @@ html_sidebars: dict[str, list[str]] = {
         "changelog",
         "contributing",
         "dev/architecture",
+        "404",
     )
 }
 
@@ -188,9 +227,94 @@ class DarkPictures(SphinxTransform):
             image.parent.insert(image.parent.index(image) + 1, twin)
 
 
+def describe(doctree: nodes.document | None) -> str:
+    """The first paragraph of a page, for search engines and link previews."""
+    if doctree is not None:
+        for paragraph in doctree.findall(nodes.paragraph):
+            text = " ".join(paragraph.astext().split())
+            if len(text) > 200:
+                text = text[:199].rsplit(" ", 1)[0] + "…"
+            if text:
+                return text
+    return DESCRIPTION
+
+
+def head_tags(
+    app: Sphinx, pagename: str, _template: str, context: dict[str, Any], doctree: Any
+) -> None:
+    """Add the description and the Open Graph and Twitter card tags of a page.
+
+    The 404 page is served for any missing address, so its relative links are resolved
+    from the root of the site with ``<base>``.
+    """
+    base = app.config.html_baseurl
+    title = context.get("title") or project
+    title = re.sub(r"<[^>]+>", "", title)
+    if pagename != app.config.root_doc:
+        title = f"{title} | {project}"
+    korean = pagename.startswith("ko/")
+    if korean:
+        context["language"] = "ko"
+    tags = {
+        "og:type": "website",
+        "og:site_name": project,
+        "og:title": title,
+        "og:description": describe(doctree),
+        "og:url": base + app.builder.get_target_uri(pagename),
+        "og:image": base + "_static/social-card.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "intarsia: a process map drawn by the library",
+        "og:locale": "ko_KR" if korean else "en_US",
+    }
+    twitter = {
+        "twitter:card": "summary_large_image",
+        "twitter:title": title,
+        "twitter:description": tags["og:description"],
+        "twitter:image": tags["og:image"],
+    }
+    lines = [f'<meta name="description" content="{escape(tags["og:description"])}" />']
+    lines += [f'<meta property="{k}" content="{escape(v)}" />' for k, v in tags.items()]
+    lines += [f'<meta name="{k}" content="{escape(v)}" />' for k, v in twitter.items()]
+    static = context["pathto"]
+    lines += [
+        f'<link rel="icon" type="image/png" sizes="32x32" '
+        f'href="{static("_static/favicon-32.png", 1)}" />',
+        f'<link rel="apple-touch-icon" sizes="180x180" '
+        f'href="{static("_static/apple-touch-icon.png", 1)}" />',
+    ]
+    if pagename == "404":
+        lines.insert(0, f'<base href="{escape(urlsplit(base).path)}" />')
+        lines.append('<meta name="robots" content="noindex" />')
+    context["metatags"] = context.get("metatags", "") + "\n".join(lines) + "\n"
+
+
+def sitemap_and_robots(app: Sphinx, exception: Exception | None) -> None:
+    """Write ``sitemap.xml`` and ``robots.txt`` next to the pages."""
+    if exception is not None or app.builder.format != "html":
+        return
+    base = app.config.html_baseurl
+    pages = sorted(app.env.found_docs - {"404"})
+    urls = [base + app.builder.get_target_uri(page) for page in pages]
+    urls = [re.sub(r"(^|/)index\.html$", r"\1", url) if url != base else url for url in urls]
+    entries = "".join(f"  <url><loc>{escape(url)}</loc></url>\n" for url in urls)
+    sitemap = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{entries}</urlset>\n"
+    )
+    out = Path(app.outdir)
+    (out / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (out / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n", encoding="utf-8"
+    )
+
+
 def setup(app: Sphinx) -> dict[str, Any]:
     unwrap_pieces()
     app.add_directive("public-names", PublicNames)
     app.connect("autodoc-process-docstring", footnotes_as_list, priority=900)
     app.add_transform(DarkPictures)
+    app.connect("html-page-context", head_tags)
+    app.connect("build-finished", sitemap_and_robots)
     return {"parallel_read_safe": True, "parallel_write_safe": True}

@@ -1,12 +1,49 @@
-/* Small adjustments on top of the PyData theme. */
+/* The site in the colors and the type of the pictures: the tokens of the default theme of
+   intarsia.viz (background, surface, ink, muted, grid, and the blues of its scales). */
+html {
+  --pst-font-family-base: "Helvetica Neue", "Segoe UI", Arial, "Liberation Sans",
+    "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", NanumGothic,
+    "DejaVu Sans", sans-serif;
+  --pst-font-family-heading: var(--pst-font-family-base);
+  --ia-radius: 8px;
+}
 html[data-theme="light"] {
-  --pst-color-primary: #1d5fa8;
-  --pst-color-link: #1d5fa8;
+  --pst-color-background: #ffffff;
+  --pst-color-on-background: #ffffff;
+  --pst-color-surface: #f9f9f9;
+  --pst-color-on-surface: #191919;
+  --pst-color-text-base: #191919;
+  --pst-color-text-muted: #666666;
+  --pst-color-border: #dcdcdc;
+  --pst-color-primary: #1b64be;
+  --pst-color-primary-bg: #f1f7fe;
+  --pst-color-primary-highlight: #0e3d7e;
+  --pst-color-secondary: #0e3d7e;
+  --pst-color-secondary-highlight: #0e3d7e;
+  --pst-color-link: #1b64be;
+  --pst-color-link-hover: #0e3d7e;
+  --pst-color-table-row-hover-bg: #f1f7fe;
+  --ia-accent: #f47230;
 }
 html[data-theme="dark"] {
-  --pst-color-primary: #7ab3f0;
-  --pst-color-link: #7ab3f0;
+  --pst-color-background: #191919;
+  --pst-color-on-background: #222222;
+  --pst-color-surface: #222222;
+  --pst-color-on-surface: #efefef;
+  --pst-color-text-base: #efefef;
+  --pst-color-text-muted: #9c9c9c;
+  --pst-color-border: #3a3a3a;
+  --pst-color-primary: #84b9f3;
+  --pst-color-primary-bg: #1b3556;
+  --pst-color-primary-highlight: #b6d5f8;
+  --pst-color-secondary: #b6d5f8;
+  --pst-color-secondary-highlight: #b6d5f8;
+  --pst-color-link: #84b9f3;
+  --pst-color-link-hover: #b6d5f8;
+  --pst-color-table-row-hover-bg: #212a35;
+  --ia-accent: #f47230;
 }
+
 /* Pictures are drawn for both themes; do not put them on a white card. */
 html[data-theme="dark"] .bd-content img:not(.only-dark, .dark-light) {
   background-color: transparent;
@@ -42,4 +79,149 @@ div.highlight-output pre {
 }
 .bd-article div.highlight pre {
   font-size: 0.8rem;
+}
+
+/* ---- Header and footer */
+
+.navbar-brand.logo {
+  gap: 0.55rem;
+}
+.navbar-brand .logo__image {
+  height: 1.75rem;
+  margin: 0;
+}
+.navbar-brand .logo__title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.bd-footer .footer-about,
+.bd-footer .footer-links {
+  color: var(--pst-color-text-muted);
+  margin: 0;
+}
+.bd-footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+/* ---- The first page */
+
+/* It has no side columns, so the pictures may use the room. */
+.bd-main .bd-content .bd-article-container:has(.ia-hero) {
+  max-width: 72rem;
+}
+.bd-article:has(.ia-hero) > section > h1 {
+  font-size: 3.25rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.25rem;
+}
+.ia-hero {
+  margin-bottom: 1.5rem;
+  padding: 0;
+}
+.ia-hero > .sd-row {
+  align-items: center;
+}
+.ia-hero-text > p:first-child {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  max-width: 34rem;
+}
+.ia-hero-text > p {
+  max-width: 38rem;
+}
+.ia-hero-text > p:last-child {
+  color: var(--pst-color-text-muted);
+  font-size: 0.9rem;
+}
+.ia-hero-text div.highlight pre {
+  font-size: 0.8rem;
+}
+.ia-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1rem;
+}
+.ia-actions p {
+  margin: 0;
+}
+.ia-actions .sd-btn {
+  border-radius: var(--ia-radius);
+  font-weight: 600;
+  padding: 0.5rem 1.1rem;
+}
+.bd-article .ia-hero-picture img {
+  margin: 0 auto;
+  max-height: min(34rem, 72vh);
+  width: auto;
+}
+
+/* ---- Cards with a picture: the first page and the indexes of the sections */
+
+html .bd-article .sd-card,
+html .bd-article .sd-card:hover {
+  border: 1px solid var(--pst-color-border);
+  border-radius: var(--ia-radius);
+  box-shadow: none !important;
+  overflow: hidden;
+}
+.bd-article .sd-card:has(.sd-stretched-link):hover,
+.bd-article .sd-card:has(.sd-stretched-link):focus-within {
+  border-color: var(--pst-color-primary);
+}
+.bd-article .sd-card .sd-card-title {
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+}
+.bd-article .sd-card .sd-card-text {
+  color: var(--pst-color-text-muted);
+  font-size: 0.92rem;
+}
+.bd-article .sd-card img.sd-card-img-top {
+  background-color: var(--pst-color-background);
+  border-bottom: 1px solid var(--pst-color-border);
+  border-radius: 0;
+  box-sizing: border-box;
+  height: 13rem;
+  max-height: none;
+  object-fit: contain;
+  padding: 0.75rem;
+  width: 100%;
+}
+.bd-article .ia-pictures .sd-card img.sd-card-img-top {
+  height: 19rem;
+}
+/* A grid starts where the text starts. */
+.bd-article .sd-container-fluid {
+  padding-left: 0;
+  padding-right: 0;
+}
+/* Tabs of the tour. */
+.bd-article .sd-tab-set > label {
+  font-weight: 600;
+}
+.bd-article .sd-tab-content {
+  padding: 1rem 0 0;
+  box-shadow: none;
+}
+
+@media (max-width: 720px) {
+  .bd-article:has(.ia-hero) > section > h1 {
+    font-size: 2.5rem;
+  }
+  .ia-hero-text > p:first-child {
+    font-size: 1.15rem;
+  }
+  .bd-article .ia-hero-picture img {
+    max-height: 26rem;
+  }
+}
+
+/* Korean breaks between words, not inside them. */
+:lang(ko) .bd-article {
+  word-break: keep-all;
 }

@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- The source of _static/social-card.png (1200 x 630). Render it with a browser:
+     chrome --headless=new --hide-scrollbars --window-size=1200,630 \
+       --screenshot=docs/_static/social-card.png docs/_brand/social-card.html
+     The picture on the right is drawn by docs/gallery.md; nothing here is drawn by hand
+     except the mark. -->
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden; background: #ffffff; color: #191919;
+    font-family: "Helvetica Neue", "Segoe UI", Arial, "Liberation Sans", sans-serif;
+    display: grid; grid-template-columns: 690px 510px;
+  }
+  .text { padding: 78px 0 0 80px; }
+  .name { display: flex; align-items: center; gap: 26px; }
+  .name img { width: 104px; height: 104px; }
+  .name span { font-size: 104px; font-weight: 700; letter-spacing: -3px; line-height: 1; }
+  p { font-size: 38px; line-height: 1.28; margin: 56px 0 0; max-width: 560px; }
+  .where { color: #666666; font-size: 26px; margin-top: 64px; }
+  .picture { background: #f9f9f9; border-left: 1px solid #e7e7e7; display: flex;
+    align-items: center; justify-content: center; }
+  .picture img { height: 570px; mix-blend-mode: multiply; }
+</style>
+<div class="text">
+  <div class="name"><img src="../_static/logo-mark.svg" alt=""><span>intarsia</span></div>
+  <p>Process mining for Python in small pieces: any event data in, beautiful pictures and experiments out.</p>
+  <div class="where">voidmain443.github.io/intarsia</div>
+</div>
+<div class="picture"><img src="../assets/gallery/difference_map.svg" alt=""></div>
+</html>

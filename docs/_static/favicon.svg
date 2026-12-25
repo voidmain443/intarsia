@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<!-- intarsia mark: four pieces fitted into one square, in the colors of the diagrams. Written by hand. -->
+<style>.p0{fill:#1757ac}.p1{fill:#338ced}.p2{fill:#f47230}.p3{fill:#9dc8f7}@media (prefers-color-scheme:dark){.p0{fill:#1b64be}.p1{fill:#338ced}.p2{fill:#f47230}.p3{fill:#84b9f3}}</style>
+<clipPath id="tile"><rect width="32" height="32" rx="7"/></clipPath>
+<g clip-path="url(#tile)">
+  <path class="p0" d="M0 0H9L19 16L9 32H0Z"/>
+  <path class="p1" d="M11.5 0H20.5L30.5 16L20.5 32H11.5L21.5 16Z"/>
+  <path class="p2" d="M23 0H32V14.4Z"/>
+  <path class="p3" d="M23 32H32V17.6Z"/>
+</g>
+</svg>

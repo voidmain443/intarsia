@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="40" viewBox="0 0 176 40" font-family="'Helvetica Neue','Segoe UI','Arial','Liberation Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','NanumGothic','DejaVu Sans',sans-serif" role="img" aria-label="intarsia">
+<!-- intarsia mark: four pieces fitted into one square, in the colors of the diagrams. Written by hand. -->
+<clipPath id="tile"><rect width="32" height="32" rx="7"/></clipPath>
+<g transform="translate(4 4)" clip-path="url(#tile)">
+  <path d="M0 0H9L19 16L9 32H0Z" fill="#1b64be"/>
+  <path d="M11.5 0H20.5L30.5 16L20.5 32H11.5L21.5 16Z" fill="#338ced"/>
+  <path d="M23 0H32V14.4Z" fill="#f47230"/>
+  <path d="M23 32H32V17.6Z" fill="#84b9f3"/>
+</g>
+<text x="48" y="29" font-size="27" font-weight="700" letter-spacing="-0.4" fill="#efefef">intarsia</text>
+</svg>

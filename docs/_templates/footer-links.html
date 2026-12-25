@@ -1,0 +1,8 @@
+{# Where the project lives. Pages without a right column get their edit link here. #}
+<p class="footer-links">
+  <a href="{{ repository_url }}">Repository on GitHub</a>
+  <a href="{{ pypi_url }}">Package on PyPI</a>
+  {%- if secondary_sidebar_items | length == 0 and sourcename is defined and page_source_suffix and pagename != "404" %}
+  <a href="{{ get_edit_provider_and_url()[1] }}">Edit this page</a>
+  {%- endif %}
+</p>
