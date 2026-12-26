@@ -72,6 +72,8 @@ DESCRIPTION = (
     "beautiful pictures and experiments out."
 )
 
+HOME_TITLE = "intarsia: process mining for Python in small pieces"
+
 html_theme = "pydata_sphinx_theme"
 html_title = "intarsia"
 html_baseurl = "https://voidmain443.github.io/intarsia/"
@@ -250,7 +252,10 @@ def head_tags(
     base = app.config.html_baseurl
     title = context.get("title") or project
     title = re.sub(r"<[^>]+>", "", title)
-    if pagename != app.config.root_doc:
+    if pagename == app.config.root_doc:
+        title = HOME_TITLE
+        context["home_title"] = HOME_TITLE  # for <title>, see _templates/layout.html
+    else:
         title = f"{title} | {project}"
     korean = pagename.startswith("ko/")
     if korean:

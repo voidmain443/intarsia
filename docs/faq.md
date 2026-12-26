@@ -16,6 +16,11 @@ and results convert to them. See [Optional dependencies](concepts/optional-depen
 **Do I need Graphviz?**
 No. Layout and drawing are part of the library.
 
+**Korean labels come out as empty boxes, or I get a warning about a missing font or glyphs.**
+No installed font has these characters. That is usual on a Linux server, in a Docker image and in Google
+Colab. Install a Korean font, `apt install fonts-nanum` or `apt install fonts-noto-cjk` on Debian and
+Ubuntu, and restart Python. See [Korean labels](howto/themes-and-fonts.md#korean-labels).
+
 **Which column is the case?**
 The thing whose story you want to read. For a web shop it can be the visit, the user or the order, and each
 answers different questions. `ia.prep.recase` changes it later. If one event belongs to several things at

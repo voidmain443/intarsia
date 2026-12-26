@@ -341,11 +341,13 @@ top_variants.k  quality.fitness  quality.precision
   log and the configuration. It does not depend on the order of execution. `repeats=20`
   repeats every configuration with new seeds, and `bootstrap=True` on resampled cases;
   `run.aggregate()` then gives means with confidence intervals.
-* **Parallel.** `run(n_jobs=-1)` uses all CPUs and returns the same numbers. Worker processes
-  have to import your functions, so define them in a module (a `.py` file) and import them, also
-  in a notebook; a script needs the usual `if __name__ == "__main__":`. Where workers could not
-  import something, a warning names it and the work runs in the current process. Starting
-  processes takes a moment, so this pays off when the runs take seconds rather than milliseconds.
+* **Parallel.** `run(n_jobs=-1)` uses all CPUs and returns the same numbers. On macOS, Windows and,
+  from Python 3.14, Linux, worker processes have to import your functions, so define them in a
+  module (a `.py` file) and import them, also in a notebook; a script needs the usual
+  `if __name__ == "__main__":`. Where workers could not import something, a warning names it and
+  the work runs in the current process. On Linux up to Python 3.13, workers are copies of the
+  process and know its functions already. Starting processes takes a moment, so this pays off
+  when the runs take seconds rather than milliseconds.
 * **Caching.** Steps that several configurations share run once. `run(cache="some/dir")`
   keeps results for the next session. The key contains the log's content, the steps, their
   code and their parameters, but not functions that a step merely calls: delete the

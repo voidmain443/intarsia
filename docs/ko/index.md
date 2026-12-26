@@ -50,6 +50,20 @@ pip install "intarsia[plot]"
 | 한 가지 질문에 대한 짧은 답 | [How-to recipes](../howto/index.md) (영어) |
 | 소스 코드와 이슈 | [GitHub 저장소](https://github.com/voidmain443/intarsia) |
 
+## 한글이 빈 네모로 나올 때
+
+리눅스 서버, Docker 이미지, Google Colab에는 한글 글꼴이 없는 경우가 많습니다. 이때 차트와 PNG·PDF 그림의
+한글 라벨이 빈 네모로 그려지고, 글꼴을 찾지 못했다는 경고가 한 번 나옵니다. Debian과 Ubuntu에서는 아래 둘
+중 하나를 설치하고 파이썬을 다시 시작하면 됩니다.
+
+```sh
+apt install fonts-nanum
+apt install fonts-noto-cjk
+```
+
+새로 설치한 글꼴은 intarsia가 직접 찾으므로 matplotlib 캐시는 지우지 않아도 됩니다. 글꼴을 고르는 규칙과 직접
+지정하는 방법은 [한글 라벨과 글꼴](../howto/themes-and-fonts.md#korean-labels)(영어)에 있습니다.
+
 버전 0.1은 알파 단계입니다. 함수 이름과 옵션이 바뀔 수 있습니다.
 
 ```{toctree}

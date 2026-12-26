@@ -94,8 +94,10 @@ short = truncate_text("Send the invoice to the customer", 110, size=13)
 
 **Korean.** SVG files name Korean system fonts after the Latin ones, so any viewer finds one.
 The matplotlib backend looks up, character by character, an installed font that has the glyph.
-If there is none it warns once and draws empty boxes; installing `Noto Sans CJK KR` or
-`NanumGothic` fixes that.
+Charts follow the same rule. If there is none it warns once and draws empty boxes; installing a
+Korean font and restarting Python fixes that (`apt install fonts-nanum` or
+`apt install fonts-noto-cjk` on Debian and Ubuntu, see
+[Korean labels](../howto/themes-and-fonts.md#korean-labels)).
 
 ## Inside a matplotlib figure
 

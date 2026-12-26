@@ -1,0 +1,9 @@
+{# The first page says what the project is; the other pages keep "Page — intarsia". #}
+{%- extends "!layout.html" %}
+{%- block htmltitle %}
+  {%- if home_title %}
+    <title>{{ home_title | e }}</title>
+  {%- else %}
+    {{- super() }}
+  {%- endif %}
+{%- endblock %}

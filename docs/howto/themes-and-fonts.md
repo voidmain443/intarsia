@@ -54,9 +54,32 @@ Which font is used?
 - **SVG and HTML** name the Korean fonts of the common systems after the Latin ones. The viewer picks
   the first one it has.
 - **PNG, PDF and charts** are drawn by matplotlib. intarsia looks for an installed font that contains the
-  characters. If there is none, it warns once and draws empty boxes. Installing *Noto Sans KR* or
-  *NanumGothic* fixes that, for example in a Docker image.
+  characters, by the same rule for diagrams and charts: the fonts of the theme first, then the common
+  Korean, Japanese and Chinese fonts, then any other installed font that has the character. So a font
+  such as Pretendard, Noto Emoji or Symbola is used when nothing before it has the character. Color emoji
+  fonts are left out, because matplotlib cannot draw them. If no font has the character, intarsia warns
+  once and draws empty boxes.
+
+A Linux server, a Docker image or Google Colab often has no Korean font. Install one and restart Python.
+On Debian and Ubuntu either of these will do:
+
+```sh
+apt install fonts-nanum
+apt install fonts-noto-cjk
+```
+
+Nothing else is needed: when a character is missing, intarsia looks once per process for fonts that
+matplotlib does not know yet.
+
+If you save or show the figure of a chart with matplotlib itself (`figure.savefig`, or a notebook that
+displays the figure), matplotlib adds its own warning for each missing character. `ia.plot.save` does not.
 
 To insist on a font, put it first: `font=("NanumGothic", "Arial")`.
+
+matplotlib itself keeps a list of fonts in its cache folder and does not notice a font installed later.
+This matters in two cases, because intarsia looks for new fonts only when a character is missing: for
+figures that you draw with matplotlib alone, and for a new font that you name in a theme while other
+fonts already have all the characters of the text. If such a font is not used, delete the
+`fontlist-*.json` files in the folder that `matplotlib.get_cachedir()` returns, and restart Python.
 
 For your own matplotlib code, `with ia.viz.mpl_style():` applies the same fonts and colors.
