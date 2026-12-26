@@ -116,11 +116,10 @@ jobs:
       - run: uv run --no-sync pytest -q -n auto
 
   windows:
-    name: test (Windows, may fail)
-    # Windows has never been tested. This job shows where it stands and does not fail the
-    # workflow. Once it passes, remove continue-on-error and "may fail".
+    name: test (Windows)
+    # The suite passes on Windows; this job keeps the library working there. Paths, the default
+    # encoding and the way to find installed fonts differ from Linux and macOS.
     runs-on: windows-latest
-    continue-on-error: true
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
