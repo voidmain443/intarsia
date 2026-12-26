@@ -12,6 +12,9 @@ from __future__ import annotations
 
 import logging
 import math
+import os
+import sys
+import threading
 import unicodedata
 import warnings
 from collections.abc import Iterator, Sequence
@@ -76,6 +79,9 @@ _FALLBACK_FONTS = (
     "DejaVu Sans",
 )
 _FALLBACK_KEYWORDS = ("cjk", "nanum", "gothic", "noto sans", "source han", "hei", "droid sans")
+# Families that claim characters without drawing them: boxes, nothing, or colors that
+# matplotlib leaves out.
+_NOT_REALLY = ("last resort", "lastresort", "adobe blank", "notdef", "color")
 
 
 # ---------------------------------------------------------------------------- patches
@@ -168,8 +174,13 @@ def _properties(face: _Face) -> FontProperties:
     return FontProperties(family=[face.family], weight=face.weight, style=face.style)  # type: ignore[arg-type]
 
 
-@lru_cache(maxsize=512)
 def _charmap(face: _Face) -> frozenset[int]:
+    """The characters of a face."""
+    return _read_charmap(face, _additions.get(face.family, 0))
+
+
+@lru_cache(maxsize=512)
+def _read_charmap(face: _Face, additions: int) -> frozenset[int]:
     from matplotlib.font_manager import findfont, get_font
 
     # The probe asks for faces that may not exist (a bold of a family with one weight);
@@ -207,6 +218,7 @@ def _candidates(fonts: tuple[str, ...], bold: bool) -> Iterator[str]:
 
     The one rule for which fonts are tried: diagrams ask it for every character
     (`_face_for`), charts for the characters that their own fonts lack (`chart_fonts`).
+    `_face_for` tries every other family (`_other_families`) after these.
     """
     available = installed_fonts()
     named = [name for name in dict.fromkeys((*fonts, *_FALLBACK_FONTS)) if name in available]
@@ -220,11 +232,120 @@ def _candidates(fonts: tuple[str, ...], bold: bool) -> Iterator[str]:
 
 @lru_cache(maxsize=8192)
 def _face_for(char: str, fonts: tuple[str, ...], bold: bool, italic: bool) -> _Face | None:
-    for family in _candidates(fonts, bold):
+    known = installed_fonts()
+    face = _first_with(char, _candidates(fonts, bold), bold, italic)
+    if face is None:
+        _find_new_fonts()
+        if installed_fonts() is not known:
+            face = _first_with(char, _candidates(fonts, bold), bold, italic)
+    if face is None:  # any font is better than an empty box
+        others = (name for name, codes in _other_families() if ord(char) in codes)
+        face = _first_with(char, others, bold, italic)
+    return face
+
+
+def _first_with(char: str, families: Iterable[str], bold: bool, italic: bool) -> _Face | None:
+    for family in families:
         face = _faces(family, bold, italic)
         if face is not None and ord(char) in _charmap(face):
             return face
     return None
+
+
+@lru_cache(maxsize=1)
+def _other_families() -> list[tuple[str, frozenset[int]]]:
+    """The installed families that `_candidates` does not list by itself, with their characters.
+
+    Every font file is opened once, by its path: asking matplotlib for the best match of each
+    family, as `_charmap` does, takes many times longer on a computer with hundreds of them.
+    """
+    from matplotlib import font_manager
+
+    skipped = {*_FALLBACK_FONTS}
+    families: dict[str, tuple[str, int]] = {}
+    for entry in font_manager.fontManager.ttflist:
+        name = entry.name.lower()
+        if entry.name not in skipped and not any(
+            word in name for word in (*_FALLBACK_KEYWORDS, *_NOT_REALLY)
+        ):
+            families.setdefault(entry.name, (entry.fname, getattr(entry, "index", 0)))
+    known = installed_fonts()
+    codes: dict[tuple[str, int], frozenset[int]] = {}
+    for name, (path, index) in families.items():
+        if name in known and (path, index) not in codes:
+            # From matplotlib 3.11 on, a file is known by all of its faces, not by the first.
+            where: Any = font_manager.FontPath(path, index) if index else path
+            try:
+                codes[path, index] = frozenset(font_manager.get_font(where).get_charmap())
+            except (OSError, RuntimeError, ValueError):  # unreadable or vanished font file
+                codes[path, index] = frozenset()
+    return [(name, codes[families[name]]) for name in sorted(families) if name in known]
+
+
+def system_font_files() -> list[str]:
+    """The font files of this computer, as matplotlib would find them if it looked now.
+
+    The only place that searches the real system; tests replace it to imitate another one.
+    """
+    from matplotlib import font_manager
+
+    if os.environ.get("MPL_IGNORE_SYSTEM_FONTS"):  # matplotlib 3.11 obeys it, 3.8 does not
+        return []
+    if sys.platform != "darwin":  # folders and fontconfig; on Windows the registry
+        return font_manager.findSystemFonts()
+    # Without arguments matplotlib would run `system_profiler`, which takes seconds. Beyond
+    # these folders it knows the fonts that macOS downloads on request.
+    assets = "/System/Library/AssetsV2"
+    try:
+        loaded = [e.path for e in os.scandir(assets) if "MobileAsset_Font" in e.name]
+    except OSError:
+        loaded = []
+    folders = [*font_manager.X11FontDirectories, *font_manager.OSXFontDirectories, *loaded]
+    return font_manager.findSystemFonts(folders)
+
+
+_searched = False  # whether this process has looked for fonts that matplotlib does not know
+_search_lock = threading.RLock()  # a second thread waits for the result instead of warning
+_additions: dict[str, int] = {}  # how often files were added to a family
+
+
+def _find_new_fonts() -> None:
+    """Tell matplotlib about fonts installed since it last looked.
+
+    matplotlib scans the system once and keeps the result in a file that later processes
+    read, so by itself it never sees a font installed after its first use. This looks once
+    per process, and only when a character is missing. `installed_fonts` returns a new
+    object if anything was found.
+    """
+    global _searched
+    if _searched:
+        return
+    with _search_lock:
+        if not _searched:
+            try:
+                _add_unknown_fonts()
+            finally:
+                _searched = True
+
+
+def _add_unknown_fonts() -> None:
+    from matplotlib import font_manager
+
+    manager = font_manager.fontManager
+    known = {os.path.normcase(entry.fname) for entry in manager.ttflist}
+    before = len(manager.ttflist)
+    for path in sorted(system_font_files()):
+        if os.path.normcase(path) not in known:
+            try:
+                manager.addfont(path)
+            except Exception:  # color fonts, damaged files: matplotlib raises all kinds
+                continue
+    families = {entry.name for entry in manager.ttflist[before:]}
+    for name in families:
+        _additions[name] = _additions.get(name, 0) + 1
+    if families:  # the characters of all other families stay known: reading them is slow
+        for cached in (installed_fonts, _faces, _face_for, _line_outline, _other_families):
+            cached.cache_clear()
 
 
 def chart_fonts(fonts: Iterable[str]) -> list[str]:
@@ -468,10 +589,17 @@ def _line_outline(line: str, fonts: tuple[str, ...], bold: bool, italic: bool) -
 
 def clear_font_caches() -> None:
     """Forget everything learned about installed fonts (for tests)."""
-    global _warned
-    _warned = False
+    global _searched, _warned
+    _warned = _searched = False
     _undrawable.clear()
-    for cached in (installed_fonts, _charmap, _faces, _face_for, _line_outline):
+    for cached in (
+        installed_fonts,
+        _read_charmap,
+        _faces,
+        _face_for,
+        _line_outline,
+        _other_families,
+    ):
         cached.cache_clear()
 
 

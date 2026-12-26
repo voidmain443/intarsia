@@ -194,7 +194,7 @@ def read_columns(path: PathLike, /) -> dict[str, Column]:
     >>> import intarsia as ia
     >>> with tempfile.TemporaryDirectory() as folder:
     ...     path = pathlib.Path(folder) / "orders.csv"
-    ...     _ = path.write_text("order,paid\\n7,2024-01-01\\n")
+    ...     _ = path.write_text("order,paid\\n7,2024-01-01\\n", encoding="utf-8")
     ...     list(ia.io.read_columns(path))
     ['order', 'paid']
     """

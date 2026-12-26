@@ -79,8 +79,12 @@ class _Recorder(pickle.Pickler):
 
 def _forks() -> bool:
     """Whether workers are copies of this process, which know everything it knows."""
-    context = multiprocessing.get_context()
-    method = context.get_start_method(allow_none=True) or multiprocessing.get_all_start_methods()[0]
+    # `get_context()` would choose the default for good, and `set_start_method` would raise from
+    # then on, even where the work stays in this process. The first method is the default.
+    method = (
+        multiprocessing.get_start_method(allow_none=True)
+        or multiprocessing.get_all_start_methods()[0]
+    )
     return method == "fork"
 
 

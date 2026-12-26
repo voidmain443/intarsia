@@ -118,7 +118,8 @@ def test_large_jsonl(tmp_path: Path) -> None:
     with pytest.raises(ValueError, match="engine"):
         read_jsonl(tmp_path / "log.jsonl.gz", engine="x")  # type: ignore[arg-type]
     write_jsonl(log.variants(), tmp_path / "v.jsonl")
-    assert json.loads((tmp_path / "v.jsonl").read_text())["variant"] == ["a", "b", "c"]
+    row = json.loads((tmp_path / "v.jsonl").read_text(encoding="utf-8"))
+    assert row["variant"] == ["a", "b", "c"]
     with pytest.raises(TypeError):
         write_jsonl(1, tmp_path / "v.jsonl")  # type: ignore[arg-type]
 
@@ -252,7 +253,7 @@ def test_json_round_trip_of_nets_and_trees(
     ],
 )
 def test_malformed_json(tmp_path: Path, text: str, message: str) -> None:
-    (tmp_path / "x.json").write_text(text)
+    (tmp_path / "x.json").write_text(text, encoding="utf-8")
     with pytest.raises(ia.ParseError, match=message):
         load(tmp_path / "x.json")
     with pytest.raises(TypeError, match="stores models"):
@@ -296,7 +297,9 @@ def test_dispatch_for_models(tmp_path: Path) -> None:
 
 
 def test_foreign_json_is_event_data(tmp_path: Path) -> None:
-    (tmp_path / "e.json").write_text('[{"order": 1, "step": "a"}, {"order": 1, "step": "b"}]')
+    (tmp_path / "e.json").write_text(
+        '[{"order": 1, "step": "a"}, {"order": 1, "step": "b"}]', encoding="utf-8"
+    )
     log = read(tmp_path / "e.json", case="order", activity="step")
     assert isinstance(log, ia.EventLog)
     assert log.to_traces() == [("a", "b")]
@@ -357,7 +360,7 @@ def test_large_integers_next_to_fractions() -> None:
 @pytest.mark.parametrize("deep", ["[" * 200_000, '{"a":' * 200_000, "[" * 1_500_000])
 def test_bottomless_json(tmp_path: Path, deep: str) -> None:
     path = tmp_path / "deep.json"
-    path.write_text(deep)
+    path.write_text(deep, encoding="utf-8")
     for reader in (read_jsonl, load, ia.as_log):
         with pytest.raises(ia.ParseError, match=r"deep\.json"):
             reader(path)  # type: ignore[operator]
@@ -390,13 +393,15 @@ def test_masked_columns_are_written_as_gaps(tmp_path: Path) -> None:
         }
     )
     write(log, tmp_path / "l.csv")
-    assert (tmp_path / "l.csv").read_text().splitlines() == [
+    assert (tmp_path / "l.csv").read_text(encoding="utf-8").splitlines() == [
         "case_id,activity,cost,team,ref",
         "1,a,1.5,x,1152921504606846977",
         "1,b,,,",
     ]
     write(log, tmp_path / "l.jsonl")
-    rows = [json.loads(line) for line in (tmp_path / "l.jsonl").read_text().splitlines()]
+    rows = [
+        json.loads(line) for line in (tmp_path / "l.jsonl").read_text(encoding="utf-8").splitlines()
+    ]
     assert rows == [
         {"case_id": 1, "activity": "a", "cost": 1.5, "team": "x", "ref": 2**60 + 1},
         {"case_id": 1, "activity": "b", "cost": None, "team": None, "ref": None},

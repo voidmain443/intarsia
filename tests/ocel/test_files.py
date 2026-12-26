@@ -151,7 +151,7 @@ def test_json_errors(tmp_path: Path) -> None:
         ("[]", "not an OCEL JSON"),
         ("{}", "not an OCEL JSON"),
     ):
-        path.write_text(text)
+        path.write_text(text, encoding="utf-8")
         with pytest.raises(ia.ParseError, match=message):
             o.read(path)
 
@@ -168,7 +168,7 @@ def test_json_version_1(tmp_path: Path) -> None:
         "ocel:objects": {"o1": {"ocel:type": "order", "ocel:ovmap": {"price": 2.0}}},
     }  # fmt: skip
     path = tmp_path / "old.jsonocel"
-    path.write_text(json.dumps(data))
+    path.write_text(json.dumps(data), encoding="utf-8")
     ocel = o.read(path)
     assert (ocel.n_events, ocel.object_types, ocel.n_relations) == (1, ("order",), 1)
     assert ocel.object_attr("price").tolist() == [2.0]
@@ -194,7 +194,7 @@ XML = """<?xml version="1.0"?>
 @pytest.mark.parametrize("key", ["qualifier", "relationship"])  # PDF and website differ
 def test_xml_as_specified(tmp_path: Path, key: str) -> None:
     path = tmp_path / "x.xml"
-    path.write_text(XML.replace("{key}", key))
+    path.write_text(XML.replace("{key}", key), encoding="utf-8")
     ocel = o.read(path)
     assert ocel.object_attr("paid").tolist() == [True, None]
     assert ocel.objects["paid"].tolist() == [False, None]
@@ -210,7 +210,7 @@ def test_xml_errors(tmp_path: Path) -> None:
         ("<log><trace/></log>", "read_xes"),
         (XML.replace("object-id", "id"), "no 'object-id'"),
     ):
-        path.write_text(text)
+        path.write_text(text, encoding="utf-8")
         with pytest.raises(ia.ParseError, match=message):
             o.read(path)
     bad = o.OCEL.from_event_table({"activity": ["a\x01"], "timestamp": ["2024"]}, objects=[])
@@ -313,10 +313,10 @@ def test_cut_off_files_are_parse_errors(rich: o.OCEL, tmp_path: Path) -> None:
 
 def test_hostile_json(tmp_path: Path) -> None:
     path = tmp_path / "x.json"
-    path.write_text("[" * 200_000 + "]" * 200_000)
+    path.write_text("[" * 200_000 + "]" * 200_000, encoding="utf-8")
     with pytest.raises(ia.ParseError, match="nested too deeply"):
         o.read(path)
-    path.write_text('{"events": [], "objects": [], "x": ' + "9" * 6000 + "}")
+    path.write_text('{"events": [], "objects": [], "x": ' + "9" * 6000 + "}", encoding="utf-8")
     with pytest.raises(ia.ParseError, match="number cannot be read"):
         o.read(path)
 
@@ -338,7 +338,7 @@ def test_odd_values_never_leak_other_errors(tmp_path: Path, value: object) -> No
             node = node[key]
         node[last] = value
         path = tmp_path / "odd.json"
-        path.write_text(json.dumps(data))
+        path.write_text(json.dumps(data), encoding="utf-8")
         message = ""
         try:
             o.read(path)

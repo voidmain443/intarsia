@@ -20,9 +20,9 @@ def test_a_diagram_by_its_suffix(log: ia.EventLog, tmp_path: pathlib.Path) -> No
     diagram = ia.plot.process_map(log)
     svg = ia.plot.save(diagram, tmp_path / "map.svg")
     assert svg == tmp_path / "map.svg"
-    assert svg.read_text() == diagram.to_svg()
+    assert svg.read_text(encoding="utf-8") == diagram.to_svg()
     page = ia.plot.save(diagram, tmp_path / "map.html")
-    assert page.read_text().lstrip().lower().startswith("<!doctype html")
+    assert page.read_text(encoding="utf-8").lstrip().lower().startswith("<!doctype html")
 
 
 def test_the_last_step_of_a_pipeline_returns_the_path(
@@ -31,16 +31,18 @@ def test_the_last_step_of_a_pipeline_returns_the_path(
     target = tmp_path / "tree.svg"
     written = log | ia.discover.inductive() | ia.plot.process_tree() | ia.plot.save(path=target)
     assert written == target
-    assert target.read_text().startswith("<svg")
+    assert target.read_text(encoding="utf-8").startswith("<svg")
     assert ia.plot.save(ia.plot.process_map(log), path=str(tmp_path / "again.svg")).exists()
 
 
 def test_an_animation_and_an_interactive_view(log: ia.EventLog, tmp_path: pathlib.Path) -> None:
     animation = ia.plot.animate(log)
-    assert "<animateMotion" in ia.plot.save(animation, tmp_path / "a.svg").read_text()
-    assert "<script" in ia.plot.save(animation, tmp_path / "a.html").read_text()
+    assert "<animateMotion" in ia.plot.save(animation, tmp_path / "a.svg").read_text(
+        encoding="utf-8"
+    )
+    assert "<script" in ia.plot.save(animation, tmp_path / "a.html").read_text(encoding="utf-8")
     view = ia.plot.process_map(log).interactive()
-    assert "<script" in ia.plot.save(view, tmp_path / "view.html").read_text()
+    assert "<script" in ia.plot.save(view, tmp_path / "view.html").read_text(encoding="utf-8")
     with pytest.raises(RenderError, match="html"):
         ia.plot.save(view, tmp_path / "view.png")
 

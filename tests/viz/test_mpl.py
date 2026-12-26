@@ -386,6 +386,7 @@ def test_hangul_uses_a_font_that_has_it_and_never_warns(clean_fonts) -> None:
 def test_missing_cjk_font_warns_once_and_draws_placeholders(monkeypatch, clean_fonts) -> None:
     only = {"DejaVu Sans": backend.installed_fonts()["DejaVu Sans"]}
     monkeypatch.setattr(backend, "installed_fonts", lambda: only)
+    monkeypatch.setattr(backend, "system_font_files", list)
     diagram = Diagram(
         Scene(200, 40, [Text(10, 25, "주문 접수", 20, fill="black")], background="white")
     )
@@ -412,6 +413,7 @@ def test_the_font_warning_names_the_kind_of_character(
 ) -> None:
     only = {"DejaVu Sans": backend.installed_fonts()["DejaVu Sans"]}
     monkeypatch.setattr(backend, "installed_fonts", lambda: only)
+    monkeypatch.setattr(backend, "system_font_files", list)
     with pytest.warns(UserWarning, match="placeholders") as caught:
         Diagram(Scene(200, 40, [Text(10, 25, text, 20)])).to_figure()
     message = str(caught[0].message)
@@ -450,6 +452,7 @@ def test_charts_use_the_fallback_families_of_diagrams(family, monkeypatch, clean
     latin = backend._charmap(backend._Face("DejaVu Sans", "normal", "normal", 0.0))
     with monkeypatch.context() as patch:
         patch.setattr(backend, "installed_fonts", lambda: known)
+        patch.setattr(backend, "system_font_files", list)
         patch.setattr(backend, "_charmap", lambda face: korean if face.family == family else latin)
         assert backend.chart_fonts(DEFAULT_FONT) == ["DejaVu Sans", family]
         assert backend.fonts_for("나", ["DejaVu Sans"], bold=True) == ["DejaVu Sans", family]

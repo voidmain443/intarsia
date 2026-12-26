@@ -494,7 +494,7 @@ def write_csv(
     >>> with tempfile.TemporaryDirectory() as folder:
     ...     path = pathlib.Path(folder) / "log.csv"
     ...     ia.write_csv(log, path)
-    ...     print(path.read_text().splitlines()[1], ia.read_csv(path).equals(log))
+    ...     print(path.read_text(encoding="utf-8").splitlines()[1], ia.read_csv(path).equals(log))
     0,a,2024-01-01T00:00:00 True
     """
     if isinstance(log, EventLog):

@@ -90,7 +90,7 @@ def _json(path: Path, *values: str) -> Path:
     objects = [f'{{"id": {v}, "type": "T"}}' for v in values]
     data = f'{{"events": [{", ".join(events)}], "objects": [{", ".join(objects)}]}}'
     json.loads(data)
-    path.write_text(data)
+    path.write_text(data, encoding="utf-8")
     return path
 
 

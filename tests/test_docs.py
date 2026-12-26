@@ -323,7 +323,7 @@ def test_doctests_needing_a_missing_optional_package_are_skipped(tmp_path: Path)
     done = subprocess.run(
         [sys.executable, "-m", "pytest", "-p", "conftest", "--doctest-modules", "-p", "no:cacheprovider",
          "-p", "no:xdist", "-q", "-rs", "--rootdir", str(tmp_path), "-c", str(tmp_path / "none.ini"), str(tmp_path)],
-        cwd=root, capture_output=True, text=True, timeout=300, check=False,
+        cwd=root, capture_output=True, text=True, encoding="locale", timeout=300, check=False,
     )  # fmt: skip
     out = done.stdout + done.stderr
     assert "3 failed, 1 passed, 3 skipped" in out, out
@@ -455,3 +455,13 @@ def test_documented_batch_three_rules_and_names() -> None:
         "cases": "count",
         "share": "share",
     }
+
+
+def test_opening_a_text_file_without_an_encoding_fails(tmp_path: Path) -> None:
+    """Such a file is read as cp1252 on Windows only; see the root ``conftest.py``."""
+    import sys
+
+    if not sys.flags.warn_default_encoding:
+        pytest.skip("checked with pytest -n, or with PYTHONWARNDEFAULTENCODING=1")
+    with pytest.raises(EncodingWarning):
+        (tmp_path / "x.txt").write_text("→")

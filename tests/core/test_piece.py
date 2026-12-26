@@ -299,15 +299,17 @@ def test_caller_side_typing_under_mypy_strict(tmp_path: Path) -> None:
         """
     )
     path = tmp_path / "probe.py"
-    path.write_text(source)
+    path.write_text(source, encoding="utf-8")
     result = subprocess.run(
         [sys.executable, "-m", "mypy", "--strict", str(path)],
         capture_output=True,
         text=True,
+        encoding="locale",
         check=False,
     )
     errors = [line for line in result.stdout.splitlines() if ": error:" in line]
-    flagged = {int(line.split(":")[1]) for line in errors}
+    # Not split at the first colon: a path on Windows starts with "C:".
+    flagged = {int(line.partition(": error:")[0].rpartition(":")[2]) for line in errors}
     lines = source.splitlines()
     expected = {i + 1 for i, line in enumerate(lines) if "# E:" in line}
     assert flagged == expected, result.stdout

@@ -570,7 +570,9 @@ def test_fingerprint_is_stable_across_processes(toy: ia.EventLog) -> None:
     code = (
         "import intarsia as ia; print(ia.EventLog.from_text('abcd*3, acbd*2, aed').fingerprint())"
     )
-    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
+    out = subprocess.run(
+        [sys.executable, "-c", code], capture_output=True, text=True, encoding="locale", check=True
+    )
     assert out.stdout.strip() == toy.fingerprint()
 
 

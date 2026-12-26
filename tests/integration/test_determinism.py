@@ -63,6 +63,7 @@ def fingerprints(hash_seed: str) -> str:
         [sys.executable, "-c", FINGERPRINTS],
         capture_output=True,
         text=True,
+        encoding="locale",
         check=True,
         env={**__import__("os").environ, "PYTHONHASHSEED": hash_seed},
     )
@@ -170,6 +171,7 @@ def run_like_a_notebook(method: str) -> subprocess.CompletedProcess[str]:
         [sys.executable, "-I", "-c", NOTEBOOK_METRIC, method],
         capture_output=True,
         text=True,
+        encoding="locale",
         check=True,
         timeout=600,
     )

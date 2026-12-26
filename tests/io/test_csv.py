@@ -234,7 +234,9 @@ def test_writing(tmp_path: Path) -> None:
     with pytest.raises(ia.SchemaError, match="cannot be written in ascii"):
         write_csv(ia.EventLog.from_traces([["접수"]]), tmp_path / "x.csv", encoding="ascii")
     write_csv(log.variants(), tmp_path / "variants.csv")
-    assert (tmp_path / "variants.csv").read_text().startswith("variant,cases,share\n")
+    assert (
+        (tmp_path / "variants.csv").read_text(encoding="utf-8").startswith("variant,cases,share\n")
+    )
     with pytest.raises(TypeError, match="EventLog or a Table"):
         write_csv([1], tmp_path / "x.csv")  # type: ignore[arg-type]
 

@@ -542,6 +542,7 @@ def test_no_dataframe_library_is_needed() -> None:
         [sys.executable, "-W", "error", "-c", NO_FRAMES],
         capture_output=True,
         text=True,
+        encoding="locale",
         check=False,
     )
     assert done.returncode == 0, done.stderr

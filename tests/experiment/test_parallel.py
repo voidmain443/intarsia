@@ -43,7 +43,7 @@ import intarsia as ia
 from intarsia.experiment import Experiment, ab_test
 
 def here():
-    with open(os.environ["PIDS"], "a") as file:
+    with open(os.environ["PIDS"], "a", encoding="utf-8") as file:
         file.write(f"{os.getpid()}\\n")
 
 def edges(dfg):
@@ -67,7 +67,7 @@ def study():
         warnings.simplefilter("always")
         both = grid.run(n_jobs=2)
         two = ab_test([log, log], metrics={"x": length, "y": "case_length"}, seed=1, n_jobs=2)
-    with open(os.environ["PIDS"]) as file:
+    with open(os.environ["PIDS"], encoding="utf-8") as file:
         pids = {int(line) for line in file}
     place = "caller" if pids == {os.getpid()} else "workers" if os.getpid() not in pids else "both"
     # Under fork, Python 3.12 and later may add a DeprecationWarning of their own, which
@@ -106,6 +106,7 @@ def run(
         cwd=folder,
         capture_output=True,
         text=True,
+        encoding="locale",
         timeout=300,
         check=False,
     )
@@ -235,6 +236,30 @@ assert _parallel._forks() == (default == "fork"), default
 for name in multiprocessing.get_all_start_methods():
     multiprocessing.set_start_method(name, force=True)
     assert _parallel._forks() == (name == "fork"), name
+"""
+    subprocess.run([sys.executable, "-c", code], check=True, timeout=300)
+
+
+def test_work_that_stays_here_leaves_the_start_method_open() -> None:
+    """A run that starts no workers must not decide how the program starts its own."""
+    code = """
+import multiprocessing
+import warnings
+import intarsia as ia
+from intarsia.experiment import Experiment
+
+def edges(dfg):  # workers could not import it: `python -c` has no file
+    return dfg.n_edges
+
+# Where the default is fork, everything runs in workers: be a platform that spawns.
+multiprocessing.get_all_start_methods = lambda: ["spawn"]
+flow = ia.filters.top_variants() | ia.as_piece(ia.DFG.from_log, name="dfg")
+params = {"top_variants.k": [1, 2]}
+with warnings.catch_warnings(record=True) as caught:
+    warnings.simplefilter("always")
+    Experiment(flow, logs=ia.datasets.simple("L1"), params=params, metrics=[edges]).run(n_jobs=2)
+assert "'edges'" in str(caught[0].message)
+multiprocessing.set_start_method("spawn")  # raises if a method is fixed already
 """
     subprocess.run([sys.executable, "-c", code], check=True, timeout=300)
 

@@ -240,6 +240,7 @@ def only_dejavu(monkeypatch: pytest.MonkeyPatch) -> Iterator[None]:
     only = {"DejaVu Sans": backend.installed_fonts()["DejaVu Sans"]}
     with monkeypatch.context() as patch:
         patch.setattr(backend, "installed_fonts", lambda: only)
+        patch.setattr(backend, "system_font_files", list)
         yield
     backend.clear_font_caches()
 

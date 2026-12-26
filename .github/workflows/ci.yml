@@ -84,6 +84,17 @@ jobs:
       - run: uv sync --locked --all-extras
       # Collects tests/ (slow tests included) and the doctests of src/intarsia.
       - run: uv run --no-sync pytest -q -n auto
+      # By now matplotlib has written its list of fonts, which has no Korean one. This is where
+      # someone stands who gets the library's warning: installing a font and starting Python
+      # again has to be enough.
+      - name: Install a Korean font after matplotlib's first run
+        if: ${{ !matrix.font }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends fonts-nanum
+      - name: Draw Korean in a new process
+        if: ${{ !matrix.font }}
+        run: uv run --no-sync python -W error tests/check_new_font.py "$RUNNER_TEMP/new-font"
 
   macos:
     name: test (macOS)

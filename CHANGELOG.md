@@ -23,6 +23,8 @@ This will be version 0.1.0, the first release.
 - **Pictures** (`intarsia.plot`, `intarsia.viz`, `intarsia.layout`): process maps, difference maps, BPMN, Petri nets,
   process trees, networks, interactive pages, animations and fifteen charts, every one a step of a pipeline;
   `ia.plot.save` for all of them; light, dark and paper themes; an own layout engine and SVG renderer.
+  PNG, PDF and charts draw Korean and other scripts with any installed font that has the characters. If none
+  has a character, install one that does and restart Python; matplotlib's font cache can stay.
 - **Discovery and conversion** (`intarsia.discover`, `intarsia.convert`): alpha, alpha+, heuristics and
   inductive miners, footprints; conversions between the models.
 - **Conformance** (`intarsia.conform`): alignments, token replay, fitness, precision, generalization,
@@ -32,7 +34,8 @@ This will be version 0.1.0, the first release.
   calendars; scenarios with common random numbers; simulated A/B tests; twins learned from a log; noise,
   drift and random trees; ready-made logs.
 - **Experiments** (`intarsia.experiment`): A/B tests with the case as unit, funnels and process graphs
-  compared, segments, sample size and power, parameter grids with caching and parallel runs.
+  compared, segments, sample size and power, parameter grids with caching and parallel runs. A run that starts
+  no worker processes leaves `multiprocessing.set_start_method` to the program.
 - **Prediction** (`intarsia.predict`): prefixes, encoders, targets, splits by time, baselines, transition
   systems, linear models, estimators of scikit-learn.
 - **Object-centric logs** (`intarsia.ocel`): OCEL 2.0 files, flattening with its side effects reported,

@@ -291,7 +291,9 @@ def test_parallel_with_user_functions_in_a_script(tmp_path: Path) -> None:
         ),
         encoding="utf-8",
     )
-    done = subprocess.run([sys.executable, str(script)], capture_output=True, text=True, check=True)
+    done = subprocess.run(
+        [sys.executable, str(script)], capture_output=True, text=True, encoding="locale", check=True
+    )
     assert done.stdout.split("\n")[:2] == ["[3, 6, 9]", "1.0"]
 
 

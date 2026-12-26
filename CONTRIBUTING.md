@@ -21,8 +21,8 @@ You need [uv](https://docs.astral.sh/uv/).
 ```sh
 git clone https://github.com/voidmain443/intarsia.git
 cd intarsia
-uv sync                 # creates .venv with everything the tests need
-uv run pytest -q        # the whole test suite
+uv sync                    # creates .venv with everything the tests need
+uv run pytest -q -n auto   # the whole test suite
 ```
 
 ## Check your change
@@ -35,6 +35,10 @@ uv run pytest -q tests/filters src/intarsia/filters   # tests and docstring exam
 ```
 
 Warnings are errors in the tests. Mark slow tests with `@pytest.mark.slow`.
+
+Name the encoding whenever you open a text file, `encoding="utf-8"`: Windows has another default. With
+`-n` the suite fails where it is missing, on every platform. For a run without `-n`, set
+`PYTHONWARNDEFAULTENCODING=1` to get the same check.
 
 ## Find your way
 

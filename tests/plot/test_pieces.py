@@ -116,6 +116,7 @@ def test_mypy_reads_the_return_types(tmp_path: pathlib.Path) -> None:
         ],
         capture_output=True,
         text=True,
+        encoding="locale",
         check=False,
     )
     errors = [line for line in done.stdout.splitlines() if ": error:" in line]
@@ -153,7 +154,9 @@ def test_importing_the_names_does_not_import_matplotlib() -> None:
         "assert len(dir(p)) >= len(names)\n"
         "print('matplotlib' in sys.modules)\n"
     )
-    done = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=False)
+    done = subprocess.run(
+        [sys.executable, "-c", code], capture_output=True, text=True, encoding="locale", check=False
+    )
     assert done.stdout.strip() == "False", done.stdout + done.stderr
 
 

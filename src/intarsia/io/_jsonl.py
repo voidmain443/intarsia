@@ -269,7 +269,7 @@ def write_jsonl(log: EventLog | Table, path: PathLike, /, *, case_attributes: bo
     >>> with tempfile.TemporaryDirectory() as folder:
     ...     path = pathlib.Path(folder) / "log.jsonl"
     ...     write_jsonl(ia.EventLog.from_text("ab"), path)
-    ...     print(path.read_text(), end="")
+    ...     print(path.read_text(encoding="utf-8"), end="")
     {"case_id": 0, "activity": "a"}
     {"case_id": 0, "activity": "b"}
     """
