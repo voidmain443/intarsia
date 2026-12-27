@@ -109,7 +109,8 @@ they first appear, and no claim that you did not measure.
 
 ## Release
 
-1. Set the version in `src/intarsia/_version.py` and in `CITATION.cff`; a test compares the two.
+1. Set the version in `src/intarsia/_version.py` and in `CITATION.cff`; a test compares the two. Set
+   `date-released` in `CITATION.cff` to the date of the release.
 2. In `CHANGELOG.md`, move what is under "Unreleased" below the heading `## X.Y.Z - YYYY-MM-DD`, with the
    version and the date of the release. The section becomes the notes of the GitHub release, so drop
    sentences such as "This will be version ...". `python tests/release_notes.py X.Y.Z` prints the notes.
@@ -122,10 +123,11 @@ they first appear, and no claim that you did not measure.
 For a dry run, start that workflow by hand: it publishes the current version to TestPyPI only,
 without a GitHub release, and the changelog may still say "Unreleased".
 
-Publishing needs no password and no token, but a one-time setup. The environments `pypi` and `testpypi`
-exist in the repository. Still to be added by the owner, before the first release: a trusted publisher for
-the project `intarsia` on PyPI and on TestPyPI, with this repository, the workflow file `release.yml` and the
-matching environment.
+Publishing needs no password and no token, only a trusted publisher: a registration on the package index
+that names this repository, the workflow file `release.yml` and an environment, and that has to be made
+again when one of the three is renamed. The environments `pypi` and `testpypi` exist in the repository. PyPI
+has the registration for the project `intarsia` with the environment `pypi`. A dry run needs the same on
+TestPyPI, with the environment `testpypi`.
 
 The documentation site needs no release: `.github/workflows/docs.yml` publishes it on every push to `main`.
 

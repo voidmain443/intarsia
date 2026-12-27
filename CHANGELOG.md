@@ -3,9 +3,7 @@
 The format follows *Keep a Changelog*, and versions follow *Semantic Versioning*. Before version 1.0 a
 minor version may change names and options.
 
-## Unreleased
-
-This will be version 0.1.0, the first release.
+## 0.1.0 - 2026-12-27
 
 ### Added
 

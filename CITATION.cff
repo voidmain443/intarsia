@@ -9,6 +9,7 @@ abstract: >-
 authors:
   - name: "The intarsia contributors"
 version: 0.1.0
+date-released: 2026-12-27
 license: MIT
 repository-code: "https://github.com/voidmain443/intarsia"
 url: "https://voidmain443.github.io/intarsia/"
